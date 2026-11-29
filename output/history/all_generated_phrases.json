@@ -28555,7 +28555,399 @@
       "transliteration": "je pe voir d’oTR kOU-leur",
       "category": "Shopping & Prices",
       "generated_at": "2026-11-28T13:52:10.532167"
+    },
+    {
+      "english": "Are we out of detergent again?",
+      "french": "On n a plus de lessive, encore ?",
+      "transliteration": "On n a plus de lessive, ENCORE ?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I’ll fold the laundry while you relax.",
+      "french": "Je plie le linge pendant que tu te reposes.",
+      "transliteration": "Je plie le LINGE pendant que tu te REPOSES.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "The kids are fighting over toys.",
+      "french": "Les enfants se disputent les jouets.",
+      "transliteration": "Les ENFANTS se disPUTENT les JOUEts.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Can you grab my keys from the bowl?",
+      "french": "Tu peux prendre mes clés dans la coupelle ?",
+      "transliteration": "Tu peux PRINdre mes CLÉS dans la COUPelle ?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I’m making beds, give me a sec.",
+      "french": "Je fais les lits, attends-moi une minute.",
+      "transliteration": "Je fais les LITS, attends-MOI une MI-nute.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "What’s for breakfast, I’m starving.",
+      "french": "C est quoi le petit-déjeuner, j ai faim.",
+      "transliteration": "C EST quoi le pe-ti-déJEUNER, j ai FAIM.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Please put the shoes by the door.",
+      "french": "Mets les chaussures près de la porte, s il te plaît.",
+      "transliteration": "METS les CHAUSSURES près de la PORte, s il te PLAÎT.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I’m building momentum, not just hope.",
+      "french": "Je construis l’élan, pas seulement l’espoir.",
+      "transliteration": "zhuh kon-stru-ee leh-lan, pah suh luhz-pwah-RR",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Small actions, big results this week.",
+      "french": "Des petites actions, de grands résultats cette semaine.",
+      "transliteration": "dah pe-teeht aksy-on, duh grahn rezul-tah syuh seh-mehn",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Today, I do the next right thing.",
+      "french": "Aujourd’hui, je fais la prochaine bonne chose.",
+      "transliteration": "oh-zhoor-Dwee, zhuh fay lah pro-khain bonn shoz",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Progress feels real when I track it.",
+      "french": "Le progrès devient réel quand je le mesure.",
+      "transliteration": "luh pro-gray deh-vee-n re-al khon zhuh luh meh-suur",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I stop chasing approval and start acting.",
+      "french": "J’arrête de chercher l’approbation, et j’agis.",
+      "transliteration": "zha-RET duh shair-shay lap-pro-ba-syohn, eh zha-ZH",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "My discipline is quietly changing everything.",
+      "french": "Ma discipline change tout, sans bruit.",
+      "transliteration": "mah dis-ee-plihn shanj too, san brwee",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I learn fast by doing, then adjusting.",
+      "french": "J’apprends vite en faisant, puis en ajustant.",
+      "transliteration": "zha-pprann veeht ahn fay-zan, pwee on a-zhus-tan",
+      "category": "Success",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I return to the present moment.",
+      "french": "Je reviens au moment présent, tout simplement.",
+      "transliteration": "zhuh reh-VYEN ah moh-MAHN preh-ZAHN, too soom-pleh-mahn",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I make room for both needs.",
+      "french": "Je fais de la place pour deux besoins.",
+      "transliteration": "zhuh feh deh lah plahs pour deuh BZOIN",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "One deep breath, then I decide.",
+      "french": "Un souffle profond, puis je choisis.",
+      "transliteration": "uhn SOUF-fluh pro-fon, pwee zhuh SHWA-shee",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I soften my grip on outcomes.",
+      "french": "Je desserre mon emprise sur le résultat.",
+      "transliteration": "zhuh deh-sair-ruh mon ahn-PREEZ sur luh reh-ZUL-tah",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I balance my time on tasks and rest.",
+      "french": "J’équilibre mon temps entre travail et repos.",
+      "transliteration": "zhay-kuh-leh-bre mon tahn-ps an-tre TRAV-eye eh reh-poh",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Small steps keep me steady.",
+      "french": "De petits pas me gardent stable.",
+      "transliteration": "duh puh-tee pah me gard stable",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Today, I choose calm over control.",
+      "french": "Aujourd’hui, je choisis la tranquillité plutôt que le contrôle.",
+      "transliteration": "oh-zhoor-dwee, zhuh SHWA-sih lah tran-kee-lee-tay ptravv-eh luh kohn-TROHL",
+      "category": "Balance",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Today, I trust my own pace",
+      "french": "Aujourd'hui, je fais confiance à mon rythme.",
+      "transliteration": "AujOURd'hui, je fais conFIance a mon RYTHme.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I reach out, someone needs me",
+      "french": "Je tends la main, et je me sens utile.",
+      "transliteration": "Je tENDs la main, et je me SENs uTIle.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "My home feels safe and warm",
+      "french": "Mon foyer est un cocon, je le sens.",
+      "transliteration": "Mon FOyer est un coCON, je le sens.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I breathe out, my tension releases",
+      "french": "J'expire longuement, et la tension s'en va.",
+      "transliteration": "JEXpire lonGUEment, et la tenSION sen va.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I choose kindness, even quietly",
+      "french": "Je choisis la gentillesse, même en silence.",
+      "transliteration": "Je choiSIS la jENtilLEssE, meme en SIlenCE.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Sunlight on my face feels great",
+      "french": "Le soleil sur mon visage me fait du bien.",
+      "transliteration": "Le SOleil sur mon VI sage me fait du BIen.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I let progress be enough",
+      "french": "Je me contente du progrès, c'est suffisant.",
+      "transliteration": "Je me conTENte du PROgres, c'est suFfiSANT.",
+      "category": "Happiness",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Steal a thought, then remix it",
+      "french": "Pioche une idée, puis remix-la à ta façon.",
+      "transliteration": "PioCHE une iDÉe, puis reMiX-la À ta FAÇon.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Change your scenery, welcome new ideas",
+      "french": "Change de décor, et les idées arrivent.",
+      "transliteration": "CHANge de DÉcor, et les iDÉes arriVENT.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Talk it out, let clarity land",
+      "french": "Dis-le à voix haute, la clarté vient.",
+      "transliteration": "DIS-le À voix HAUTE, la CLArité vient.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Read one page, not the whole book",
+      "french": "Lis une page, pas tout le livre d’un coup.",
+      "transliteration": "LIS une PAge, pas tout le LIVre d’UN coup.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Start messy, inspiration will follow",
+      "french": "Commence tout de travers, l’inspiration te rattrape.",
+      "transliteration": "COMmence tout de traVERS, l’inspiRAtion te RATtrape.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Ask what you want, then listen",
+      "french": "Demande-toi ce que tu veux, puis écoute.",
+      "transliteration": "deMANde-toi ce que tu VEUX, puis ÉcouTE.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Take a break, your mind resets",
+      "french": "Fais une pause, ton cerveau respire.",
+      "transliteration": "Fais une PAuse, ton cerVEau reSPIRe.",
+      "category": "Inspiration",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Hope grows with each tiny action",
+      "french": "L'espoir grandit avec chaque petite action.",
+      "transliteration": "L-espoir grandit AVEC CHAQUE petite ACTION.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I keep moving, even slowly",
+      "french": "Je continue d'avancer, même lentement.",
+      "transliteration": "Je CONTINUE d-AVANCER, MÊME LENTEMENT.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "One honest try can change things",
+      "french": "Un essai sincère peut tout changer.",
+      "transliteration": "Un ESSAI SIN CÈRE peut TOUT CHANGER.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Hope whispers, then you act",
+      "french": "L'espoir chuchote, puis tu agis.",
+      "transliteration": "L-espoir CHUCHOTE, puis TU AGIS.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I choose wonder over worst-case",
+      "french": "Je choisis l'émerveillement plutôt que le pire scénario.",
+      "transliteration": "Je CHOISIS l-ÉMERVEILLEMENT plutôt que le PIRE scé NA RIO.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Today, I make room for light",
+      "french": "Aujourd'hui, je fais de la place pour la lumière.",
+      "transliteration": "AujourD-HUI, je FAIS de la PLACE pour la LU MIÈRE.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Send that message, hope will follow",
+      "french": "Envoie ce message, l'espoir te rattrapera.",
+      "transliteration": "ENVOIE ce MES SA GE, l-espoir te RATtra PE ra.",
+      "category": "Hope",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I love their evening storytelling circle.",
+      "french": "J’adore leur cercle de contes le soir,",
+      "transliteration": "jADore leur cercle de CONtes le soir",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Can you explain this festival tradition?",
+      "french": "Tu peux m’expliquer cette tradition de fête,",
+      "transliteration": "tu peux m-exPLIquer CETte tradiTION de FETE",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Let’s taste the street snacks together.",
+      "french": "On goûte ensemble les petites spécialités de rue,",
+      "transliteration": "on GOute enSEMBle les peTItes speCIALités de rue",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Where do they hang the holiday lanterns?",
+      "french": "Où accrochent-ils les lanternes des fêtes,",
+      "transliteration": "ou acCrochent-ils les laNternes des fetes",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I’ll follow your family’s custom today.",
+      "french": "Je suivrai la coutume de ta famille aujourd’hui,",
+      "transliteration": "je suivrai la couTUME de ta faMille aujourdhUI",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "What do the flowers symbolize here?",
+      "french": "Que symbolisent ces fleurs, ici,",
+      "transliteration": "que symBOlisent ces FLEurs, iCI",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "Thank you for inviting me to sit.",
+      "french": "Merci de m’avoir invité à m’asseoir,",
+      "transliteration": "merCI de m-aVoir inVIte a masseoir",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I make time for a hobby",
+      "french": "Je prends du temps pour mon hobby.",
+      "transliteration": "zhuh PRAHND tooh tuh AHr mahbi",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "This weekend, I’m offline and free",
+      "french": "Ce week-end, je décroche et je souffle.",
+      "transliteration": "suh week-ENND zhuh DEHKRŌSH eh zhuh SOUFL",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I love a slow Sunday morning",
+      "french": "J’adore le dimanche matin tout doux.",
+      "transliteration": "zhah-DOHR luh DEHMANGSH mah-ting toot DOO",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I read only what I enjoy",
+      "french": "Je lis uniquement ce qui me plaît.",
+      "transliteration": "zhuh lee yUniKHMEN suh kee muh pleh",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I journal to clear my thoughts",
+      "french": "Je tiens un journal pour y voir clair.",
+      "transliteration": "zhuh tyen un zhoor-nal poor ee vwar kler",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I practice a little every day",
+      "french": "Je m’entraîne un peu, tous les jours.",
+      "transliteration": "zhuh mahn-trayn un puh too lay zhoor",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
+    },
+    {
+      "english": "I take photos, just for fun",
+      "french": "Je prends des photos, juste pour le plaisir.",
+      "transliteration": "zhuh prahN day fo-toh zhyst poor luh pleh-ziR",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-29T13:57:57.446877"
     }
   ],
-  "last_updated": "2026-11-28T13:52:10.532167"
+  "last_updated": "2026-11-29T13:57:57.446877"
 }
