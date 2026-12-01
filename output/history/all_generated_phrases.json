@@ -29339,7 +29339,399 @@
       "transliteration": "A-près le dé-jeu-né, je m é-loi-gne cinq mi-nu-tes.",
       "category": "Daily Routine",
       "generated_at": "2026-11-30T16:32:26.516422"
+    },
+    {
+      "english": "I like your vibe, it feels warm.",
+      "french": "J’aime ta vibe, elle est chaleureuse.",
+      "transliteration": "J’aim TA vaib, el est cha-LEU-REUZ.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can I practice saying hello with you?",
+      "french": "Je peux m’entraîner à te saluer avec toi ?",
+      "transliteration": "Je peux man-TRAIN-er a te sa-LUER avec toi ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "How do you like to be greeted?",
+      "french": "Comment tu préfères qu’on te salue ?",
+      "transliteration": "Com-ment tu pre-FÈ-res qu’on te sa-LUE ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Before we talk, can we be easy?",
+      "french": "Avant de parler, on peut faire simple, s’il te plaît ?",
+      "transliteration": "A-VANT de par-ler, on peut faiR sim-ple, s’il te PLÉAÎT ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Tell me your first name, please.",
+      "french": "Dis-moi ton prénom, s’il te plaît.",
+      "transliteration": "Dis-MOI ton pre-NOM, s’il te PLÉAÎT.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do you prefer friendly small talk or straight?",
+      "french": "Tu préfères qu’on fasse léger ou qu’on aille droit au but ?",
+      "transliteration": "Tu pré-FÈ-res qu’on fa-sse lé-GÈr ou qu’on al-le DROI au but ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Thanks for taking a moment with me.",
+      "french": "Merci d’avoir pris un moment avec moi.",
+      "transliteration": "MER-si d’a-voir pris un mo-MAN a-vec moi.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Show up, even if tired.",
+      "french": "Montre-toi, même si tu es fatigué.",
+      "transliteration": "MONTre-toi, mÊME si tu es FATigué.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Your effort counts, right now.",
+      "french": "Ton effort compte, tout de suite.",
+      "transliteration": "Ton EFfort COMPte, tout de SUITE.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Say the hard sentence first.",
+      "french": "Dis d’abord la phrase difficile.",
+      "transliteration": "Dis d’aBORd la FRAse difFIcile.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Let curiosity drive your practice.",
+      "french": "Laisse la curiosité guider ta pratique.",
+      "transliteration": "Laisse la cuRiOSIte guider ta PRAtiqe.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Set a 10-minute timer, start.",
+      "french": "Mets une minuterie de dix minutes, et démarre.",
+      "transliteration": "METS une miNIteRIE de dix miNUTES, e deMARRE.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Make progress by finishing, not perfecting.",
+      "french": "Avance en terminant, pas en perfectionnant.",
+      "transliteration": "A-vance en terMiNant, pas en perFECtionnant.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Repeat with confidence, even imperfectly.",
+      "french": "Répète avec confiance, même imparfait.",
+      "transliteration": "réPÈte avec CONfiance, mÊME imPARfait.",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can I get a room with a bathtub?",
+      "french": "Je peux avoir une chambre avec une baignoire ?",
+      "transliteration": "Je peux avoir une chambre avec une baignoire ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Is parking free for guests?",
+      "french": "Le parking est-il gratuit pour les clients ?",
+      "transliteration": "Le parKING est-il graTUIT pour les clients ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Where is the nearest supermarket nearby?",
+      "french": "Où se trouve le supermarché le plus proche ?",
+      "transliteration": "Où se trouve le superMARche le plus PROche ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do I need a key card for entry?",
+      "french": "Faut-il une carte-clé pour entrer ?",
+      "transliteration": "Faut-il une carte-CLÉ pour ENtrer ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Is there a quiet lobby to sit?",
+      "french": "Y a-t-il un coin calme dans le hall ?",
+      "transliteration": "Y a-t-il un COIN calme dans le hall ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can I store my suitcase here safely?",
+      "french": "Je peux laisser ma valise ici en toute sécurité ?",
+      "transliteration": "Je peux laisSER ma vaLIse ici en toute séCUrité ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "What’s the WiFi signal strength in my room?",
+      "french": "Le Wi-Fi capte bien dans ma chambre ?",
+      "transliteration": "Le wi-Fi CAPte bien dans ma chambre ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I brought extra napkins, just in case.",
+      "french": "J’ai apporté des serviettes en plus, au cas où.",
+      "transliteration": "Zhey a-pro-poortay deh ser-vy-et en ploo, oo kas oo",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Where’s the best spot for photos indoors?",
+      "french": "Où est le meilleur endroit pour des photos à l’intérieur ?",
+      "transliteration": "Ooh eh luh mehr-yeur on-dwah poor day fo-to ah len-teh-ryeur",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can we grab drinks before the crowd?",
+      "french": "On peut prendre un verre avant que tout le monde arrive ?",
+      "transliteration": "On peuh prondre un vair ah-van kuh toot luh mond arr-eev",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do you need help cutting cake?",
+      "french": "Tu veux que je t’aide à couper le gâteau ?",
+      "transliteration": "Tyoo veh kuh zhuh tayd ah koo-pay luh gah-teh-oh",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I love this theme, it’s so cohesive!",
+      "french": "J’adore ce thème, tout est vraiment harmonieux.",
+      "transliteration": "Zha-dor ruh suh tehm, toot eh vray-mohn ah-rrmo-nyuh",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Let me hang up these balloons.",
+      "french": "Je m’occupe d’accrocher ces ballons.",
+      "transliteration": "Zhuh mohk-yoop d’ak-kroh-sheh say bal-lon",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Is there a place to put gifts?",
+      "french": "Il y a un endroit pour déposer les cadeaux ?",
+      "transliteration": "eel ya un on-dwah por day-po-zay lay ka-doh",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Where is the fast security line?",
+      "french": "Où est la voie de sécurité rapide ?",
+      "transliteration": "Où est la VOIE de sé-cu-RITÉ ra-PIDE ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can you help me with the kiosk?",
+      "french": "Pouvez-vous m’aider avec la borne d’enregistrement ?",
+      "transliteration": "Pou-vez-vous m-ai-DER aVEC la bor-ne d’en-rE-GIS-tre-MENT ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I’m traveling with hand luggage only.",
+      "french": "Je voyage avec seulement du bagage cabine.",
+      "transliteration": "Je voy-Age aVEC seu-LE-mENT du ba-GAGE ca-BINE.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "My boarding pass is not showing.",
+      "french": "Ma carte d’embarquement ne s’affiche pas.",
+      "transliteration": "Ma car-te d’em-bar-QUEMENT ne s’af-FI-che pas.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do you have Wi-Fi in the terminal?",
+      "french": "Il y a du Wi-Fi dans le terminal ?",
+      "transliteration": "Il y a du wi-FI DANS le ter-MI-NAL ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Where are the power outlets to charge?",
+      "french": "Où se trouvent les prises pour charger ?",
+      "transliteration": "Où se trouVENT les pri-zes pour char-ger ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Is there a quiet place near this gate?",
+      "french": "Y a-t-il un endroit calme près de cette porte ?",
+      "transliteration": "Y a-t-il un en-droit CALME près de CET-te por-te ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do it scared, then soften your grip.",
+      "french": "Fais-le quand même, même si tu as peur, puis relâche la pression.",
+      "transliteration": "Fais-le QUAND MÊME, même si TU as PEUR, puis reLAÎCHE la PRESsion.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Small steps count, even today.",
+      "french": "Les petits pas comptent, même aujourd’hui.",
+      "transliteration": "Les PEtits PAS compTENT, même auJOURd’hui.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Say it, even if your voice shakes.",
+      "french": "Dis-le, même si ta voix tremble.",
+      "transliteration": "Dis-le, même si TA voix tremBLE.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Breathe first, choose your next move.",
+      "french": "Respire d’abord, puis choisis ta prochaine action.",
+      "transliteration": "ResPIRe d’aBORd, puis CHOisis ta proCHAINE acTION.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "You can be gentle and brave.",
+      "french": "Tu peux être doux, et brave.",
+      "transliteration": "Tu peUX être DOUX, et BRAVE.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Take the call, not the avoidance.",
+      "french": "Rappelle, au lieu d’éviter l’appel.",
+      "transliteration": "RapPELLE, au lieu d’éviTER l’apPEL.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Let your courage be quiet today.",
+      "french": "Aujourd’hui, laisse ton courage être discret.",
+      "transliteration": "AUjourd’hui, LAISse ton couRAge être disCRET.",
+      "category": "Courage",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I pause before I react.",
+      "french": "Je fais une pause avant de réagir.",
+      "transliteration": "Je fais une PAUSE a-vant de re-AGIR.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Let your eyes soften, now.",
+      "french": "Adoucis ton regard, maintenant.",
+      "transliteration": "a-dou-CIS ton re-GARD, MAINTenant.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "My body knows how to settle.",
+      "french": "Mon corps sait comment s’apaiser.",
+      "transliteration": "mon CORPS sait com-MENT sA-peiZEr.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I speak to myself with care.",
+      "french": "Je me parle avec douceur.",
+      "transliteration": "je me PARLE a-vec DOU-ceur.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I choose one deep, slow breath.",
+      "french": "Je choisis une respiration lente et profonde.",
+      "transliteration": "je CHOisis une res-pi-ra-SION len-te et pro-FONde.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I return to calm, again.",
+      "french": "Je reviens au calme, encore et encore.",
+      "transliteration": "je re-Viens au CALME, en-COR et en-COR.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Quietly, I unclench my whole body.",
+      "french": "Je relâche tout mon corps, doucement.",
+      "transliteration": "je re-LÂche tout mon CORPS, dou-cHEment.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "How do I reach this address?",
+      "french": "Comment aller à cette adresse, s’il vous plaît ?",
+      "transliteration": "KomMEnt aLLé a séTTE adRES, sil vous plé",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Is there a shortcut nearby?",
+      "french": "Y a-t-il un raccourci par ici ?",
+      "transliteration": "Ya-t-il un rakOUR-si par i-si",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Can you give me directions?",
+      "french": "Pouvez-vous me donner l’itinéraire ?",
+      "transliteration": "PouVé-vu me DON-né li-TI-né-RER",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Which exit should I take?",
+      "french": "Quel est la sortie à prendre ?",
+      "transliteration": "Kel è la SOUr-ti a prenDR",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Where is the nearest crossing?",
+      "french": "Où se trouve le passage le plus proche ?",
+      "transliteration": "Ou se trouV le pasSAZ li plü proCHE",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "Do I go by the river?",
+      "french": "Je passe par le fleuve ou pas ?",
+      "transliteration": "Je pas par le flèV ou pa",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I’m looking for a pedestrian street.",
+      "french": "Je cherche une rue piétonne, s’il vous plaît.",
+      "transliteration": "Je shERsh un ru pié-toNN, sil vous plé",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T23:30:02.224729"
     }
   ],
-  "last_updated": "2026-11-30T16:32:26.516422"
+  "last_updated": "2026-12-01T23:30:02.224729"
 }
