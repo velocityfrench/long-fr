@@ -29731,7 +29731,399 @@
       "transliteration": "Je shERsh un ru pié-toNN, sil vous plé",
       "category": "Asking for Directions",
       "generated_at": "2026-12-01T23:30:02.224729"
+    },
+    {
+      "english": "I choose calm when it matters",
+      "french": "Je choisis le calme, même maintenant.",
+      "transliteration": "Je choisis le CALME, mÊME mainTENant.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "My inner voice is on my side",
+      "french": "Ma voix intérieure m’encourage, sans juger.",
+      "transliteration": "Ma VOIX inTÉRIEure m’enCOURAGE, sans JUGER.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I’m allowed to want more",
+      "french": "J’ai le droit d’avoir envie de plus.",
+      "transliteration": "J’ai le DROIT d’aVOIR enVIE de PLUS.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "One task done, I feel proud",
+      "french": "Quand une chose est finie, je me félicite.",
+      "transliteration": "Quand une CHOSE est FINie, je me fÉliCITE.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I protect my energy, quietly",
+      "french": "Je protège mon énergie, sans explication.",
+      "transliteration": "Je proTÈGE mon ÉNERgie, sans exPLIcaTION.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Joy lives in my next step",
+      "french": "La joie se trouve dans mon prochain pas.",
+      "transliteration": "La JOIE se TROUVE dans mon proCHAIN pas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I can learn without being perfect",
+      "french": "J’apprends, même imparfaite, et ça va.",
+      "transliteration": "J’apPREnds, mÊME imPARfaiTE, et ça va.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I keep my goal in sight.",
+      "french": "Je garde mon objectif en vue.",
+      "transliteration": "je GAR-de mon ob-jectif en VUE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Tiny wins, big momentum today.",
+      "french": "Des petites victoires, et ça avance.",
+      "transliteration": "des pe-ti-tes vic-toi-res, et ça aVANCE",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I write it down, then do it.",
+      "french": "Je l’écris, puis je le fais.",
+      "transliteration": "je l’ECRIS, puis je le FAIS",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "When it’s hard, I go anyway.",
+      "french": "Quand c’est dur, j’y vais quand même.",
+      "transliteration": "quan sé DUR, j’y VAIS quan mêME",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I don’t wait for motivation.",
+      "french": "Je ne dépends pas de la motivation.",
+      "transliteration": "je ne DE-pends pas de la mo-ti-va-tion",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I reset, I try again, quickly.",
+      "french": "Je me remets en route, et j’essaie encore.",
+      "transliteration": "je me re-mets an ROUTE, et j’ESSA-ie en-COR",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "One minute of effort counts.",
+      "french": "Une minute d’effort compte.",
+      "transliteration": "u-ne mi-nute d’ef-FORT comp te",
+      "category": "Perseverance",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Make room for doubt, act anyway.",
+      "french": "Fais de la place au doute, puis avance quand même.",
+      "transliteration": "Fais de la place au DOUTE, puis aVAnce quand MÊME.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Slow is smooth, smooth is fast.",
+      "french": "La lenteur est fluide, et le fluide va vite.",
+      "transliteration": "La lenTEUR est FLUide, et le FLUide va VITE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Your yes should feel safe.",
+      "french": "Un oui qui rassure, ça compte.",
+      "transliteration": "Un oui qui rassure, ça COMpte.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Honor rest, it restores your mind.",
+      "french": "Respecte le repos, il remet ton esprit d’aplomb.",
+      "transliteration": "ResPECTe le rePOS, il reMET ton esPRIT d’Aplomb.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Don’t bargain with your future self.",
+      "french": "Ne négocie pas avec ton futur.",
+      "transliteration": "Ne néGOcie pas avec ton FuTUR.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Choose honesty that protects relationships.",
+      "french": "Dis vrai, mais avec tact pour protéger le lien.",
+      "transliteration": "Dis VRAI, mais avec TACT pour proTÉger le LIEN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "When stuck, ask better questions.",
+      "french": "Si tu bloques, pose de meilleures questions.",
+      "transliteration": "Si tu BLOques, pose de MEiLLeures quesTIONS.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Joy shows up in today’s small steps.",
+      "french": "La joie arrive par mes petites étapes d’aujourd’hui.",
+      "transliteration": "La joiE ARRive par mes pETites ETapes d’aujourdhui.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I let joy be my compass, now.",
+      "french": "Je laisse la joie guider mes choix, maintenant.",
+      "transliteration": "Je laISse la joiE guiDER mes choiX, mainTENant.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I smile first, then my mood follows.",
+      "french": "Je souris d’abord, puis mon humeur suit.",
+      "transliteration": "Je souRIS d’abord, puis mon HUMeur SUI t.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Joy is safer than self-judgment.",
+      "french": "La joie est plus sûre que l’auto-jugement.",
+      "transliteration": "La joiE est pluS sÛrE que l’auto-JUGement.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I celebrate progress, even when it’s messy.",
+      "french": "Je célèbre les progrès, même quand c’est brouillon.",
+      "transliteration": "Je cÉlèbre les PROgrès, mêME quand c’est brouILLon.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Today I choose presence over performance.",
+      "french": "Aujourd’hui, je choisis d’être présent plutôt que performant.",
+      "transliteration": "Aujourdhui, je chOI s iD être PRé sent plU tÔ t que perFORmant.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "My joy grows when I accept my pace.",
+      "french": "Ma joie grandit quand j’accepte mon rythme.",
+      "transliteration": "Ma joiE granDIT quand jaCcepte mon RYthme.",
+      "category": "Joy",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Start with one deep breath, now.",
+      "french": "Commence par une grande respiration, maintenant.",
+      "transliteration": "KOMMENCe par une GRANde resPIRAtion, MAINTENant.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Clean up your thoughts, then act.",
+      "french": "Désencombre tes pensées, puis agis.",
+      "transliteration": "DezenCOMbre tes penSEES, puis aGis.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Say the truth, gently, today.",
+      "french": "Dis la vérité, avec douceur, aujourd’hui.",
+      "transliteration": "Dis la veRITE, aVEK douCEUR, aujourDUi.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Choose one task, ignore the rest.",
+      "french": "Choisis une seule tâche, le reste attend.",
+      "transliteration": "CHOisis une SEULe TACHE, le REste atTEND.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Your pace is valid, keep going.",
+      "french": "Ton rythme est valable, continue.",
+      "transliteration": "Ton RYTHme est valAble, contiNUE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Ask, what would calm me right now?",
+      "french": "Demande-toi ce qui me calmerait, maintenant.",
+      "transliteration": "DeMande-toi ce qui me calMErait, MAINTENant.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Turn pressure into a single next step.",
+      "french": "Transforme la pression en une prochaine étape.",
+      "transliteration": "TransFORme la presSION en une proCHAINE eTAPE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "You listen before giving advice",
+      "french": "Tu m’écoutes avant de me conseiller.",
+      "transliteration": "Tu M’Ecoutes AVANT de me CONSeiller.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "We vent, then we reset",
+      "french": "On se vide le cœur, puis on repart à zéro.",
+      "transliteration": "On se VIDE le CŒUR, puis on rePART à ZÉRO.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Your humor turns bad days around",
+      "french": "Ton humour retourne mes mauvais jours.",
+      "transliteration": "Ton HU-MEUR reTOURNE mes Mauvais JOURS.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "You never rush my feelings",
+      "french": "Tu ne me presses jamais, pour mes émotions.",
+      "transliteration": "Tu ne me PRESses jaMAIS, pour mes ÉMOtions.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "We share comfort, not judgment",
+      "french": "On se soutient sans jugement.",
+      "transliteration": "On se SOUTient sans JUgeMENT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "You remember the little things",
+      "french": "Tu te rappelles des petites choses.",
+      "transliteration": "Tu te rapPELLES des PE-tites CHOSES.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Call me when you need me",
+      "french": "Appelle-moi quand tu as besoin de moi.",
+      "transliteration": "AP-pelle-MOI quand tu as BEZoin de MOI.",
+      "category": "Friendship",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Where do I tap in?",
+      "french": "Où je dois valider, s’il vous plaît ?",
+      "transliteration": "Ou ZHU duh vuh-li-DAY, seel voo pleh ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Is there a late-night bus?",
+      "french": "Il y a des bus de nuit, tard le soir ?",
+      "transliteration": "Ee-lee ya de bus duh nwee, tahr duh swar ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Can I take this line today?",
+      "french": "Cette ligne roule aujourd’hui, oui ou non ?",
+      "transliteration": "Sayt-TEEN leen rool oh-zhoor- Dwee, ee oo non ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Does the bus stop at Gare du Nord?",
+      "french": "Le bus s’arrête à la gare du Nord ?",
+      "transliteration": "luh bus saar-ET ah la gar due NOrd ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Which stop for the museum?",
+      "french": "Quelle station pour le musée ?",
+      "transliteration": "KEL stat-yon pour luh MYU-zay ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Can I change here?",
+      "french": "Je peux correspondre ici, s’il vous plaît ?",
+      "transliteration": "zhuh peuh kor-RESPON-dr eh-ss-ee, seel voo pleh ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "How long is this ride?",
+      "french": "C’est combien de temps jusqu’à destination ?",
+      "transliteration": "Say kohm-byen duh tanh-zuh keeysk a des-ti-na-syon ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I’ll take a plain croissant, please.",
+      "french": "Je prends un croissant nature, s’il vous plaît.",
+      "transliteration": "Je PRENDS un CROISSANT naTURE, sil vous PLAIT.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "What pastries are still warm?",
+      "french": "Quelles viennoiseries sont encore chaudes ?",
+      "transliteration": "QUELLES vie NOISE rieS sont enCORE CHAUDES ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Can I get a chai tea latte?",
+      "french": "Je peux avoir un chai latte, s’il vous plaît ?",
+      "transliteration": "Je peux aVOIR un chai LATTE, sil vous PLAIT ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Do you have lemon bars today?",
+      "french": "Vous avez des barres au citron aujourd’hui ?",
+      "transliteration": "VOUS aVEZ des BARRES au ciTRON au JOURD’HUI ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Could I try the hazelnut spread?",
+      "french": "Je peux goûter la pâte à la noisette ?",
+      "transliteration": "Je peux GOÛTER la PÂTE a la NOIsette ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "I’m looking for something gluten free",
+      "french": "Je cherche quelque chose sans gluten, s’il vous plaît.",
+      "transliteration": "Je cherche quel que CHOSE SANS GLO TEN, sil vous PLAIT.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Is the coffee freshly brewed now?",
+      "french": "Le café est-il fraîchement préparé maintenant ?",
+      "transliteration": "Le caFÉ est-il FRaise ment PREPARÉ mainTENANT ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-03T04:35:55.269719"
     }
   ],
-  "last_updated": "2026-12-01T23:30:02.224729"
+  "last_updated": "2026-12-03T04:35:55.269719"
 }
