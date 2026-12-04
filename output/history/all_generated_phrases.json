@@ -30123,7 +30123,399 @@
       "transliteration": "Le caFÉ est-il FRaise ment PREPARÉ mainTENANT ?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-03T04:35:55.269719"
+    },
+    {
+      "english": "Let’s reserve a table first",
+      "french": "On réserve une table d’abord, puis on voit",
+      "transliteration": "On réZÈRVE une TABLE d’abord, puis on VOIT",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I’ll send options by evening",
+      "french": "Je te proposerai des options ce soir, promis",
+      "transliteration": "Je te proPO seRAI des opTIONS ce SOIR, proMIS",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Do we need tickets in advance?",
+      "french": "Faut-il prendre les billets à l’avance ?",
+      "transliteration": "Faut-il PRendre les BI-llets à l’AVance ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Let’s confirm the address today",
+      "french": "On confirme l’adresse aujourd’hui, s’il te plaît",
+      "transliteration": "On CON-FIRME l’ADRESSE au-jourD’HUI, s’il te PLAÎT",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "What time do you feel free?",
+      "french": "À quelle heure tu es dispo, à peu près ?",
+      "transliteration": "À QUELLE heure tu es disPO, à PEU près ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I want a plan with backups",
+      "french": "J’aimerais un plan avec des solutions de rechange",
+      "transliteration": "J’aiME-raIs un PLAN avec des soLUtions de reCHANge",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Can we adjust if it rains?",
+      "french": "On prévoit un plan B si jamais il pleut",
+      "transliteration": "On préVOIT un plan B si jaMAIS il PLEUT",
+      "category": "Making Plans",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Thanks for your honesty, it helped",
+      "french": "Merci pour ton honnêteté, ça m'a aidé",
+      "transliteration": "mehr-SSY poor ton on-neh-tay-tay, sa ma eh-day-eh",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I really appreciate your follow-up",
+      "french": "Je te remercie pour ton suivi",
+      "transliteration": "juh tuh ruh-mehr-see poor ton soo-vee",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Thank you for the gentle reminder",
+      "french": "Merci pour ce rappel tout en douceur",
+      "transliteration": "mehr-SSY poor suh ruh-PEL too tawn doo-seur",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "You saved my day, seriously",
+      "french": "Tu m'as sauvé la journée, vraiment",
+      "transliteration": "tyu mah sau-vay lah zhoor-nay, vreh-mahn",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Thanks for your quick, thoughtful help",
+      "french": "Merci pour ton aide rapide et réfléchie",
+      "transliteration": "mehr-SSY poor ton ayd rah-pid ay ray-flay-shi",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I appreciate your calm in the storm",
+      "french": "Je te remercie pour ton calme dans la tempête",
+      "transliteration": "juh tuh ruh-mehr-see poor ton kahlm dahn la tohn-payt",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Thank you for standing up for me",
+      "french": "Merci d'avoir pris ma défense",
+      "transliteration": "mehr-SSY d'ah-VOIR pree mah day-fans",
+      "category": "Gratitude",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Yes, that works for me.",
+      "french": "Oui, ça me convient.",
+      "transliteration": "Oui, ça me CON-vient.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I agree, but not entirely.",
+      "french": "Je suis d'accord, mais pas totalement.",
+      "transliteration": "Je suis d_acCORD, mais pas to TA-le-ment.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I can get behind that idea.",
+      "french": "Je peux voir ça autrement.",
+      "transliteration": "Je peux voir ça AU-tre-MENT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Fair point, I’ll rethink it.",
+      "french": "Tu as raison, je vais y réfléchir.",
+      "transliteration": "Tu aS raI-zon, je vais y re-FLE-chir.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "french": "Je t'entends, mais je ne suis pas d'accord.",
+      "transliteration": "Je t'en-TENDS, mais je ne suis pas d_aCcord.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Honestly, I think you’re wrong.",
+      "french": "Honnêtement, je pense que tu te trompes.",
+      "transliteration": "ON-nête-ment, je pense que tu te trom-PES.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "That’s not how I see it.",
+      "french": "Ce n'est pas comme je le vois.",
+      "transliteration": "Ce n_est pas comME je le VOis.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I feel at ease with you.",
+      "french": "Je me sens à l’aise avec toi.",
+      "transliteration": "zhuh muh san zah-LEEZ ayk toh",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I m bursting with good news.",
+      "french": "Je déborde de bonnes nouvelles.",
+      "transliteration": "zhuh DAY-bord duh BON-nuh new-vell",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "That was sweet, it made me smile.",
+      "french": "C’était gentil, ça m’a fait sourire.",
+      "transliteration": "say-TAY zhahn-TEEL, sah mah fay soo-ree-er",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I m anxious about the unknown.",
+      "french": "Je suis anxieux",
+      "transliteration": "zhuh swee anks-yeuh/ anks-yeuz ah kooz duh lan-kon-nue",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I can t stop replaying it.",
+      "french": "Je n’arrive pas à arrêter d’y penser.",
+      "transliteration": "zhuh nar-REEV pah ah ah-retay day ee pan-say",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I m a little jealous, honestly.",
+      "french": "Je suis un peu jaloux, honnêtement.",
+      "transliteration": "zhuh swee un puh zha-loo, on-net-man",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I m furious about what happened.",
+      "french": "Je suis furieux",
+      "transliteration": "zhuh swee foo-ree-uh/ foo-ree-uz ah pro-poz duh suh kee ayz ah-ree-vay",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Sorry, the line is bad",
+      "french": "Désolé, la ligne est mauvaise.",
+      "transliteration": "DÉ-solé, la LINE est MAu-vaise.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Can you give me your hours?",
+      "french": "Vous pouvez me dire vos horaires, s il vous plaît ?",
+      "transliteration": "Vous pou-vez me dire vos ho-RAI-res, s il vous plaît ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I sent a voice message",
+      "french": "Je viens d envoyer un message vocal.",
+      "transliteration": "Je viens d en-VOyer un mes-SA-ge VO-cal.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Text me when you land",
+      "french": "Envoie-moi un message quand vous atterrissez.",
+      "transliteration": "En-VOI-e-moi un MES-sage quand vous at-TER-rissez.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Could we reschedule for tomorrow?",
+      "french": "On peut reporter à demain, s il vous plaît ?",
+      "transliteration": "On peut re-por-TER à de-main, s il vous plaît ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I need to speak with you now",
+      "french": "J ai besoin de vous parler tout de suite.",
+      "transliteration": "J ai be-SOIN de vous par-ler tout de SUITE.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Thanks, got your message",
+      "french": "Merci, j ai bien reçu ton message.",
+      "transliteration": "MER-ci, j ai bien re-CU ton MES-sage.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I fall for you, again.",
+      "french": "Je tombe amoureux de toi, encore.",
+      "transliteration": "je TOMB e amoureux de toi, ENCORE",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Your love feels like fresh air.",
+      "french": "Ton amour, ça fait entrer l’air frais.",
+      "transliteration": "ton AMOUR, ça FAI t en trer l’air FRAIS",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "When you kiss, time softens.",
+      "french": "Quand tu m’embrasses, le temps ralentit.",
+      "transliteration": "QUAND tu m’em B RASSES, le TEMPS ralen TIT",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "You turn ordinary days into ours.",
+      "french": "Tu transformes les jours ordinaires en nous.",
+      "transliteration": "tu trans FOR MES les JOURS or DI naires en NOUS",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Let’s build a calm forever.",
+      "french": "Construisons un avenir tranquille, pour toujours.",
+      "transliteration": "cons TRUIS ons un a VE nir tran QUI LLE, pour TOUJOURS",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I want your hand in mine.",
+      "french": "Je veux ta main dans la mienne.",
+      "transliteration": "je VEUX ta MAIN dans la MIENNE",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "You make my stress melt away.",
+      "french": "Tu fais fondre mon stress, en silence.",
+      "transliteration": "tu fai fondre mon STRESS, en SI lence",
+      "category": "Love",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I’m sorry, I didn’t mean that.",
+      "french": "Pardon, je ne voulais pas dire ça.",
+      "transliteration": "PAHR-don, je ne vole-EE-rah pas de-REE sah",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I hear you, I’m truly sorry.",
+      "french": "Je t’ai écouté, je suis vraiment désolé.",
+      "transliteration": "zhuh te-eh kouteh, zhuh swee vray-maan deh-ZOH-lay",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I messed up, but I’ll fix it.",
+      "french": "J’ai fait une erreur, mais je vais arranger ça.",
+      "transliteration": "zheh feyt un EH-ruhr, may zhuh vay ar-RAN-jay sah",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Please, don’t take it that way.",
+      "french": "S’il te plaît, ne le prends pas comme ça.",
+      "transliteration": "sil te plait, nə luh prahn pa khom sah",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Sorry, that came out more harshly.",
+      "french": "Pardon, ça a sonné plus dur que prévu.",
+      "transliteration": "PAHR-don, sa ah son-NAY plü dur kuh preh-vyü",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "You’re right, I was out of line.",
+      "french": "Tu as raison, j’ai dépassé les bornes.",
+      "transliteration": "tyuh ah ray-zon, zheh day-pay-say lay BOR-nuh",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "I’m sorry, I didn’t understand earlier.",
+      "french": "Désolé, je n’avais pas compris avant.",
+      "transliteration": "deh-ZOH-lay, zhuh navaye pah kohn-PREE avan",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "It smells like rain, doesn't it?",
+      "french": "Ça sent la pluie, tu crois ?",
+      "transliteration": "Sa SENT la pluie, tu CROIS ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Sun's out, are we lucky today?",
+      "french": "Le soleil revient, on a de la chance ?",
+      "transliteration": "Le SOLEIL reVIENT, on a de LA chance ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Have you noticed it’s getting brighter?",
+      "french": "Tu as remarqué, ça s’éclaircit ?",
+      "transliteration": "Tu as reMARqué, ça sEclaircit ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "That rain tap at the window!",
+      "french": "On dirait que ça claque sur la fenêtre.",
+      "transliteration": "On DIRait que ça CLAQUE sur la FENêtre.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "Do you smell smoke in the air?",
+      "french": "Tu sens l’odeur de fumée, là ?",
+      "transliteration": "Tu sens lODEur de fuMEE, LA ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "My app says thunder later.",
+      "french": "Mon appli annonce du tonnerre plus tard.",
+      "transliteration": "Mon aPPLI anNOnce du TONnerre plus TARD.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
+    },
+    {
+      "english": "The clouds look heavier than before.",
+      "french": "Les nuages ont l’air plus lourds qu’avant.",
+      "transliteration": "Les NUAges ont l’air plus LOURDS qu’aVANT.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-04T05:48:00.946260"
     }
   ],
-  "last_updated": "2026-12-03T04:35:55.269719"
+  "last_updated": "2026-12-04T05:48:00.946260"
 }
