@@ -30907,7 +30907,399 @@
       "transliteration": "une rePONSE lenTE, c’est ausSi du proGRES",
       "category": "Patience",
       "generated_at": "2026-12-05T14:00:31.175633"
+    },
+    {
+      "english": "I need help choosing the right medicine",
+      "french": "J’ai besoin d’aide pour choisir le bon médicament.",
+      "transliteration": "Jai BED-zoin DAI-d pour shwah-zeer luh bon meh-dee-KA-MAN.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Can a pharmacist advise me?",
+      "french": "Un pharmacien peut-il me conseiller ?",
+      "transliteration": "Un far-ma-SYAHN peuh-TEEL muh con-SAY-yee.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Do you have this in stock?",
+      "french": "Vous l’avez en stock, s’il vous plaît ?",
+      "transliteration": "Voo lah-VEY n stoke, seel voo pleh.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Is there a cheaper alternative?",
+      "french": "Existe-t-il une alternative moins chère ?",
+      "transliteration": "ex-eeST de-t-eel une al-TER-nah-teev mwens SHER.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I want to buy without prescription",
+      "french": "Je voudrais l’acheter sans ordonnance.",
+      "transliteration": "Zhuh voo-dreh l-ah- SHE-teh sahn or-don-ANS.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Is this medicine for pain?",
+      "french": "Ce médicament est pour la douleur, c’est ça ?",
+      "transliteration": "seuh meh-dee-KA-MAN eh store la doo-ler, say-sah.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I have nausea, what can I take?",
+      "french": "J’ai des nausées, je peux prendre quoi ?",
+      "transliteration": "Zhaye deh NAW-say, zhuh peuh prehn-DRAH kwa.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I’m having trouble speaking clearly",
+      "french": "J’ai du mal à parler clairement, tout de suite.",
+      "transliteration": "zhe meul à par-lay klar-mann, tout de suite.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Call 112, I feel very ill",
+      "french": "Appelez le 112, je me sens très mal.",
+      "transliteration": "a-pel-eh le dou-zuhn dou, je me sen tre mal.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "My skin is breaking out fast",
+      "french": "J’ai une éruption rapide sur tout le corps.",
+      "transliteration": "zhe eh-ruhp-sion ra-pid sur tout l kor.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I think I might have food poisoning",
+      "french": "Je pense que j’ai une intoxication alimentaire.",
+      "transliteration": "je pan-she k zhe ai une in tok-si-ka-sy-on al-men-ter.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I can’t stop vomiting, please help",
+      "french": "Je n’arrive plus à arrêter de vomir, aidez-moi.",
+      "transliteration": "je nar-riv pluz a a rra-tay de vo-mir, ay-day mwah.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I drank something chemical, help now",
+      "french": "J’ai bu un produit chimique, aidez-moi tout de suite.",
+      "transliteration": "zhe beeuhn pro-dui chimik, ay-day mwah tout de suite.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "My throat burns after swallowing",
+      "french": "Ma gorge brûle après avoir avalé.",
+      "transliteration": "ma gorj brul aprè ave-ir a-va-lay.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Can you pick up groceries later?",
+      "french": "Tu peux passer au supermarché plus tard, s’il te plaît ?",
+      "transliteration": "Tu peux PASSER au su-per-mar-ché plus TARD, s’il te PLAÎT ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I found the missing socks.",
+      "french": "J’ai retrouvé les chaussettes perdues.",
+      "transliteration": "J’ai re- TROU-vé les shos-settes per-DU-es.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Where do we keep the light bulbs?",
+      "french": "On met les ampoules où, au juste ?",
+      "transliteration": "On met les am-POULes où, au JUSTE ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Do you want pizza or pasta tonight?",
+      "french": "Tu préfères pizza ou pâtes ce soir ?",
+      "transliteration": "Tu pré-fè-res PIZ-za ou PÂtes ce SOIR ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I’ll help clean the kitchen after.",
+      "french": "Je t’aide à nettoyer la cuisine après, promis.",
+      "transliteration": "Je t’ai-dE à net-to-yer la cui-si-ne a-prÈS, PRO-mis.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "The kids are asleep, finally.",
+      "french": "Les enfants dorment enfin, pour de bon.",
+      "transliteration": "Les en-FANTS dor-ment en-FIN, pour de BON.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Can you call my mom back?",
+      "french": "Tu peux rappeler ma mère, s’il te plaît ?",
+      "transliteration": "Tu peux raPPE-lER ma MÈRE, s’il te PLAÎT ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I focus on what I can control.",
+      "french": "Je me concentre sur ce que je peux contrôler.",
+      "transliteration": "Je me CONcentre sur ce que je peux CONtrôler.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "My habits support my goals, quietly.",
+      "french": "Mes habitudes soutiennent mes objectifs, discrètement.",
+      "transliteration": "Mes HABItudes souTIENNent mes obJECTifs, disCRÈte-ment.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I turn effort into momentum daily.",
+      "french": "Je transforme l’effort en élan chaque jour.",
+      "transliteration": "Je transFORME l’efFORT en Élan CHAque jour.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Small steps, big confidence, real results.",
+      "french": "Petits pas, grande confiance, vrais résultats.",
+      "transliteration": "Pe-tits PAS, granDE CONfiance, VRAIS réSUltats.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I keep showing up, no drama.",
+      "french": "Je continue à me présenter, sans drame.",
+      "transliteration": "Je contINUE à me PRÉsenTER, sans drame.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I choose action over worrying right now.",
+      "french": "Je choisis l’action plutôt que l’inquiétude maintenant.",
+      "transliteration": "Je CHOisis l’acTION pluTÔt que l’inQUIÉtude mainTEnant.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I finish strong, even on tired days.",
+      "french": "Je termine fort, même quand je suis fatigué.",
+      "transliteration": "Je terMINE fort, même quand je suis faTIgué.",
+      "category": "Success",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "What do they do before the meal?",
+      "french": "Que font-ils avant de commencer le repas ?",
+      "transliteration": "Kë føn-TIL avan de komAnse lə repa",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Is this dance for everyone here?",
+      "french": "Cette danse, c’est pour tout le monde ici ?",
+      "transliteration": "Sèt danz, sè pou tour lə mond is i",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Can I learn the chorus with you?",
+      "french": "Je peux apprendre le refrain avec vous ?",
+      "transliteration": "Je puhZ anprAn drə rëfrin avèk vuz",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I love the way they pass plates.",
+      "french": "J’adore la façon dont ils se passent les plats.",
+      "transliteration": "Ja-dor la fa-SÕ dõ til sə pas",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "What’s the meaning of these lanterns?",
+      "french": "Quelle est la signification de ces lanternes ?",
+      "transliteration": "Kèl est la siɲifi-kasjɔ̃ de sè lan-tèrn",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Do you bless the food together first?",
+      "french": "Vous bénissez le repas ensemble d’abord ?",
+      "transliteration": "Vu bè-nisez lə repa an-sanbl do-or",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Where do the musicians usually sit?",
+      "french": "Où s’installent d’habitude les musiciens ?",
+      "transliteration": "U s-e-staL dabi-tyd ləz myzi-sjɛ̃",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I check in before I push.",
+      "french": "Je fais une vérification avant d’insister.",
+      "transliteration": "Je fais une VERIFICATION avant d’INSISTER.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Work yes, but I need softness too.",
+      "french": "Du travail, oui, mais j’ai aussi besoin de douceur.",
+      "transliteration": "Du TRAVAIL, oui, mais j’ai AUSSI BESOIN de DOUCEUR.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I end tasks on purpose, not burnout.",
+      "french": "Je termine à dessein, sans me consumer.",
+      "transliteration": "Je TERmine à DESSEIN, sans me CONSUmer.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I notice my tension, then breathe it out.",
+      "french": "Je remarque la tension, puis je l’expire calmement.",
+      "transliteration": "Je reMARque la TENsion, puis je l’EXPIRE CALmement.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "One priority at a time, gently.",
+      "french": "Une priorité à la fois, doucement.",
+      "transliteration": "Une PRIOrite à la FOIS, DOUcement.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I choose calm decisions over rushed ones.",
+      "french": "Je choisis des décisions calmes plutôt que pressées.",
+      "transliteration": "Je choisis des deCI sions caLMES plutôt que PRESsées.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I lighten my schedule to stay steady.",
+      "french": "J’allège mon planning pour rester stable.",
+      "transliteration": "J’aLLÈGE mon PLANNing pour rester STAble.",
+      "category": "Balance",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Borrow wonder from everyday moments",
+      "french": "Emprunte l’émerveillement aux petits instants",
+      "transliteration": "eMPRUNTE le MERveilleMENT aux peTITS inSTANTS",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Open a notebook, write freely",
+      "french": "Ouvre un carnet, écris sans te juger",
+      "transliteration": "Ouvre un CARnet, ECRIS sans te JUger",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Collect phrases you love, keep them",
+      "french": "Collectionne les phrases qui te touchent, garde-les",
+      "transliteration": "COLlectionNE leS PHRASES qui te TTouchent, GARde-LES",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Change your routine, invite fresh ideas",
+      "french": "Change ta routine, pour faire entrer des idées neuves",
+      "transliteration": "CHANge ta RUtiNE, pour faiRE enTRER des iDEES neuVES",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Let curiosity lead your next action",
+      "french": "Laisse la curiosité guider ton prochain geste",
+      "transliteration": "LAISse la CURioSITe guiDER ton proCHAIN gE STE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "When stuck, ask, what matters most",
+      "french": "Si tu bloques, demande-toi ce qui compte vraiment",
+      "transliteration": "Si tu BLOques, deMANde-toi ce qui COMpte vraiMENT",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "Call someone, sparks happen in talk",
+      "french": "Appelle quelqu’un, les étincelles naissent souvent dans la discussion",
+      "transliteration": "apPELle quelQU’un, les eTINcelLES naisSENT souVENT dans la disCUssion",
+      "category": "Inspiration",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I hit the gym after work",
+      "french": "Je vais à la salle de sport après le travail,",
+      "transliteration": "j’VAIS a la SALT de SPOR apRÈ le traVAIL",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I bake bread on rainy days",
+      "french": "Je fais du pain quand il pleut,",
+      "transliteration": "j’FÈ du pAIN kAN il pLØT",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I dance to reset my mood",
+      "french": "Je danse pour remettre mon humeur à zéro,",
+      "transliteration": "j’DANS pouR reMETtre mon HY-MUR a ZÉ-ro",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I try hiking trails near home",
+      "french": "Je pars marcher sur des sentiers près de chez moi,",
+      "transliteration": "j’PAR mar-CHE sur des SANT-yay prÈ de schÈz mwa",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I do a puzzle when it s quiet",
+      "french": "Je fais un puzzle quand tout est calme,",
+      "transliteration": "j’FÈ un puZEL kAN touT È kalm",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I practice French with real people",
+      "french": "Je discute en français avec des gens,",
+      "transliteration": "j’dis-KUT an fran-SÉ aVÈK des zAN",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I watch sunsets, then breathe slowly",
+      "french": "Je regarde le coucher du soleil, puis je respire doucement,",
+      "transliteration": "j’REGarD le kou-CHÉ du sO-soleil, pui je res-PIR du-SO-man",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-06T14:11:08.153952"
     }
   ],
-  "last_updated": "2026-12-05T14:00:31.175633"
+  "last_updated": "2026-12-06T14:11:08.153952"
 }
