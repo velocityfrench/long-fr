@@ -31299,7 +31299,399 @@
       "transliteration": "j’REGarD le kou-CHÉ du sO-soleil, pui je res-PIR du-SO-man",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-06T14:11:08.153952"
+    },
+    {
+      "english": "I’m not stuck, I’m resetting.",
+      "french": "Je ne suis pas coincé, je repars.",
+      "transliteration": "Je ne suis pas coINCÉ, je rePARs.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I’ll text back, one step at a time.",
+      "french": "Je réponds, un petit pas après l’autre.",
+      "transliteration": "Je réPONDS, un PEtiT pas aPRÈS l’auTRE.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Tomorrow can be different, I’ll try.",
+      "french": "Demain peut être différent, je tente.",
+      "transliteration": "DEmain peut ÊTRE difféRENT, je TENte.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Hope means asking for help sooner.",
+      "french": "L’espoir, c’est demander de l’aide plus tôt.",
+      "transliteration": "L’esPOIR, c’est deMANder de l’aiDE plus TÔT.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I’ll keep my promises to myself.",
+      "french": "Je tiens mes promesses envers moi.",
+      "transliteration": "Je T IENS mes PROmesses enVERs moi.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Even now, I can choose relief.",
+      "french": "Même là, je peux choisir le soulagement.",
+      "transliteration": "MÊme là, je peux CHOISIR le souLAgeMENT.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I’m planting hope with small routines.",
+      "french": "Je sème l’espoir avec de petites routines.",
+      "transliteration": "Je SÈME l’esPOIR aVEC de peTItes rouTInes.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I drink water, and I feel better",
+      "french": "Je bois de l'eau, et je me sens mieux",
+      "transliteration": "Je BOIS de l'EAU, et je me SENS MIEUX",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I tidy one small corner today",
+      "french": "Je range juste un petit coin aujourd'hui",
+      "transliteration": "Je RANGE juste un PETIT COIN AUJOURD'HUI",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I say thank you, truly",
+      "french": "Je dis merci, vraiment",
+      "transliteration": "Je DIS MERCI, VRAIMENT",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I let my shoulders drop, right now",
+      "french": "Je laisse tomber mes épaules, tout de suite",
+      "transliteration": "Je LAISSE TOMBER mes EPAULES, tout de SUITE",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I choose calm over the next task",
+      "french": "Je choisis le calme plutôt que la prochaine tâche",
+      "transliteration": "Je CHOISIS le CALME plutôt que la PROCHAINE TÂCHE",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "A friend texted, and I smile",
+      "french": "Un message d'un ami arrive, et je souris",
+      "transliteration": "Un mesSAGE d'un AMI ARRIVE, et je SOURIS",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I sing under my breath, gently",
+      "french": "Je chante doucement, juste dans ma tête",
+      "transliteration": "Je CHANTE DOUCEment, juste DANS ma TÊTE",
+      "category": "Happiness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "What’s the lunch deal today?",
+      "french": "C’est quoi la formule du midi aujourd’hui ?",
+      "transliteration": "C’est quoi la FOR-mule du MIti AU-jour-d’hui ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I’ll take the menu dégustation, please.",
+      "french": "Je prends le menu dégustation, s’il vous plaît.",
+      "transliteration": "Je PRENDS le ME-nu de-gus-TAY-sion, s’il VOUS plait.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Can I get half portions?",
+      "french": "Vous pouvez me faire une demi-portion, s’il vous plaît ?",
+      "transliteration": "Vous pou-VEZ me fai-re une de-mi-POR-sion, s’il vous plait ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Can we switch plates for mine?",
+      "french": "Est-ce que je peux échanger mon accompagnement, s’il vous plaît ?",
+      "transliteration": "Es-ce que je peux e-CHAN-ger mon a-ccom-pa-gnE-ment, s’il vous plait ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Do you have low-salt options?",
+      "french": "Vous proposez des plats moins salés ?",
+      "transliteration": "Vous pro-po-sez des PLATS mOins sa-LÉS ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "My steak well-done, no pink.",
+      "french": "Je le veux bien cuit, sans rose, pour le steak.",
+      "transliteration": "Je le VEUX bien cuit, sanS ROSE, pour le STEAK.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Is there something vegetarian with protein?",
+      "french": "Vous avez un plat végétarien avec beaucoup de protéines ?",
+      "transliteration": "Vous a-VEZ un PLAT VE- gé-tar-ien aVEC beau-coup de PRO-téi-nes ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I speak, then I soften it.",
+      "french": "Je parle, puis je l’adoucis.",
+      "transliteration": "Je PARLE, puis je l'aDOUDIS.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I learn from what I miss.",
+      "french": "J’apprends de ce qui me manque.",
+      "transliteration": "J'aPPRENDS de ce qui me MANque.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "One question, one answer, done.",
+      "french": "Une question, une réponse, c’est tout.",
+      "transliteration": "Une QUEStion, une rePONSE, c’est tout.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I pause, breathe, and continue.",
+      "french": "Je fais une pause, je respire, puis je continue.",
+      "transliteration": "Je fais une PAUSE, je RESPIRE, puis je conTINue.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I turn feedback into fuel.",
+      "french": "Je transforme le feedback en carburant.",
+      "transliteration": "Je transFORme le FEEDback en CARbuRANT.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Today I practice the tricky part.",
+      "french": "Aujourd’hui, je travaille la partie difficile.",
+      "transliteration": "AUjourd'hui, je traVAILle la parTIE difFIcile.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I notice my effort, not just results.",
+      "french": "Je vois mon effort, pas seulement les résultats.",
+      "transliteration": "Je vois mon EFfort, pas seuLement les reSULtats.",
+      "category": "Growth",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I like how you listen, really",
+      "french": "J’aime la façon dont tu m’écoutes vraiment",
+      "transliteration": "zɛm la fa.sɔ̃ dœ tyi m‿e-kout vray-mɑ̃",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "You make me want to be better",
+      "french": "Tu me donnes envie d’être meilleur",
+      "transliteration": "tye m də-nz vɑ̃-vee d‿ɛtr mə-yeur",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Can I steal a few minutes with you?",
+      "french": "Je peux voler quelques minutes avec toi",
+      "transliteration": "ʒə pø vlɛʁ kɛlk minyt avɛk twa",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Let’s see each other without pressure",
+      "french": "On se voit sans pression, d’accord",
+      "transliteration": "ɔ̃ sə vwa sɑ̃ pre-sjɔ̃ d‿a-kɔʁ",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I feel safe when you’re honest",
+      "french": "Je me sens en sécurité quand tu es honnête",
+      "transliteration": "ʒə mɑ̃ sɑ̃ sе-kyʁite kɑ̃ d ty es on-nɛt",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Tell me what you want next",
+      "french": "Dis-moi ce que tu veux pour la suite",
+      "transliteration": "dis-mwa sə kə ty vø pour la swit",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I love your laugh, it’s contagious",
+      "french": "J’adore ton rire, il est contagieux",
+      "transliteration": "ʒa-doʁ tɔ̃ ʁiʁ, il ɛ̃ kɔ̃-ta-ʒjø",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I start with one deep inhale",
+      "french": "Je commence par une grande inspiration",
+      "transliteration": "zhuh KOMMENCE par un GRAHN dih-spi-RAH-syon",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I put my phone face down",
+      "french": "Je pose mon téléphone face contre table",
+      "transliteration": "zhuh POHZ mon teh-le-FOWN fahs KON-truh tabl",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I tidy my desk for calm",
+      "french": "Je range mon bureau, juste pour respirer",
+      "transliteration": "zhuh rahnzh mon BYUH-roh, zhyust pour reh-spi-RAY",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I wash my face, then smile",
+      "french": "Je me lave le visage, puis je souris",
+      "transliteration": "zhuh muh lahv luh vi-ZHAHZ, pwi zhuh SOU-rees",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I choose comfy clothes, no pressure",
+      "french": "Je choisis des vêtements confortables, sans pression",
+      "transliteration": "zhuh shwa-ZEE day vay-tuh-mahn kon-FOR-tahbl, sahn preh-SYOHN",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I take out trash, tiny win",
+      "french": "Je sors les déchets, et ça fait du bien",
+      "transliteration": "zhuh SORT lay day-SHEHT, ay sa FAY du BYEN",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I answer one message, then stop",
+      "french": "Je réponds à un message, puis j’arrête",
+      "transliteration": "zhuh reh-ponn dah un muh-SHAHZ, pwi zhah-RAYT",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Feel your breath, no fixing",
+      "french": "Sentez votre respiration, sans rien régler",
+      "transliteration": "Sen-Te-za vo-tr BRE-a-si-on, san rién regl-eR",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Loosen your grip on the day",
+      "french": "Desserrez votre prise sur la journée",
+      "transliteration": "De-seR-ez vo-tr prise sur la jeuR-née",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Drop your shoulders, then smile gently",
+      "french": "Baissez vos épaules, puis souriez doucement",
+      "transliteration": "Baa-se vo-zé-pol, puiS sou-reez douc-e-mant",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Listen to your surroundings right now",
+      "french": "Écoutez votre environnement, tout de suite",
+      "transliteration": "E-cou-te vo-tr en-vi-ron-nement, tou de suí-te",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Let your eyes soften and wander",
+      "french": "Laissez vos yeux se détendre et vagabonder",
+      "transliteration": "Lai-sé vo-zyeu se de-tan-dre é va-ga-bon-deR",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Notice tension, then ask it to rest",
+      "french": "Remarquez la tension, puis demandez-lui de se reposer",
+      "transliteration": "Re-mar-quez la tan-Sion, puiS de-man-dez-lui de se re-poZéR",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Be here, even while you wait",
+      "french": "Soyez ici, même pendant que vous attendez",
+      "transliteration": "Soa-yez i-si, mê-m pendant que vou a-teNDé",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Can you send it by 3 pm?",
+      "french": "Peux-tu me l'envoyer avant 15 heures ?",
+      "transliteration": "Poe-tu me l enVoyer aVANT quinze heures",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I need a status update today.",
+      "french": "J'ai besoin d'une mise à jour aujourd'hui.",
+      "transliteration": "Zhe BESoin d une mise a Jour ojourd hui",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Let’s review the agenda together.",
+      "french": "On passe l'ordre du jour ensemble, d'accord ?",
+      "transliteration": "On PASse l ordRe du JOUR enSENble, d acCORD",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Do we have budget for this?",
+      "french": "On a un budget pour ça ?",
+      "transliteration": "On a un BUDget pour sa",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Who owns this task in the team?",
+      "french": "Qui est responsable de cette tâche dans l'équipe ?",
+      "transliteration": "Ki est resPONsable de CETte taCSHe dans l eQUIpe",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "Can you share the latest draft?",
+      "french": "Tu peux partager la dernière version du document ?",
+      "transliteration": "Tu peUX PARtaGer la derNIere verSION du doCUment",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
+    },
+    {
+      "english": "I’m waiting on your approval.",
+      "french": "Je suis en attente de ton accord.",
+      "transliteration": "Zhe suis an atTENte de ton aCCord",
+      "category": "Work & Office",
+      "generated_at": "2026-12-07T16:39:35.262521"
     }
   ],
-  "last_updated": "2026-12-06T14:11:08.153952"
+  "last_updated": "2026-12-07T16:39:35.262521"
 }
