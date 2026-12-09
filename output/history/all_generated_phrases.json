@@ -32083,7 +32083,399 @@
       "transliteration": "fai lez-kyuz, pas un long dis-KOUR",
       "category": "Courage",
       "generated_at": "2026-12-08T16:13:14.009966"
+    },
+    {
+      "english": "I forgive myself for today, softly.",
+      "french": "Je me pardonne pour aujourd'hui, doucement.",
+      "transliteration": "Je me PARdonne pouR aujourDHUI, douCEMENT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I switch from urgency to presence.",
+      "french": "Je passe de l'urgence à la présence.",
+      "transliteration": "Je PASse de l'urGENce à la PRéSenCE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "My breath is my anchor now.",
+      "french": "Ma respiration est mon ancre, maintenant.",
+      "transliteration": "Ma respiRAtion est mon ANcre, maINteNant.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I let silence do the work.",
+      "french": "Je laisse le silence faire le travail.",
+      "transliteration": "Je laISse le siLENce faiRE le TRAvail.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I unclog my mind, one thought.",
+      "french": "Je désencombre mon esprit, une pensée à la fois.",
+      "transliteration": "Je deZEnCOMbre mon esPRIT, uNE penSÉe à la FOIS.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I choose one small calm action.",
+      "french": "Je choisis un petit geste apaisant.",
+      "transliteration": "Je choiSIS un peTit GESte aPAisant.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I speak truth, without extra heat.",
+      "french": "Je dis la vérité, sans trop de chaleur.",
+      "transliteration": "Je dis la véRIté, sans trop de chaLEUR.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "What time does check-in start?",
+      "french": "À quelle heure commence l’enregistrement ?",
+      "transliteration": "A KUELE HEUR COMMENCE LENREGISTREMENT ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Is there a gym on site?",
+      "french": "Y a-t-il une salle de sport sur place ?",
+      "transliteration": "YA-T-IL UNE SALLE DE SPORT SUR PLACE ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Do you have rooms with a view?",
+      "french": "Avez-vous une chambre avec vue ?",
+      "transliteration": "AVEZ-VOUS UNE CHAMBRE AVEC VUE ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Can I book two nights instead?",
+      "french": "Je peux réserver pour deux nuits, s’il vous plaît ?",
+      "transliteration": "JE PEUX RESERVER POUR DEUX NUITS, S’IL VOUS PLAIT ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "How late can I use the pool?",
+      "french": "Jusqu’à quelle heure la piscine est ouverte ?",
+      "transliteration": "JUSQU’A KUELE HEUR LA PISCINE EST OUVERTE ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Do you offer breakfast for kids too?",
+      "french": "Le petit-déjeuner est aussi proposé pour les enfants ?",
+      "transliteration": "LE PETIT-DEJEUNER EST AUSSI PROPOSE POUR LES ENFANTS ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Is there a quiet room for reading?",
+      "french": "Il y a un coin tranquille pour lire ?",
+      "transliteration": "IL YA UN COIN TRANQUILLE POUR LIRE ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "You make hard days softer.",
+      "french": "Tu rends les jours difficiles plus doux.",
+      "transliteration": "Tu rends leu jours dif-fi-ciLES plus DOUX.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "We laugh, then we get moving.",
+      "french": "On rit, puis on repart.",
+      "transliteration": "On rit, puis on re-part.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "You show up without making a fuss.",
+      "french": "Tu viens sans faire de bruit.",
+      "transliteration": "Tu viens sans faiRE de BRUIT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Your friendship feels steady in silence.",
+      "french": "Ton amitié est tranquille, même sans mots.",
+      "transliteration": "Ton a-mi-tiÉ est tran-QUIlle, mêME sans mots.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "We can talk about anything, honestly.",
+      "french": "On peut parler de tout, vraiment.",
+      "transliteration": "On peut par-ler de TOUT, vra-i-ment.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "You defend me when it matters.",
+      "french": "Tu me défends quand c’est important.",
+      "transliteration": "Tu me dé-FEND quand c’est im-por-TANT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Thanks for being my calm anchor.",
+      "french": "Merci d’être mon ancre tranquille.",
+      "transliteration": "Mer-ci d’ÊTRE mon an-cre tran-QUIlle.",
+      "category": "Friendship",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Choose values over speed today.",
+      "french": "Choisis tes valeurs plutôt que la vitesse aujourd’hui.",
+      "transliteration": "ChoISIS tes VA-leurs pluTOT que la VITESSE aujourdhui.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Slow down, name what you need.",
+      "french": "Ralentis, nomme ce dont tu as besoin.",
+      "transliteration": "RaLEN-tis, NO-me ce dont tu as be-SOIN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Ask, then act with kindness.",
+      "french": "Demande, puis agis avec bienveillance.",
+      "transliteration": "DeMANde, puis aGIs aVec bien-VEIL-lance.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Protect your attention like it matters.",
+      "french": "Protège ton attention, elle compte.",
+      "transliteration": "ProTEGE ton atTEN-tion, elLE compTE.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Gratitude turns noise into meaning.",
+      "french": "La gratitude transforme le bruit en sens.",
+      "transliteration": "La GRA-ti-tude transFOR-me le BRUIT an sens.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Truth can be gentle, not harsh.",
+      "french": "La vérité peut être douce, pas brutale.",
+      "transliteration": "La vE-riTÉ peuT êTRE douce, pas bruTA-le.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Make a plan, then simplify.",
+      "french": "Fais un plan, puis simplifie.",
+      "transliteration": "Fais un PLAN, puis SIM-plifie.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I move forward, even with fear.",
+      "french": "J'avance, même avec la peur.",
+      "transliteration": "jaNVS, mêem avek la peUR",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I keep going, one breath at a time.",
+      "french": "Je continue, un souffle après l'autre.",
+      "transliteration": "je kONTInu, un SOUfl epsre lotR",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "When it stalls, I restart gently.",
+      "french": "Quand ça bloque, je reprends doucement.",
+      "transliteration": "kan sa blOk, je rePRAnd douCEmant",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I do the boring part first.",
+      "french": "Je fais d'abord la partie ennuyeuse.",
+      "transliteration": "je fe dABor la parti anNYEUZ",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I show up, then adjust on the go.",
+      "french": "Je me présente, puis j'ajuste en route.",
+      "transliteration": "je mu prezAnt, pui zhaJust an RUT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I can be slow, but I don't stop.",
+      "french": "Je peux avancer lentement, mais je m'arrête pas.",
+      "transliteration": "je pE avanSE lanTEmant, mê je marête pa",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I practice while my mind argues back.",
+      "french": "Je m'entraîne pendant que mon esprit proteste.",
+      "transliteration": "je mantraIn dan le ke mN espRit proTEST",
+      "category": "Perseverance",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "What s the specialty today?",
+      "french": "C’est quoi la spécialité aujourd’hui, s’il vous plaît ?",
+      "transliteration": "Set quoi la spe-cia-li-té OU-jourd’hui, s’il VOUS plait ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Do you have fresh orange juice?",
+      "french": "Vous avez du jus d’orange frais ?",
+      "transliteration": "VOUS a vez du jus dO-ran-jUS frais ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Can I get a hot chocolate?",
+      "french": "Je peux avoir un chocolat chaud, s’il vous plaît ?",
+      "transliteration": "Je peux a VOIR un cho-co-lat chaud, s’il VOUS plait ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I ll take a croissant breakfast box",
+      "french": "Je prends un coffret petit-déjeuner avec croissant, s’il vous plaît.",
+      "transliteration": "Je prands un cof-fret pe-ti-tej-Eu-né a vec croissant, s’il VOUS plait.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Is your bread good for sandwiches?",
+      "french": "Votre pain tient bien pour les sandwichs ?",
+      "transliteration": "Vot re pain tient BIEN pour les SAN-dwichs ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Do you have butter with it?",
+      "french": "Vous mettez du beurre avec ?",
+      "transliteration": "VOUS met tez du BEURre a vec ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Can I get it without sugar?",
+      "french": "Je le voudrais sans sucre, s’il vous plaît.",
+      "transliteration": "Je le vou-drai sans SU-cre, s’il VOUS plait.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Today, I train not just think.",
+      "french": "Aujourd’hui, je m’entraîne, pas seulement je pense.",
+      "transliteration": "AuJOURd’hui, je m’enTRAÎne, pas seuLEment je pense.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I choose effort, even when tired.",
+      "french": "Je choisis l’effort, même quand je suis fatigué.",
+      "transliteration": "Je choiSIS l’EFfort, mêME quand je suis fatiGUÉ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Make clarity your first daily goal.",
+      "french": "Fais de la clarté ton premier objectif quotidien.",
+      "transliteration": "Fais de la clarTÉ ton preMier OBjectif quoTIdien.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I talk less, I do more.",
+      "french": "Je parle moins, je fais plus.",
+      "transliteration": "Je parLE moins, je fais plus.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Break the loop, switch your scene.",
+      "french": "Casse la boucle, change de décor.",
+      "transliteration": "Casse la bouCLE, change de DEcor.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Notice progress, then keep moving.",
+      "french": "Remarque les progrès, puis continue d’avancer.",
+      "transliteration": "ReMARque les PROGrès, puis CONTINUE d’aVANcer.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I forgive myself, then restart calmly.",
+      "french": "Je me pardonne, puis je redémarre calmement.",
+      "transliteration": "Je me parDONne, puis je reDÉmarre calMEment.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I savor calm, right now.",
+      "french": "Je savoure le calme, tout de suite.",
+      "transliteration": "Je sa-VOU-re le KALM, TOU-te suite.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I can be proud and human.",
+      "french": "Je peux être fier, et rester humain.",
+      "transliteration": "Je peux être FIER, et res-ter HU-MAIN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "My worries can wait for later.",
+      "french": "Mes soucis peuvent attendre un peu.",
+      "transliteration": "Mes sou-CIS peu-vent atTEN-dre un peu.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I forgive myself, and move on.",
+      "french": "Je me pardonne, puis j’avance.",
+      "transliteration": "Je me par-DONNE, puis J-a-vANce.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Kindness starts with my next thought.",
+      "french": "La gentillesse commence par ma prochaine pensée.",
+      "transliteration": "La GEN-tillesse com-men-ce par ma pro-CHAINE pen-sÉE.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I nourish my mind with truth.",
+      "french": "Je nourris mon esprit avec du vrai.",
+      "transliteration": "Je NOU-ris mon ES-prit a-vec du VRAI.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "I let my body lead today.",
+      "french": "Je laisse mon corps me guider aujourd’hui.",
+      "transliteration": "Je lais-se mon CORPS me GUId-er au-jourd’hui.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-09T18:43:21.471050"
     }
   ],
-  "last_updated": "2026-12-08T16:13:14.009966"
+  "last_updated": "2026-12-09T18:43:21.471050"
 }
