@@ -32475,7 +32475,399 @@
       "transliteration": "Je lais-se mon CORPS me GUId-er au-jourd’hui.",
       "category": "Positive Life",
       "generated_at": "2026-12-09T18:43:21.471050"
+    },
+    {
+      "english": "Is there an elevator here?",
+      "french": "Il y a un ascenseur ici, s il vous plaît ?",
+      "transliteration": "il ya un ascen-Seur i-ci, sil vou plait",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Where do I validate my card?",
+      "french": "Où est la borne pour valider ma carte ?",
+      "transliteration": "ou est la BOR-ne pour va-li-dé ma kar-te",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Does this bus accept subscriptions?",
+      "french": "Ce bus accepte les abonnements, s il vous plaît ?",
+      "transliteration": "ce bus ak-cep-te les a-bon-ne-ments, sil vou plait",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "How do I change buses here?",
+      "french": "Comment changer de bus ici, s il vous plaît ?",
+      "transliteration": "com-ment chan-ger de bus i-ci, sil vou plait",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Where is the nearest metro map?",
+      "french": "Où puis je trouver un plan du métro ?",
+      "transliteration": "ou puis je trou-ver un plan du me-tro",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Is the station open right now?",
+      "french": "La station est ouverte en ce moment ?",
+      "transliteration": "la sta-tion est ou-ver-te an ce mon-tan",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Which direction is downtown?",
+      "french": "Pour aller au centre, c est par ici ?",
+      "transliteration": "pour a-ler au san-tre, ces par i-ci",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "My joy starts with one deep breath",
+      "french": "Ma joie commence par une grande respiration.",
+      "transliteration": "Ma JOIE commence par une grande res-pi-ra-tion.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I let joy travel with me today",
+      "french": "Je laisse la joie me suivre aujourd’hui.",
+      "transliteration": "Je Laisse la JOIE me SUivre aujourdhui.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Small jokes, big joy for me",
+      "french": "Des petites blagues, et la joie monte.",
+      "transliteration": "Des pe-ti-tes bla-gues, et la JOIE monte.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I notice joy before I chase it",
+      "french": "Je remarque la joie avant de la poursuivre.",
+      "transliteration": "Je re-marque la JOIE a-vant de la pour-suivre.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "When I share, joy becomes real",
+      "french": "Quand je partage, la joie devient réelle.",
+      "transliteration": "Quand je PARtage, la JOIE de-vient REELle.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I choose music, instant joy",
+      "french": "Je choisis la musique, et la joie arrive vite.",
+      "transliteration": "Je choisis la MU-si-que, et la JOIE ar-rive vi-te.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Today I forgive, and joy follows",
+      "french": "Aujourd’hui, je pardonne, la joie suit.",
+      "transliteration": "Au-jourdhui, je PARdonne, la JOIE suit.",
+      "category": "Joy",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Come closer, I love your warmth.",
+      "french": "Approche-toi, j’aime ta chaleur.",
+      "transliteration": "aPROche-toi, j’aime ta CHALeur",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Your voice makes me feel understood.",
+      "french": "Ta voix me fait me sentir compris.",
+      "transliteration": "Ta VOIX me fait me SENTIR comPRIS",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Stay, and I’ll keep choosing you.",
+      "french": "Reste, et je continuerai de te choisir.",
+      "transliteration": "RES-te, et je CONTi-nu-erai de te CHOISir",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I want our quiet mornings together.",
+      "french": "Je veux nos matins tranquilles ensemble.",
+      "transliteration": "Je veux nos maTINS tranQUILLES ENsemBLE",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "You make love feel easy, real.",
+      "french": "Tu rends l’amour simple, réel.",
+      "transliteration": "Tu rends l’AMOUR SIMple, REEL",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "When you laugh, everything brightens.",
+      "french": "Quand tu ris, tout s’illumine.",
+      "transliteration": "Quand tu ris, tout s’illuMINE",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m grateful for you, today and always.",
+      "french": "Je suis reconnaissant de toi, aujourd’hui et pour toujours.",
+      "transliteration": "Je suis reCONnais-SANT de toi, aujourdhui et pour TOUJOURS",
+      "category": "Love",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Sorry, I missed you, again.",
+      "french": "Désolé, je vous ai manqué, encore.",
+      "transliteration": "deh-zo-ley, juh voo zay man-kay, en-kohr",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Can you leave a voicemail?",
+      "french": "Pouvez-vous laisser un message vocal, s il vous plaît ?",
+      "transliteration": "pouvay voo lehs-say un muh-sazh vo-kal, sil voo plait",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I can talk after 3 pm.",
+      "french": "Je peux parler après trois heures.",
+      "transliteration": "juh peuh par-lay ah-pray trois eur",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I texted you the address.",
+      "french": "Je vous ai envoyé l adresse par texto.",
+      "transliteration": "juh voo zay ahn-voi layd-rehs par tayk-stoh",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Please confirm the time window.",
+      "french": "Pouvez-vous confirmer la plage horaire ?",
+      "transliteration": "pouvay voo kon-FER-may lah plaj oh-rahir",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "The line is breaking up.",
+      "french": "On n entend pas bien, la communication coupe.",
+      "transliteration": "on nahn-tend pah byen, lah kom-yoo-ni-kasjuhn koop",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "What time works for you?",
+      "french": "À quelle heure ça vous arrange ?",
+      "transliteration": "ah kell eur shah vooz ahn-raj",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I get it, pardon me for snapping.",
+      "french": "Je comprends, pardonne-moi d’avoir claqué.",
+      "transliteration": "je comPRENDS, parDOnne-moi d’aVOIR CLAQUÉ",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m sorry, I said it out of line.",
+      "french": "Je suis désolé, je l’ai dit de travers.",
+      "transliteration": "je suis DÉsoLÉ, je l’ai dit de TRAVers",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Please forgive me, I reacted too fast.",
+      "french": "S’il te plaît, pardonne-moi, j’ai réagi trop vite.",
+      "transliteration": "s’il te PLAÎT, parDOnne-moi, j’ai reAGI trop ViTE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I owe you an apology, seriously.",
+      "french": "Je te dois des excuses, vraiment.",
+      "transliteration": "je te DÔIS des EXcuSES, vraiMENT",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m really sorry about earlier.",
+      "french": "Je suis vraiment désolé pour tout à l’heure.",
+      "transliteration": "je suis vraiMENT deSÉoLÉ pour tout à L’HEURE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "You didn’t deserve that, pardon me.",
+      "french": "Tu ne méritais pas ça, pardon.",
+      "transliteration": "tu ne méRITais pas ça, parDON",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Let me make it right, sorry.",
+      "french": "Laisse-moi arranger ça, pardon.",
+      "transliteration": "Laisse-moi arRAnger ça, parDON",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m overwhelmed by everything at once.",
+      "french": "Je suis débordé par tout ça en même temps.",
+      "transliteration": "zhuh swee DAY-bor-day par too sah en MEME temps",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "My chest feels tight right now.",
+      "french": "J’ai la poitrine serrée en ce moment.",
+      "transliteration": "zheh la pwat-rie ser-ray an suh muh-mohn",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m rooting for you, truly.",
+      "french": "Je suis à fond derrière toi, vraiment.",
+      "transliteration": "zhuh swee ah fon dair-yair twa, vraim-ont",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I feel lighter after talking it out.",
+      "french": "Je me sens plus léger après en avoir parlé.",
+      "transliteration": "zhuh muh san pluh LEH-zhay ay-pray an av-wair parl-ay",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m touched, but I’m also confused.",
+      "french": "Je suis touché, mais je suis aussi perplexe.",
+      "transliteration": "zhuh swee too-shey, may zhuh swee oh-shee PERPlekss",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I can’t stop feeling grateful today.",
+      "french": "Je n’arrive pas à arrêter de te dire merci aujourd’hui.",
+      "transliteration": "zhuh nah-reev pah ah ah-tairray de tuh deer mehr-sy oh-zhoor-dwee",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m scared I’ll mess it up.",
+      "french": "J’ai peur de tout rater.",
+      "transliteration": "zheh pair oor de too ruh-tay",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Wow, that rain stopped fast!",
+      "french": "Waouh, la pluie s'est arrêtée vite !",
+      "transliteration": "WaoUH, la plUIE s’est aRREtée VITE !",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "It’s breezy, my hair agrees.",
+      "french": "Il y a du vent, mes cheveux disent oui.",
+      "transliteration": "Il y a du veNT, mes CHEveuX diSent oui.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I think it might drizzle later.",
+      "french": "Je crois qu’il risque de bruiner plus tard.",
+      "transliteration": "Je crois qu’il rISque de brUIner plus TARD.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Should we bring a light layer?",
+      "french": "On prend une petite couche au cas où ?",
+      "transliteration": "On PREND une peTITe COUCHE au CAS où ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Clouds have moved in quite suddenly.",
+      "french": "Les nuages arrivent d'un coup, là.",
+      "transliteration": "Les nUAges aRRIvent d’un COUP, LÀ.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "The sky is bright but kind of gray.",
+      "french": "Le ciel est clair, mais un peu gris.",
+      "transliteration": "Le CIel est CLAIR, mais un peu gris.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Did you notice the rainbow?",
+      "french": "Tu as vu l’arc-en-ciel, toi ?",
+      "transliteration": "Tu as vu l’ARC-en-ciel, TOI ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Agreed, but not for the same reason.",
+      "french": "D'accord, mais pas pour les mêmes raisons.",
+      "transliteration": "D'accord, mais pas pour les MÊMES RAISONS.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I partly agree, still it’s risky.",
+      "french": "Je suis partiellement d'accord, mais c'est risqué.",
+      "transliteration": "Je suis partiellement d'accord, mais c'est RISQUÉ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I see your point, yet I differ.",
+      "french": "Je comprends ton point de vue, mais je ne suis pas d'accord.",
+      "transliteration": "Je comprends TON point de vue, mais JE ne suis pas d'accord.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "That might be true, but not here.",
+      "french": "Ça peut être vrai, mais pas ici.",
+      "transliteration": "Ça PEUT être vrai, mais pas ICI.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I’m with you, and here’s my twist.",
+      "french": "Je suis d'accord avec toi, et voici ma nuance.",
+      "transliteration": "Je suis d'accord avec TOI, et VOICI ma NUANCE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Honestly, I disagree for practical reasons.",
+      "french": "Honnêtement, je ne suis pas d'accord, pour des raisons pratiques.",
+      "transliteration": "HonNÊTEMENT, je ne suis pas d'accord, pour des RAISONS pratiques.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "I don’t think we should rush this.",
+      "french": "Je ne pense pas qu'on doive se précipiter.",
+      "transliteration": "Je ne pense pas qu'on doive se PRÉCIPITER.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-10T20:34:06.978370"
     }
   ],
-  "last_updated": "2026-12-09T18:43:21.471050"
+  "last_updated": "2026-12-10T20:34:06.978370"
 }
