@@ -32867,7 +32867,399 @@
       "transliteration": "Je ne pense pas qu'on doive se PRÉCIPITER.",
       "category": "Agreeing & Disagreeing",
       "generated_at": "2026-12-10T20:34:06.978370"
+    },
+    {
+      "english": "Thank you for your thoughtful help, today.",
+      "french": "Merci pour ton aide attentionnée, aujourd’hui.",
+      "transliteration": "Merci pour ton aide atentionnée, auJOURd’hui.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Thanks for keeping my stress under control.",
+      "french": "Merci de m’avoir aidé à garder le stress sous contrôle.",
+      "transliteration": "Merci de m’avoir aiDé à garDer le stress sous conTRÔle.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I really needed that check-in, thanks.",
+      "french": "J’avais vraiment besoin de ton appel de suivi, merci.",
+      "transliteration": "J’ai vrai ment beSOin de ton ap pel de suiVI, MERci.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Your encouragement made a real difference.",
+      "french": "Tes encouragements ont vraiment fait la différence.",
+      "transliteration": "Tes en cou raGEments ont vrai ment fait la dif fé rence.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Thanks for being so dependable this week.",
+      "french": "Merci d’avoir été si fiable cette semaine.",
+      "transliteration": "MERci d’aVOIR été si fiABLE CETte seMAine.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I appreciate your honesty, it helped me.",
+      "french": "Je te remercie pour ta franchise, ça m’a aidé.",
+      "transliteration": "Je te reMERcie pour ta fran CHISE, ça m’a aiDé.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Thanks for handling the details so well.",
+      "french": "Merci d’avoir géré tous les détails si bien.",
+      "transliteration": "MERci d’aVOIR geRÉ tous les DÉtails si BIen.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Let s plan something for the weekend",
+      "french": "On se fait un plan pour le week-end ?",
+      "transliteration": "On se F AIT un plan pour le weekend ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I m free after 6, how about you?",
+      "french": "Je suis libre après 18 h, et vous ?",
+      "transliteration": "Je SUIS libre apRES dix-huit heuREs, et VOUS ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Shall we compare two different options?",
+      "french": "On compare deux options, comme ça ?",
+      "transliteration": "On comPARE deux OPtions, comME ca ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I want to leave early to avoid crowds",
+      "french": "Je voudrais partir plus tôt, pour éviter la foule.",
+      "transliteration": "Je vouDRAIS PARtir plus TOT, pour eVITER la FOUle.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Can we lock the plan today?",
+      "french": "On fixe ça aujourd hui, d accord ?",
+      "transliteration": "On FIXE ca auJOURd hui, d acCORD ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Let s build a simple backup plan",
+      "french": "On prévoit un plan B au cas où.",
+      "transliteration": "On preVOIT un plan B au cas OU ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Do you prefer staying local this time?",
+      "french": "Vous préférez qu on reste près d ici ?",
+      "transliteration": "Vous preFEREZ qu on reste PRES d iCI ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I can be nervous and still do it.",
+      "french": "Je peux être nerveux, et y aller quand même.",
+      "transliteration": "Je peux être NERveux, e y allER QUAND même.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Today, I speak before I overthink.",
+      "french": "Aujourd'hui, je parle avant de trop réfléchir.",
+      "transliteration": "AuJOURd'hui, je PARLE aVANT de TROp réFLéCHIR.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I trust my instincts in real time.",
+      "french": "Je fais confiance à mes instincts, sur le moment.",
+      "transliteration": "Je fais conFIAnce à mes INStinctS, sur le MOment.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I keep going, even with imperfect words.",
+      "french": "Je continue, même avec des mots imparfaits.",
+      "transliteration": "Je CONTiNUE, même aVEC des mots imPARfaits.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I ask one follow-up, clearly.",
+      "french": "Je pose une seule question de plus, clairement.",
+      "transliteration": "Je POSE une SEule quesTION de plus, CLAirement.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "My questions show confidence, not weakness.",
+      "french": "Mes questions montrent de la confiance, pas de la faiblesse.",
+      "transliteration": "Mes QUEStions monTRENT de la CONfiance, pas de la faiBLESse.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I don’t need perfect French to connect.",
+      "french": "Je n'ai pas besoin d'un français parfait pour être compris.",
+      "transliteration": "Je n'ai pas besoin d'un franÇAis PARfait pour être comPRIS.",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "No answers, just breathe and listen.",
+      "french": "Pas de réponse, respire et écoute.",
+      "transliteration": "Pa de reponse, RESPIRE et ECOUTE.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Take it slowly, even if awkward.",
+      "french": "Fais-le doucement, même si c’est un peu maladroit.",
+      "transliteration": "Fais-LE DOUCEMENT, MEME si c’est un PEU malaDROIT.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I’ll pause, then try again calmly.",
+      "french": "Je fais une pause, puis j’essaie encore calmement.",
+      "transliteration": "Je fais une PAUSE, puis j’ESsaie ENCore CALmement.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "When upset, soften your grip on time.",
+      "french": "Quand ça m’énerve, lâche prise avec le temps.",
+      "transliteration": "Quand ça m’éNERve, LÂCHE PRISe avec le TEMPS.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Small steps, steady heart, no panic.",
+      "french": "Petits pas, cœur calme, sans panique.",
+      "transliteration": "PE-tits pas, COEUR CALME, sans paNIque.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I’ll give myself room to learn.",
+      "french": "Je me donne de l’espace pour apprendre.",
+      "transliteration": "Je me DONNE de l’esPAce pour APprendre.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Slow down before you speak again.",
+      "french": "Ralentis avant de reparler.",
+      "transliteration": "RAlen-tis aVANT de rePARler.",
+      "category": "Patience",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Can I pay with Apple Pay?",
+      "french": "Puis-je payer avec Apple Pay ?",
+      "transliteration": "pui-je payer avEC ap-pel pay ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Is this ATM safe to use?",
+      "french": "Cet distributeur est-il sûr, s il vous plaît ?",
+      "transliteration": "cet dis-TRIB-yu-teur es-TIL sûr, s il vouS plait ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I need cash for a train ticket.",
+      "french": "Je dois retirer de l argent pour un billet de train.",
+      "transliteration": "je dois re-tiRER de l ar-jen pour un bil-let de train.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "How can I change my PIN?",
+      "french": "Comment puis-je changer mon code secret ?",
+      "transliteration": "com-ment pui-je chan-jer mon code se-cret ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I want a new debit card.",
+      "french": "Je voudrais une nouvelle carte de débit.",
+      "transliteration": "je vou-drais une nou-vel-le carte de de-bit.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Can you unlock my online banking?",
+      "french": "Vous pouvez débloquer mon accès à la banque en ligne ?",
+      "transliteration": "vouS pou-vez dé-blo-KER mon ak-sès a la banK en LIgne ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Where is your branch near me?",
+      "french": "Où se trouve votre agence la plus proche ?",
+      "transliteration": "où se trouV baotre aGENS la plus proCHE ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "What are the store hours today?",
+      "french": "Vous ouvrez à quelle heure aujourd hui ?",
+      "transliteration": "VouS ouVRez a QUel heuRe auJouRd hui ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Can I get a price list?",
+      "french": "Vous pouvez me donner une liste de prix ?",
+      "transliteration": "VouS pouVez me donNer une lisTe de priX ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Are there any coupons in the app?",
+      "french": "Il y a des coupons dans l application ?",
+      "transliteration": "il y a des couPons dAnS l appliCation ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Is there a minimum purchase amount?",
+      "french": "Il y a un montant minimum à atteindre ?",
+      "transliteration": "il y a un monTant miNimum a aTteindre ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "How much is the delivery total?",
+      "french": "Ça revient à combien pour la livraison ?",
+      "transliteration": "sa reVient a comBIen pouR la livRaiSOn ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Do you offer gift wrapping?",
+      "french": "Vous faites l emballage cadeau ?",
+      "transliteration": "vouS feTes l emBAlage caDeau ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Can I exchange it later?",
+      "french": "Je peux l échanger plus tard, s il vous plaît ?",
+      "transliteration": "je peUx l eCHAnGer plu taRd, s il vOus plAit ?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Change one detail, keep everything else.",
+      "french": "Change un seul détail, et garde le reste.",
+      "transliteration": "shanj un sèl déTAIL, eh gard le rest.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Follow a curiosity for ten minutes.",
+      "french": "Suis ta curiosité pendant dix minutes.",
+      "transliteration": "suis ta kyuryoZité pAn dİk minyit.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Say it badly first, then better.",
+      "french": "Dis-le de façon maladroite d’abord, puis améliore-le.",
+      "transliteration": "dis-le də fOh-sOn ma ladroit dABor, pui a.melioR-le.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Steal a structure, not the content.",
+      "french": "Pioche une structure, pas le contenu.",
+      "transliteration": "pYOsh une STRUktyur, pas le konTEnu.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Make a mess with colors, then choose.",
+      "french": "Fais un bazar avec les couleurs, puis choisis.",
+      "transliteration": "fèz un baZAR avek le kuLUUR, pui SHwAzi.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Try turning facts into a metaphor.",
+      "french": "Transforme des faits en métaphore.",
+      "transliteration": "transforM dɛ fa en ME tafor.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Write the opposite of what you think.",
+      "french": "Écris l’inverse de ce que tu crois.",
+      "transliteration": "éKri linVɛRS də sə kə ty krua.",
+      "category": "Creativity",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I m running late again, sorry",
+      "french": "Je suis encore en retard, désolé.",
+      "transliteration": "Je SUIS enCORE en RETard, deSOlé.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "That s a total rip-off, wow",
+      "french": "C est une vraie arnaque, incroyable.",
+      "transliteration": "C EST une VRAIE ARnaque, inCRoyable.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Let s grab food after this",
+      "french": "On se fait un truc à manger après ça.",
+      "transliteration": "On se FAIT un TRUC à MANger après ça.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I m feeling kinda burnt out",
+      "french": "Je suis un peu claqué, là.",
+      "transliteration": "Je suis un peu CLAqué, là.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "Don t make it weird, please",
+      "french": "Fais pas taire ton malaise, s il te plaît.",
+      "transliteration": "Fais pas taIRE ton maLAise, s il te plaît.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "He owes me money, seriously",
+      "french": "Il me doit de la thune, carrément.",
+      "transliteration": "Il me DOIT de la THune, carrément.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I m gonna ghost this group",
+      "french": "Je vais lâcher ce groupe, tranquille.",
+      "transliteration": "Je vais LÂcher ce GROUpe, tranQUILle.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-11T21:44:11.755531"
     }
   ],
-  "last_updated": "2026-12-10T20:34:06.978370"
+  "last_updated": "2026-12-11T21:44:11.755531"
 }
