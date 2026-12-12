@@ -33259,7 +33259,399 @@
       "transliteration": "Je vais LÂcher ce GROUpe, tranQUILle.",
       "category": "Common Native Slang",
       "generated_at": "2026-12-11T21:44:11.755531"
+    },
+    {
+      "english": "I want to stretch my hips",
+      "french": "Je veux étirer mes hanches.",
+      "transliteration": "zhuh vuh eh-teer-ay may onsh",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Where should I place my hands?",
+      "french": "Où dois-je placer mes mains ?",
+      "transliteration": "oo douv-zhe plass-ay may mehn",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Can we focus on balance today?",
+      "french": "On peut travailler l’équilibre aujourd’hui ?",
+      "transliteration": "on puh trava-yay leh-qui-li-bre oh-zhoor-dwee",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My grip keeps slipping during lifting",
+      "french": "Ma prise glisse pendant les exercices de musculation.",
+      "transliteration": "mah preezhe gliss-ee pendant lay ekz-air-sees duh mus-kyoo-lah-syon",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "How do I breathe in squats?",
+      "french": "Je dois inspirer ou expirer pendant les squats ?",
+      "transliteration": "zhuh devw-uhn spee-ree-air oo ex-pee-ray pendant lay skwat",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I feel dizzy, can I stop?",
+      "french": "Je me sens étourdi, je peux m’arrêter ?",
+      "transliteration": "zhuh muh san eh-toor-dee, zhuh puh mehr-rah-teh",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "What should I do after a workout?",
+      "french": "Que dois-je faire après l’entraînement ?",
+      "transliteration": "kuh devw-zhe fayr a-pray l-an-train-mohn",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Speak softly, I’m right here.",
+      "french": "Parle doucement, je suis là.",
+      "transliteration": "parl DOUCement, je SUIS la",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I can wait, take your time.",
+      "french": "Je peux attendre, prends ton temps.",
+      "transliteration": "je peux atTENDre, prend ton TEMPS",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Let me know if you need anything.",
+      "french": "Dis-moi si tu as besoin de quelque chose.",
+      "transliteration": "dis MOI si tu as BESOIN de quelQONQUE chose",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Your comfort matters more than mine.",
+      "french": "Ton confort compte plus que le mien.",
+      "transliteration": "ton CONFORT compte plus que le MIen",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Thanks for telling me, genuinely.",
+      "french": "Merci de me le dire, vraiment.",
+      "transliteration": "MERci de me le DIre, vraIment",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I’ll cover you, no questions asked.",
+      "french": "Je te couvre, sans poser de questions.",
+      "transliteration": "je te COVre, sans poSER de quesTIONS",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Want to swap turns for this?",
+      "french": "Tu préfères qu’on échange nos tours ?",
+      "transliteration": "tu preFÈres qu’on eCHANGE nos TOURS",
+      "category": "Kindness",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I set the table for everyone",
+      "french": "J ai mis la table pour tout le monde",
+      "transliteration": "zay mee-zuh tabhl for too-tuh monhd",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Can you take out the trash, please?",
+      "french": "Tu peux sortir les ordures, s il te plaît ?",
+      "transliteration": "tyu puh sohr-teer lay or-dur, sil tuh pleh",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "We need to change the sheets",
+      "french": "On doit changer les draps",
+      "transliteration": "on dwa shahnzhay lay draps",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "The kids are home from school",
+      "french": "Les enfants sont rentrés de l école",
+      "transliteration": "lay ahn-fan sohn ran-tray duh l ekol",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I ll run the dishwasher now",
+      "french": "Je lance le lave-vaisselle tout de suite",
+      "transliteration": "zhuh lonsh luh lahv-vay-sel too duh swit",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Do we have enough diapers?",
+      "french": "On a assez de couches-culottes ?",
+      "transliteration": "on ah ah-seh duh koosh-kyu-lott",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I m hanging the laundry outside",
+      "french": "Je fais sécher le linge dehors",
+      "transliteration": "zhuh fay seh-kay luh ling duh-or",
+      "category": "Family & Home",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I need urgent medical advice, please",
+      "french": "J ai besoin d un avis médical urgent, s il vous plaît.",
+      "transliteration": "Z ai besOIN d un a vis ME di cal UR jan, sil vous plait",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Can a doctor call me back now?",
+      "french": "Pouvez-vous me rappeler tout de suite, docteur ?",
+      "transliteration": "Pou vez vouz me rap pelER tout de suite, doc teur",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I think this is infected, help",
+      "french": "Je pense que c est infecté, j ai besoin d aide.",
+      "transliteration": "Je pense que c est in fec te, j ai be ZOIN d ai de",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My wound needs a check today",
+      "french": "Ma plaie doit être examinée aujourd hui.",
+      "transliteration": "Ma plAI doit ê tre ex am inEE au jour d hui",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I have chest pain, what now?",
+      "french": "J ai mal à la poitrine, que dois-je faire ?",
+      "transliteration": "Z ai mal a la pOI trin, ke dois je fair",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Do you have a nurse available?",
+      "french": "Y a-t-il une infirmière disponible maintenant ?",
+      "transliteration": "Ya til une in fir MIER dis po ni blE mon te nan",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Where is the nearest urgent care?",
+      "french": "Où se trouve la consultation d urgence la plus proche ?",
+      "transliteration": "Ou se trouV la kon sul ta syon d ur jans la pluz pro ch",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My stomach pain is getting worse fast.",
+      "french": "Mon mal de ventre empire très vite.",
+      "transliteration": "mon mal de van-truh em-peer treh vit",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I feel confused, call help now.",
+      "french": "Je suis confus, appelez de l’aide tout de suite.",
+      "transliteration": "zhuh swee kohn-fy, a-pay-lay de l aid tout de SWEET",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I might have a broken bone.",
+      "french": "Je crois que je me suis cassé un os.",
+      "transliteration": "zhuh kroi ku zhuh muh swee KAS-seh un os",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My leg is swelling and hurts badly.",
+      "french": "Ma jambe gonfle et me fait très mal.",
+      "transliteration": "mah zhamb gonfl ay muh fay treh mal",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I have trouble breathing when lying down.",
+      "french": "J’ai du mal à respirer quand je me couche.",
+      "transliteration": "zhay du mal ah re-spee-reh kohn dzhuh muh koo sh",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I burned my hand with hot water.",
+      "french": "Je me suis brûlé la main avec de l’eau chaude.",
+      "transliteration": "zhuh muh swee bruu-lay lah main av-ek de loh chohd",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "There’s blood soaking through my bandage.",
+      "french": "Le sang traverse mon pansement, ça imbibe.",
+      "transliteration": "luh sâhn trav-airz mon pan-suh-mahn, sahn in-BIB",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I rest first, then move.",
+      "french": "Je me repose d’abord, puis j’avance.",
+      "transliteration": "je me RE-pose D ABord, puis j a-VANce",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I alternate focus and calm breaks.",
+      "french": "J’alterne concentration et pauses sereines.",
+      "transliteration": "j al-TER-ne kon-san-trA-sjon et PAuz sere-ins",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Work comes with scheduled recovery.",
+      "french": "Le travail inclut une récupération prévue.",
+      "transliteration": "le TRA-vail in-klut yn re-ku-pe-ra-sjon PRE-vue",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My body and mind are equal.",
+      "french": "Mon corps et mon esprit comptent pareil.",
+      "transliteration": "mon KOR et mon es-Prit COMP-tent pa-reil",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I choose rhythm over constant drive.",
+      "french": "Je choisis un rythme, pas une course.",
+      "transliteration": "je choi-sis un RYthm, pas yn kors",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I let my energy replenish daily.",
+      "french": "Je laisse mon énergie se recharger chaque jour.",
+      "transliteration": "je LAIsse mon e-ner-ji se re-char-je CHAque jour",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I pause to feel my alignment.",
+      "french": "Je m’arrête pour sentir mon alignement.",
+      "transliteration": "je MAR-ret pour san-tir mon a-liN-yuh-mɑ̃",
+      "category": "Balance",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Try a new habit for today",
+      "french": "Essaie une nouvelle habitude aujourd’hui, juste pour voir.",
+      "transliteration": "Essaie une NOUvelle haBItude aujourdhUI, jusTe pour VOiR.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Step outside, let ideas move",
+      "french": "Sors un instant, et laisse les idées circuler.",
+      "transliteration": "Sors un insTANT, et laISse les iDÉes ciRcuLER.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Text a friend, share one spark",
+      "french": "Envoie un message à un ami, et partage une étincelle.",
+      "transliteration": "EnVOIE un mesSAge à un aMI, et PARtaGE une ÉtinCelle.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Make a mood playlist, then create",
+      "french": "Fais une playlist pour l’ambiance, puis crée quelque chose.",
+      "transliteration": "Fais une PLALyST pour l’amBIaNS, puis CRÉe quelQUChoSE.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Fix one tiny problem, feel momentum",
+      "french": "Règle un petit problème, et la motivation suit.",
+      "transliteration": "RÈGle un peTit proBLÈme, et la moTIvaTION suit.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Look at old photos, remember why",
+      "french": "Regarde de vieilles photos, et rappelle-toi pourquoi tu avances.",
+      "transliteration": "ReGARde de VIEilles PHOtos, et rapPEL-toi pourQUOi tu aVANces.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "Ask, what would be fun right now",
+      "french": "Demande-toi ce qui serait amusant maintenant, puis commence.",
+      "transliteration": "DeMANde-toi ce qui seRAit aMUZant mainTENant, puis comMENce.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I ship drafts, then refine.",
+      "french": "Je publie des brouillons, puis j'affine.",
+      "transliteration": "je PUBLie des BROUillons, puis j'AFFine",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I make time, even today.",
+      "french": "Je trouve du temps, même aujourd'hui.",
+      "transliteration": "je TROUve du TEMPS, même aujourdhUI",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I learn faster by getting started.",
+      "french": "J'apprends plus vite en commençant.",
+      "transliteration": "j'apPRends plus VITE en comMENçant",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I protect my focus like gold.",
+      "french": "Je protège ma concentration, comme de l'or.",
+      "transliteration": "je proTÈGE ma CONcenTRAtion, comME de l'OR",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I celebrate wins, then move on.",
+      "french": "Je célèbre les victoires, puis je passe à la suite.",
+      "transliteration": "je céLÈbre les vicTOires, puis je PASse à la SUITE",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "My standards rise, my effort follows.",
+      "french": "Mes exigences montent, mon effort suit.",
+      "transliteration": "mes exiGENces monTENT, mon efFORT SUIT",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
+    },
+    {
+      "english": "I ask better questions, get better results.",
+      "french": "Je pose de meilleures questions, j'obtiens de meilleurs résultats.",
+      "transliteration": "je POSE de MEilLeures QUEStions, j'obTIENT de MEilLeurs réZULtats",
+      "category": "Success",
+      "generated_at": "2026-12-12T20:24:44.738909"
     }
   ],
-  "last_updated": "2026-12-11T21:44:11.755531"
+  "last_updated": "2026-12-12T20:24:44.738909"
 }
