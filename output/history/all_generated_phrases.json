@@ -34043,7 +34043,399 @@
       "transliteration": "zhuh sah-VUR mon thay, leh soo-see seh-fah-sahn",
       "category": "Happiness",
       "generated_at": "2026-12-13T19:43:21.148071"
+    },
+    {
+      "english": "I’ll take that, no substitutions.",
+      "french": "Je le prends, sans modifications.",
+      "transliteration": "Je le PRENDS, sans moDI-fi-caTIONS.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "How long will the food take?",
+      "french": "Vous pouvez me dire le temps d attente ?",
+      "transliteration": "Vous pouVez me dire le TEMPS d atTENte ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Is there a cheaper weekday option?",
+      "french": "Il y a un tarif spécial en semaine, moins cher ?",
+      "transliteration": "Il y a un TARIF SPÉ-ciAL en SEmaine, moins CHER ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Do you take credit cards here?",
+      "french": "Vous acceptez les cartes bancaires ici ?",
+      "transliteration": "Vous aC C EPTez les cartes BAN-caires ICI ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "What’s the dessert that you love?",
+      "french": "C est quoi votre dessert préféré ?",
+      "transliteration": "C est quoi voTRE desSERT préFÉRÉ ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Can I have tap water, please?",
+      "french": "Je peux avoir de l eau du robinet, s il vous plaît ?",
+      "transliteration": "Je peUX aVOIR de l eau du roBINet, s il VOUS PLAIT ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I’d like mild cheese, not strong.",
+      "french": "Je voudrais un fromage doux, pas trop fort.",
+      "transliteration": "Je vouDRAIS un FOR-mage DOUX, pas trop FORT.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I m swamped today, can you help?",
+      "french": "Je suis débordé aujourd hui, tu peux m aider ?",
+      "transliteration": "Je SUIS débordé aujourdhui, tu PEUX m aider ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Can you send the meeting notes?",
+      "french": "Peux-tu m envoyer les notes de réunion ?",
+      "transliteration": "PEUX-tu m enVOYER les NOTES de réunion ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "What s the decision on this?",
+      "french": "Quelle décision a été prise pour ça ?",
+      "transliteration": "QUELLE déCI sion a été PRISE pour ça ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Let s finalize this by lunch.",
+      "french": "Finalisons ça avant le déjeuner, s il te plaît.",
+      "transliteration": "fiNALisons ça aVANT le déJEUNER, s il te plait.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I ll draft the email right now.",
+      "french": "Je vais rédiger le mail tout de suite.",
+      "transliteration": "Je vais réDIfiger le MAIL tout de SUITE.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Could you share your availability this week?",
+      "french": "Tu peux me dire tes disponibilités cette semaine ?",
+      "transliteration": "Tu peux me DIRE tes disPO nibilités cette SE MAINE ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Let s avoid delays for the client.",
+      "french": "On veut éviter tout retard pour le client.",
+      "transliteration": "On veut éVITER tout RÉ tard pour le CLIENT.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Where’s the departures board, please?",
+      "french": "Où est l’écran des départs, s’il vous plaît ?",
+      "transliteration": "Où est l’ÉCRan des déPARTS, s’il VOUS plAît ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "What time does my flight board?",
+      "french": "À quelle heure commence l’embarquement ?",
+      "transliteration": "À QUELle HEUre comMENce l’emBARqUEmENT ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Do I need to remove my belt?",
+      "french": "Est-ce que je dois enlever ma ceinture ?",
+      "transliteration": "Es-ce que je dois enLEver ma ceINture ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "How strict is the liquids rule?",
+      "french": "C’est très strict pour les liquides ?",
+      "transliteration": "C’est TRÈs strict pour les liQUides ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Where can I buy airport snacks?",
+      "french": "Où puis-je acheter des collations ici ?",
+      "transliteration": "Où PUIS-je aCHETer des colLActions iCI ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Is there a lounge for this airline?",
+      "french": "Il y a un salon pour cette compagnie ?",
+      "transliteration": "Il y a un SAloN pour CETte comPAgnie ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Can I upgrade my seat here?",
+      "french": "Je peux améliorer mon siège ici ?",
+      "transliteration": "Je peux aMÉliORer mon SIÈge iCI ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I brought sparkling water, no alcohol.",
+      "french": "J’ai apporté de l’eau pétillante, sans alcool.",
+      "transliteration": "zhai a-pohr-tay de l-oh pe-til-lant, sans al-ko-ol.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Where do I find the RSVP link?",
+      "french": "Où je trouve le lien pour l’invitation, s’il vous plaît ?",
+      "transliteration": "oo zhuh trohv le lien pour lin-vi-ta-syon, sil voo plait ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Thanks for hosting, you made it special.",
+      "french": "Merci de recevoir, vous avez tout rendu spécial.",
+      "transliteration": "mehr-see de ruh-ssay-vwar, voo a-vez tout ruhn-duh spe-syal.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Should I bring ice for the drinks?",
+      "french": "Je peux aussi apporter de la glace pour les boissons ?",
+      "transliteration": "zhuh peuh oh-see a-pohr-tay de la glahs pour lay bwan-son.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Can we play games later tonight?",
+      "french": "On peut lancer des jeux plus tard ce soir ?",
+      "transliteration": "on peuh lan-say day zhuhz ploo tahr suh sair ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I’ll grab plates, you take cups.",
+      "french": "Je prends les assiettes, tu t’occupes des verres.",
+      "transliteration": "zhuh prahn lay a-sy-ett, ty too-kohp deh dez vehr.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "That playlist is perfect for dancing.",
+      "french": "Cette playlist est parfaite pour danser.",
+      "transliteration": "sayt plai-list ay par-fayt pour dan-say.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I keep my promises, even small ones.",
+      "french": "Je tiens mes promesses, même les petites.",
+      "transliteration": "Je T IENS mes PROMESSE, MÊME les PÉTITES.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I stay steady when plans change.",
+      "french": "Je reste stable quand les plans changent.",
+      "transliteration": "Je RESTE STÁBLE quand les PLÁNS chaNGENT.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I ask what matters, then act.",
+      "french": "Je demande ce qui compte, puis j’agis.",
+      "transliteration": "Je DÉMANDE ce qui COMPT E, puis jA-GIS.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "My limits are real, and I listen.",
+      "french": "Mes limites sont réelles, et je les écoute.",
+      "transliteration": "Mes LÌMITES sont RÉELLES, et je les ÉCOÙTE.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I do the next right thing.",
+      "french": "Je fais la prochaine bonne chose.",
+      "transliteration": "Je FAIS la PROCHAINE BONNE chose.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I protect my energy like it matters.",
+      "french": "Je protège mon énergie, comme elle compte.",
+      "transliteration": "Je PROTÈGE mon ÉNERGIE, COMME elle COMPTE.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I choose discipline over excuses, daily.",
+      "french": "Je choisis la discipline plutôt que les excuses, chaque jour.",
+      "transliteration": "Je CHOISIS la DISCI-PLINE plûTÔT que les EX-cuses, CHAQUE JOUR.",
+      "category": "Strength",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Hi, I’m happy we met.",
+      "french": "Salut, je suis content de nous être rencontrés.",
+      "transliteration": "sa-lut, je suis kon-TANT de nouS être reNCON-trés",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "What brings you here today?",
+      "french": "Qu’est-ce qui t’amène ici aujourd’hui ?",
+      "transliteration": "kɛs-ki t-a-MÈNE i-si au-ʒour-D’UI",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Let’s start with something easy.",
+      "french": "On peut commencer par quelque chose de simple.",
+      "transliteration": "on pœuT ko-MAN-ser par kel-khə CHOZ de sim-pul",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "I’ll match your pace and tone.",
+      "french": "Je m’adapte à ton rythme et à ta façon de parler.",
+      "transliteration": "je ma-DAP-tə a ton RYTM e a ta fa-son de par-ler",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Thanks for welcoming me so warmly.",
+      "french": "Merci de m’accueillir avec autant de chaleur.",
+      "transliteration": "mer-si de ma-kEuil-lir a-vek o-tan de SHa-leur",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Do we shake hands or not?",
+      "french": "On se fait la bise ou on se serre la main ?",
+      "transliteration": "on sə fè la biz- ou on sə sèR tə mɛn",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "You seem relaxed, that helps a lot.",
+      "french": "Tu as l’air détendu, ça m’aide beaucoup.",
+      "transliteration": "tu a l-air de-TAN-du, sa mE-də bo-ku",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Start with a single honest breath",
+      "french": "Commence par une seule respiration honnête.",
+      "transliteration": "CommENCE par une SEULE respiRATION HONNÊTE.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Own your feelings, then act anyway",
+      "french": "Assume tes émotions, puis agis quand même.",
+      "transliteration": "ASsume tes ÉMotions, puis AGIS quand MÊME.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Text back, even if it’s messy",
+      "french": "Réponds par message, même si c est compliqué.",
+      "transliteration": "RÉponds par mesSAGE, même si c EST COMpliQUÉ.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Let the worry be there, you lead",
+      "french": "Laisse l inquiétude là, et toi, tu mènes.",
+      "transliteration": "LAISse l inQUIÉtude là, et TOI, tu MÈnes.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Change one thing, not your whole life",
+      "french": "Change une seule chose, pas toute ta vie.",
+      "transliteration": "CHANge une SEULE chose, pas TOUTE ta vie.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Tell the truth, even in small doses",
+      "french": "Dis la vérité, même par petites doses.",
+      "transliteration": "DIS la véRITÉ, même par peTItes doSES.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Ask for a deadline, and breathe",
+      "french": "Demande une date limite, puis respire.",
+      "transliteration": "deMANde une date LImite, puis resPIRE.",
+      "category": "Courage",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "How do I get to the cathedral?",
+      "french": "Comment aller à la cathédrale, s’il vous plaît ?",
+      "transliteration": "KOMan uh-lyay ah lah ka-teh-DRAHL, sil voo playt",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Where is the next train exit?",
+      "french": "Où se trouve la prochaine sortie de train ?",
+      "transliteration": "oo suh troov lah PROH-shyen sohr-tee de train",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Is there a bus stop nearby?",
+      "french": "Y a-t-il un arrêt de bus tout près ?",
+      "transliteration": "ya-til yun ah-ret de bu too preh",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Can you point me to the station?",
+      "french": "Pouvez-vous m’indiquer la gare, s’il vous plaît ?",
+      "transliteration": "poo-vay voo min-dee-KAY lah gar, sil voo playt",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Which stop should I get off at?",
+      "french": "À quel arrêt dois-je descendre ?",
+      "transliteration": "a khel ah-ret dway-zhə dehsan-dre",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Do I stay on this street?",
+      "french": "Je continue sur cette rue, ou je tourne ?",
+      "transliteration": "zhə kon-tee-new sur sayt roo, oo zhə tour-n",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "What’s the fastest route right now?",
+      "french": "Quelle est la route la plus rapide ici ?",
+      "transliteration": "KEL e lah root lah plü ra-pid ees-ee",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-14T21:58:23.048549"
     }
   ],
-  "last_updated": "2026-12-13T19:43:21.148071"
+  "last_updated": "2026-12-14T21:58:23.048549"
 }
