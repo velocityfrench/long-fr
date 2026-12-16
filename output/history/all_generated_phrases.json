@@ -34435,7 +34435,399 @@
       "transliteration": "KEL e lah root lah plü ra-pid ees-ee",
       "category": "Asking for Directions",
       "generated_at": "2026-12-14T21:58:23.048549"
+    },
+    {
+      "english": "Text a friend in French today.",
+      "french": "Envoie un message à un ami en français aujourd'hui.",
+      "transliteration": "ANvoie un mes-SAGE a un A-mi an fran-SAISE au-jourd'HUI",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Set a timer, then start anyway.",
+      "french": "Mets un minuteur, puis lance-toi, même comme ça.",
+      "transliteration": "mets un mi-NUTeur, puis lance-toi, MEME com-me ça",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Write one sentence before your coffee.",
+      "french": "Écris une phrase avant ton café.",
+      "transliteration": "E-KRIS une FRASE a-VANT ton ka-FE",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Make your brain chase new sounds.",
+      "french": "Fais travailler ton cerveau avec de nouveaux sons.",
+      "transliteration": "fais tra-vail-ler ton cer-VEAU a-vec de nou-VEAUX sons",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Practice with strangers, small and kind.",
+      "french": "Pratique avec des inconnus, petit à petit, avec douceur.",
+      "transliteration": "PRA-TEK a-vec des in-con-nus, pe-ti a pe-ti, a-vec DOU-ceur",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Ask, then wait, no rushing.",
+      "french": "Demande, puis attends, sans te presser.",
+      "transliteration": "deMANDE, puis atTENDS, san te pres-SER",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Choose one theme for today only.",
+      "french": "Choisis un thème pour aujourd'hui seulement.",
+      "transliteration": "CHOI-sis un THEME pour au-jourd'HUI seU-le-ment",
+      "category": "Motivation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Make your daily plan realistic",
+      "french": "Fais un plan quotidien réaliste, et c'est parti.",
+      "transliteration": "Fais un plan quo-tidien REA-LIS-te, et c'est PAR-ti.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Choose effort, not just ideas",
+      "french": "Choisis l'effort, pas seulement les idées.",
+      "transliteration": "Choisis l'ef-FORT, pas seu-LE-ment les I-DÉES.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Turn stress into a concrete next move",
+      "french": "Transforme ton stress en une prochaine action claire.",
+      "transliteration": "Trans-FOR-me ton STRESS en une pro-CHÈ-ne AC-TION CLAI-RE.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Write one mission statement for today",
+      "french": "Écris une mission simple pour aujourd'hui, puis avance.",
+      "transliteration": "Écris une MIS-sion SIM-ple pour au-jourD'HUI, puis AVAN-ce.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Align your calendar with your values",
+      "french": "Aligne ton agenda sur tes valeurs.",
+      "transliteration": "A-LIgne ton a-GEN-da sur tes VA-leurs.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Decide what you will improve first",
+      "french": "Décide ce que tu vas améliorer en premier.",
+      "transliteration": "Dé-CI-de ce que tu vas a-mi-NO-RER en PRE-mier.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Protect one hour for real progress",
+      "french": "Protége une heure pour avancer pour de vrai.",
+      "transliteration": "Pro-TÈ-ge une HEU-re pour a-VAN-cer pour de VRAI.",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Do you have rooms with blackout curtains?",
+      "french": "Avez-vous des chambres avec des rideaux occultants ?",
+      "transliteration": "aveZ-VOUS des SHAM-bres avEK des RIDE-aux ok-KLOO-onts",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Is there air conditioning in my room?",
+      "french": "Y a-t-il la climatisation dans ma chambre ?",
+      "transliteration": "ya-t-il la klee-mee-tah-SEE-ong dans ma SHAM-bre",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Can I request a king-size bed?",
+      "french": "Puis-je demander un lit king-size ?",
+      "transliteration": "pwee-je de-MAN-de un lit king-size",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "My door key stopped working.",
+      "french": "Ma clé ne marche plus pour la porte.",
+      "transliteration": "ma kleh ne maRSH plooR pour la PORT",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "What’s the Wi‑Fi name and password?",
+      "french": "C’est quoi le nom du Wi‑Fi, et le mot de passe ?",
+      "transliteration": "seh kwah luh nom doo wee-fai, eh luh mot de pahss",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Can I have an invoice for work?",
+      "french": "Puis-je avoir une facture pour mon employeur ?",
+      "transliteration": "pwee-je a-VOIR oon fak-TOOR pour mon em-proy-EUR",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Is breakfast served after 9, today?",
+      "french": "Le petit-déjeuner est-il servi après 9 heures, aujourd’hui ?",
+      "transliteration": "luh puh-tee dej-neh-zhay eh-t-il ser-vee apRAY neuf uhR, oh-zhoor-dwee",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "You never judge my weird days.",
+      "french": "Tu ne me juges jamais, même quand je suis bizarre.",
+      "transliteration": "Tu ne me JUGES jamais, MÊME quand je suis BIZARRE.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "You hype me up without ego.",
+      "french": "Tu me encourages, sans te mettre en avant.",
+      "transliteration": "Tu me ENCOURAGES, sans te METTRE en AVANT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "We make room for honest silence.",
+      "french": "On accepte aussi le silence, sans pression.",
+      "transliteration": "On ACCEPTE ausSI le SIlenCe, sans PRESSION.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "You get my jokes instantly.",
+      "french": "Tu comprends mes blagues tout de suite.",
+      "transliteration": "Tu comPRENDS mes BLAQUES tout de suite.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "You call just to check on me.",
+      "french": "Tu m’appelles juste pour prendre des nouvelles.",
+      "transliteration": "Tu m’APPELES juste pour PRENDRE des NOUVELLES.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "When plans fail, you stay close.",
+      "french": "Quand les plans tombent, tu restes là.",
+      "transliteration": "Quand les PLANS TOMbent, tu RÊSTes là.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "We trade advice like real teammates.",
+      "french": "On échange des conseils, comme de vrais coéquipiers.",
+      "transliteration": "On ÉCHANGE des CONSeils, COMME de vrais CO-éQUIpiers.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I choose one good thing first",
+      "french": "Je choisis une bonne chose d’abord.",
+      "transliteration": "Je CHOISIS une BONNE chose d’aBORD.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "My thoughts can pass, not stay",
+      "french": "Mes pensées passent, elles ne restent pas.",
+      "transliteration": "mes PENsées PASSent, elles NE REStent pas.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I slow down to hear myself",
+      "french": "Je ralentis pour m’entendre vraiment.",
+      "transliteration": "je raLENtis pour m’enTENdre vraiMENT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Gratitude is active, not just a mood",
+      "french": "La gratitude est active, pas seulement un état.",
+      "transliteration": "la GRAtiTUDE est acTIVE, pas seULement un ÉTAT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I speak up for what I need",
+      "french": "Je dis clairement ce dont j’ai besoin.",
+      "transliteration": "je dis clAIrement ce dont j’ai BESOin.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I turn comparison into curiosity",
+      "french": "Je transforme la comparaison en curiosité.",
+      "transliteration": "je transFORme la comPARAison en cuRIOsiTÉ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Today, I protect my focus",
+      "french": "Aujourd’hui, je protège mon attention.",
+      "transliteration": "aUjourD’HUI, je proTÈGE mon atTENtion.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Choose curiosity over judgment today",
+      "french": "Choisis la curiosité plutôt que le jugement",
+      "transliteration": "ShOISIS la KURI-o-si-TÉ plûtôt que le JUGe-ment",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Let your body lead, gently",
+      "french": "Laisse ton corps te guider, tout doucement",
+      "transliteration": "lè-SSE ton KORPS te gui-DER, tout dou-SE-ment",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Speak one truth, then pause",
+      "french": "Dis une vérité, puis fais une pause",
+      "transliteration": "dis un VER-itÉ, puis fais une pau-zE",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Protect sleep like it’s medicine",
+      "french": "Protège ton sommeil comme un médicament",
+      "transliteration": "PRO-tèje ton SWOMmeil com me un mé-di-ka-MÂN",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "When you lose it, repair quickly",
+      "french": "Quand tu dérapes, répare vite",
+      "transliteration": "kan tYU dé-RApe, ré-PARE vi-te",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Practice asking, not proving",
+      "french": "Entraîne-toi à demander, pas à prouver",
+      "transliteration": "an-traîne-toi a de-MAN-deR, pas a prOU-veR",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "You can be both brave and kind",
+      "french": "Tu peux être courageux et bienveillant à la fois",
+      "transliteration": "tu peux ê-tre cou-ra-jeux e bien-veI-llan à la foIs",
+      "category": "Wisdom",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Do you have almond croissants today?",
+      "french": "Vous avez des croissants à l’amande, aujourd’hui ?",
+      "transliteration": "Vu avez des KROASSAN a la-MAND, ouZHURdhui ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "What’s the bread of the day?",
+      "french": "C’est quoi le pain du jour, aujourd’hui ?",
+      "transliteration": "Ce kwoi luh pay du ZHOUR, ouZHURdhui ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Can I get a rye bread slice?",
+      "french": "Je peux avoir une tranche de pain de seigle ?",
+      "transliteration": "Zhuh peuhz a-VWAR une TRONSH de pain de-SAYGL ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Is there a quiche with spinach?",
+      "french": "Vous avez une quiche aux épinards ?",
+      "transliteration": "Vu avez une KEEsh aux eh-PEENAR ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Do you sell fresh fruit tarts?",
+      "french": "Vous vendez des tartes aux fruits frais ?",
+      "transliteration": "Vu VAN-de des TAR-t au frwit freh ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Could I have it in a box?",
+      "french": "Je peux avoir ça dans une boîte à emporter ?",
+      "transliteration": "Zhuh peuhz a-VWAR sa DANZ une bwa-ET a an-pohr-TEH ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Do you offer decaf coffee here?",
+      "french": "Vous servez du café décaféiné ?",
+      "transliteration": "Vu ser-vez du KAH-fay deh-KA-feh-NEH ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I stop spiraling, I come back.",
+      "french": "Je stoppe la spirale, je reviens.",
+      "transliteration": "Je STOPPE la SPIrale, je reviens.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Settle your body, then exhale slowly.",
+      "french": "Installe-toi dans le corps, puis expire doucement.",
+      "transliteration": "InSTAle-toi dans le CORPS, puis exPIRE douCEMENT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I choose one steady thought.",
+      "french": "Je choisis une pensée stable.",
+      "transliteration": "Je choiSIS une penSÉE STABLE.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Let the next step be simple.",
+      "french": "Que la prochaine étape soit simple.",
+      "transliteration": "Que la proCHaine ÉTape soit SIMple.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "My feelings can pass through me.",
+      "french": "Mes émotions peuvent traverser, tranquillement.",
+      "transliteration": "Mes ÉMotions peuvent traVERSER, tranQUILleMENT.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I loosen control, I gain ease.",
+      "french": "Je lâche le contrôle, je gagne de la légèreté.",
+      "transliteration": "Je LÂche le CONtrôle, je GAGne de la LÉGèREté.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "I speak to myself like a friend.",
+      "french": "Je me parle comme à un ami.",
+      "transliteration": "Je me PARle comME à un A mi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-16T00:56:51.093876"
     }
   ],
-  "last_updated": "2026-12-14T21:58:23.048549"
+  "last_updated": "2026-12-16T00:56:51.093876"
 }
