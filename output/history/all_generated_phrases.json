@@ -34827,7 +34827,399 @@
       "transliteration": "Je me PARle comME à un A mi.",
       "category": "Inner Peace",
       "generated_at": "2026-12-16T00:56:51.093876"
+    },
+    {
+      "english": "Name the fear, then breathe",
+      "french": "Nomme ta peur, puis respire",
+      "transliteration": "NOMME ta PEUR, puis RESPIRE",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Pick one tiny action, right now",
+      "french": "Choisis une petite action maintenant",
+      "transliteration": "CHOISIS une PETITE ACTION MAINTENANT",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Celebrate starting, not finishing",
+      "french": "Félicite ton début, pas seulement ta fin",
+      "transliteration": "FÉLICITE ton DÉBUT, pas seuLement ta FIN",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Turn distractions into a quick reset",
+      "french": "Quand tu te disperses, reviens doucement au présent",
+      "transliteration": "Quand tu te DISperSES, reviens douCEMENT au PRÉsent",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Ask, what’s mine to do today?",
+      "french": "Qu’est-ce qui est vraiment à moi aujourd’hui",
+      "transliteration": "Qu’EST-ce qui est VRAIMENT à MOI auJOURd’hui",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Make your bed, win the morning",
+      "french": "Fais ton lit, et commence la journée",
+      "transliteration": "FAIS ton LIT, et comMENce la JOURnée",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Practice kindness in your inner voice",
+      "french": "Parle-toi avec douceur, même quand c’est dur",
+      "transliteration": "PARLE-toi avec DOUceur, mêME quand c’est DUR",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I finish what I start, slowly.",
+      "french": "Je termine ce que je commence, doucement.",
+      "transliteration": "Je TERmine ce que je COMmence, DOUcement.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I stick to the plan, mostly.",
+      "french": "Je m’en tiens au plan, surtout.",
+      "transliteration": "Je m’en tiENS au PLAN, SURtout.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I do it badly, then improve.",
+      "french": "Je le fais mal, puis j’améliore.",
+      "transliteration": "Je le fais mal, puis j’aMÉLIore.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I don’t quit when it takes longer.",
+      "french": "Je ne lâche pas quand ça prend plus de temps.",
+      "transliteration": "Je ne lâCHE pas quand ça PREND plus de TEMPs.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Today I win by showing up.",
+      "french": "Aujourd’hui, je gagne en restant présent.",
+      "transliteration": "AUjourd’hui, je GAGne en resTANT PRÉsent.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I break it down and start.",
+      "french": "Je découpe, puis je commence.",
+      "transliteration": "Je déCOUpe, puis je comMENce.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I protect my focus, one hour.",
+      "french": "Je protège ma concentration, une heure.",
+      "transliteration": "Je proTÈGE ma conCENtration, une HEURE.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I agree, and it makes sense.",
+      "french": "Je suis d'accord, et ça a du sens.",
+      "transliteration": "je SUIS d'accord, et ça A du SENS",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Exactly, that’s the right approach.",
+      "french": "C’est exactement la bonne approche.",
+      "transliteration": "c’EST exacteMENT la BONNE apPROCHE",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I totally get why you think that.",
+      "french": "Je comprends vraiment pourquoi tu penses ça.",
+      "transliteration": "je comPRENDS vraiMENT pourQUOI tu PENSES ça",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "On that point, I agree with you.",
+      "french": "Sur ce point, je suis d'accord avec toi.",
+      "transliteration": "sur ce POINT, je suis d'accord avec TOI",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "But I’m not convinced at all.",
+      "french": "Mais je ne suis pas du tout convaincu.",
+      "transliteration": "mais je ne suis pas du TOUT conVAINCU",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I don’t think that’s the best idea.",
+      "french": "Je ne pense pas que ce soit la meilleure idée.",
+      "transliteration": "je ne pense pas que ce soit la MEILLEURE idÉE",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "We’ll see, but I’m skeptical.",
+      "french": "On verra, mais je reste sceptique.",
+      "transliteration": "on verRA, mais je resTE SEPtiQUE",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I feel hopeful, despite everything.",
+      "french": "J'ai de l'espoir, malgré tout.",
+      "transliteration": "zhai DE lESpoir, malgre tout",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m excited for what comes next.",
+      "french": "Je suis impatient de voir la suite.",
+      "transliteration": "zhuh SUIS ahm-PAH-shahn duh vwar lah SWEET",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "My mind keeps racing at night.",
+      "french": "Je rumine encore la nuit, impossible de dormir.",
+      "transliteration": "zhuh roo-meen ahn-KOR lah nuit, im-poss-ee-bul duh dormeer",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m proud of staying patient.",
+      "french": "Je suis fier d'avoir gardé mon calme.",
+      "transliteration": "zhuh suis FYER d-aVOIR gar-day mon KALM",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I feel embarrassed when I blunder.",
+      "french": "Je me sens honteux quand je fais une erreur.",
+      "transliteration": "zhuh muh sans on-TUH ush kahn zhuh fayz uneu AIR-eur",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m relieved it’s over for now.",
+      "french": "Je respire enfin, pour l'instant c'est fini.",
+      "transliteration": "zhuh ruh-spihr ahn-fin, poor-lahn-stahn seh fini",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I get angry when people ignore me.",
+      "french": "Je m'énerve quand on me coupe la parole.",
+      "transliteration": "zhuh meh-NEHRV kohn on muh koob plah-rol",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I want your love, right now.",
+      "french": "Je veux ton amour, tout de suite.",
+      "transliteration": "Je veux ton AMOUR, tout de SUITE.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Your touch makes me feel safe.",
+      "french": "Ta caresse me met en sécurité.",
+      "transliteration": "Ta caRESSE me met en séCUrité.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I miss your energy in my day.",
+      "french": "Tu me manques dans ma journée, tu sais.",
+      "transliteration": "Tu me MANques dans ma JOURnée, tu SAIS.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Let’s make tonight ours, slowly.",
+      "french": "On fait de ce soir le nôtre, tout doucement.",
+      "transliteration": "On fait de ce SOIR le NOtre, tout douCEmment.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m yours, fully, without hesitation.",
+      "french": "Je suis à toi, complètement, sans hésiter.",
+      "transliteration": "Je suis à TOI, comPLÈtement, sans héSiTER.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "With you, love feels effortless.",
+      "french": "Avec toi, l’amour est facile.",
+      "transliteration": "Avec TOI, l’AMOUR est faCILE.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I love how we comfort each other.",
+      "french": "J’aime la façon dont on se réconforte.",
+      "transliteration": "J’aime la faÇON dont on se réCONforte.",
+      "category": "Love",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Hi, are you available right now?",
+      "french": "Salut, tu es dispo maintenant, s'il te plaît ?",
+      "transliteration": "Sal-u, tu es dis-po NAIN-ten, s'il te plait ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I just texted, did you see it?",
+      "french": "Je t'ai envoyé un message, tu l'as vu ?",
+      "transliteration": "Je tai en-VOI-ay un mes-SAJ, tu las VU ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Can you send a quick screenshot?",
+      "french": "Tu peux m'envoyer une capture rapide ?",
+      "transliteration": "Tu peux men-VER-sé une cap-TURE RA-pide ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m calling from my car, one sec.",
+      "french": "Je t'appelle depuis ma voiture, attends une seconde.",
+      "transliteration": "Je ta-pel-LE de-puis ma voi-TU-re, an-TEIN une se-KOND",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Do you mind if I leave a message?",
+      "french": "Ça te dérange si je laisse un message ?",
+      "transliteration": "Sa te der-AHNJ si je lais un mes-SAJ ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "What’s the best number to reach you?",
+      "french": "C'est quel numéro le mieux pour te joindre ?",
+      "transliteration": "Ces kel nu-ME-ro le mieu pour te JONDRE ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I need help with this appointment.",
+      "french": "J'ai besoin d'aide pour ce rendez-vous.",
+      "transliteration": "Zhay besoin d'ai-de pour se ran-DE-zou",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Is this bus going downtown?",
+      "french": "Ce bus va bien vers le centre-ville, s’il vous plaît ?",
+      "transliteration": "se bus va bien ver suh santr-ville, si vool pleh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "How late does the metro run?",
+      "french": "Jusqu’à quelle heure circule le métro ?",
+      "transliteration": "jusKAH kel eur seerkyool le maytro",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Can I bring a suitcase?",
+      "french": "Puis-je monter avec une valise, s’il vous plaît ?",
+      "transliteration": "pwee je monTAY avek oon vaLeez, si vool pleh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Where can I find a taxi stand?",
+      "french": "Où se trouve le point taxi, près d’ici ?",
+      "transliteration": "oo se troov peh pwent taks-ee, preh dees-ee",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Is there a night shuttle today?",
+      "french": "Il y a une navette de nuit ce soir ?",
+      "transliteration": "eel ya oon naVET de nwee se swar",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Do I need to queue here?",
+      "french": "Faut-il faire la queue ici, s’il vous plaît ?",
+      "transliteration": "foo-til fair la kE, ee si vool pleh",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Which side is the platform on?",
+      "french": "Sur quel côté se trouve le quai ?",
+      "transliteration": "soor kel soh-tay se troov le kyay",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I didn’t mean to offend you.",
+      "french": "Je n’ai pas voulu te vexer.",
+      "transliteration": "zhuh nay pa voo-loo tuh vay-ZAY",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Can we reset? I’m sorry.",
+      "french": "On repart à zéro, désolé.",
+      "transliteration": "on ruh-part ah ZAY-roh, day-ZOH-lay",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I overstepped, my apologies.",
+      "french": "J’ai dépassé les bornes, mes excuses.",
+      "transliteration": "zhay day-pay-say lay bohrn, may DAY-kss",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Let me apologize properly, please.",
+      "french": "Laisse-moi m’excuser comme il faut, s’il te plaît.",
+      "transliteration": "layss-mwah mahs-eks-KYOO-zair kohm eel fo, s il tuh play",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I didn’t realize how it sounded.",
+      "french": "Je n’avais pas compris l’effet que ça faisait.",
+      "transliteration": "zhuh nay-vee pa kom-PREE lay-ehf kuh sah fay-ZAY",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "I’m sorry for the stress I caused.",
+      "french": "Pardon pour le stress que j’ai causé.",
+      "transliteration": "par-DON poor luh strayss kuh zh’ai koh-ZAY",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
+    },
+    {
+      "english": "Please forgive me for being rude.",
+      "french": "Pardonne-moi d’avoir été impoli.",
+      "transliteration": "par-DOHN-nuh mwah dah-vwar ay-tay an-PO-lee",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T15:47:30.509142"
     }
   ],
-  "last_updated": "2026-12-16T00:56:51.093876"
+  "last_updated": "2026-12-16T15:47:30.509142"
 }
