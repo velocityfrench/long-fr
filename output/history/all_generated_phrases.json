@@ -35611,7 +35611,399 @@
       "transliteration": "on preh-fair un zhoor duh seh-mahn ou luh week-ehn?",
       "category": "Making Plans",
       "generated_at": "2026-12-17T11:27:13.335420"
+    },
+    {
+      "english": "Say yes to the first idea",
+      "french": "Dis oui à la première idée,",
+      "transliteration": "Di oo a la preMIEre ideé",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Let boredom spark something new",
+      "french": "Laisse l’ennui déclencher une nouveauté,",
+      "transliteration": "Lèss l’ennui déclanché une nouvelté",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Give your idea a silly nickname",
+      "french": "Donne à ton idée un surnom débile,",
+      "transliteration": "Donne a ton ideé un surnom déBiL",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Describe it as if on TV",
+      "french": "Décris-le comme si tu faisais un reportage,",
+      "transliteration": "DéKris-le kòm si tu fèzé un reportage",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Change the medium, keep the message",
+      "french": "Change le médium, garde le message,",
+      "transliteration": "Shanj luh MÉdium, gard le mesaj",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Draw with your non-dominant hand",
+      "french": "Dessine avec ta main non dominante,",
+      "transliteration": "Déssine avèk ta main non doMinant",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Steal a vibe from a song",
+      "french": "Pique une ambiance dans une chanson,",
+      "transliteration": "Pik une anbiAns dan une shanson",
+      "category": "Creativity",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I want cash from my savings",
+      "french": "Je veux retirer depuis mon épargne,",
+      "transliteration": "Zhuh vuh ruh-tee-REH ruh-vee mayn ee-PARN,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can you explain my fees in English?",
+      "french": "Pouvez-vous m expliquer les frais en anglais,",
+      "transliteration": "Poo-vay voo m uhks-plee-kay lay frais an ahn-GLAY,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Is there a minimum balance requirement?",
+      "french": "Y a-t-il un solde minimum à maintenir,",
+      "transliteration": "Y ah-til un sohlhd MIN-ih-mom ah mehn-tee-NEER,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "My card is locked, why?",
+      "french": "Ma carte est bloquée, pourquoi,",
+      "transliteration": "Mah kart eh BLOH-kay, poor-kwoh,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "How do I dispute a transaction?",
+      "french": "Comment contester une opération,",
+      "transliteration": "Kom-mahn kon-tes-tay oon op-ay-ra-SEEON,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I need a proof of payment",
+      "french": "J ai besoin d une preuve de paiement,",
+      "transliteration": "Zhay buhzoin doon uh-proov duh PAY-mahn,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can I withdraw in a shop?",
+      "french": "Peut-on retirer en magasin,",
+      "transliteration": "Puht-on ruh-tireh an mah-gah-zin,",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Where's the spare key, please?",
+      "french": "Où est la clé de secours, s'il te plaît ?",
+      "transliteration": "Oo est la cleh duh sekuurs, s'il tuh plait ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I’ll start dinner, you relax.",
+      "french": "Je commence le dîner, tu te détends.",
+      "transliteration": "Zhuh kommance leh diner, tuh tuh detends.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "The kids left shoes in the hall.",
+      "french": "Les enfants ont laissé leurs chaussures dans le couloir.",
+      "transliteration": "Lay zanfan on leyyay leuh shooz dans leuh koolwar.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can you help me set the table?",
+      "french": "Tu peux m'aider à mettre la table ?",
+      "transliteration": "Tu peuh m'aider a mettre la tabl ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Our hallway smells like paint again.",
+      "french": "Le couloir sent encore la peinture.",
+      "transliteration": "Leh koolwar sant enkor la pewnteur.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I’m wiping the counters right now.",
+      "french": "Je suis en train d'essuyer les plans de travail.",
+      "transliteration": "Zhuh swee son train d’essooeyay lay plaan duh travai.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "We need batteries for the remote.",
+      "french": "Il nous faut des piles pour la télécommande.",
+      "transliteration": "Il nohz fo des piylz poor la tayleykomand.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Please send someone to check me",
+      "french": "Envoyez quelqu’un pour me vérifier, s’il vous plaît.",
+      "transliteration": "anVOyez Quelqu’un pour me vÉriFier, siL vous plait.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I feel like I might stop breathing",
+      "french": "J’ai l’impression que je vais arrêter de respirer.",
+      "transliteration": "jAi l’imPREs-sion que je vAi aRRÊter de reSPi-rer.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I swallowed pills by mistake",
+      "french": "J’ai avalé des médicaments par erreur.",
+      "transliteration": "jAi aVA-lé deZ mÉdi-ka-ments paR E-rreur.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I’m very sleepy, wake me please",
+      "french": "Je suis très somnolent, réveillez-moi, s’il vous plaît.",
+      "transliteration": "je suis trÈs som-noLANT, reVEiLlez-moi, siL vous plait.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "My stomach is hard and painful",
+      "french": "Mon ventre est dur et très douloureux.",
+      "transliteration": "mon VENTre est dur e trÈs dou-lou-reux.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I have a bad allergic rash spreading",
+      "french": "J’ai une éruption allergique qui s’étend.",
+      "transliteration": "jAi une eRup-sion alER-gique qui s’ETend.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I got bitten, it’s swelling fast",
+      "french": "On m’a piqué, et ça enfle très vite.",
+      "transliteration": "on ma pi-KÉ, e saN ENfle trÈs vite.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Good job, I noticed your care.",
+      "french": "Bien joué, j’ai remarqué ton attention.",
+      "transliteration": "bYen JOUE, j’ai remAR-ké ton a-TEN-sion",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I appreciate your patience with me.",
+      "french": "Je te remercie pour ta patience avec moi.",
+      "transliteration": "je tе re-mEr-si pour ta PA-si-ence avec moi",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Here, take the first sip.",
+      "french": "Tiens, prends la première gorgée.",
+      "transliteration": "tiens, prAnds la pre-MIÈ-re gOR-gée",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I won’t interrupt you, go on.",
+      "french": "Je ne t’interromps pas, continue.",
+      "transliteration": "je ne t’in-terROMPS pas, kon-TIN-u",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I’m glad you said that today.",
+      "french": "Je suis content que tu l’aies dit aujourd’hui.",
+      "transliteration": "je suis kon-TAN que tu l’AY-ès dit au-jourD’HUI",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "That was thoughtful, really, thank you.",
+      "french": "C’était attentionné, vraiment, merci.",
+      "transliteration": "seTÉ at-tEN-tion-né, vra-i-ment, MER-si",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Let’s keep it simple, no pressure.",
+      "french": "Gardons ça simple, sans pression.",
+      "transliteration": "gar-DOE-ns ça sim-pl, san pre-SYON",
+      "category": "Kindness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Where do I start with mobility?",
+      "french": "Par où je commence pour la mobilité ?",
+      "transliteration": "Par OU je commence pour la MOBILite ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "How should my socks fit?",
+      "french": "Mes chaussettes doivent être bien ajustées, c est ça ?",
+      "transliteration": "Mes CHaussettes doivent etre BIEN ajustees, c est CA ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I need a belt for my back brace.",
+      "french": "Je cherche une sangle pour soutenir mon dos.",
+      "transliteration": "Je cherche une SANGLE pour SOULEnir mon dos.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can you recommend a light cardio today?",
+      "french": "Tu peux me conseiller un cardio léger aujourd hui ?",
+      "transliteration": "Tu peux me CONSeiller un CARdio LEger auJOURd hui ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I forgot my water again.",
+      "french": "J ai encore oublié mon eau.",
+      "transliteration": "J ai ENcore OUBlié mon eau.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Is it better to stretch before or after?",
+      "french": "Mieux vaut s étirer avant ou après l entraînement ?",
+      "transliteration": "MIEux vaut s eTIRer AVANT ou APres l enTRAInement ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "My wrists hurt doing pushups.",
+      "french": "J ai mal aux poignets pendant les pompes.",
+      "transliteration": "J ai mal aux POIGNets penDANT les POMPES.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I need a flu test today",
+      "french": "Je voudrais un test de grippe aujourd'hui.",
+      "transliteration": "zhuh voo-drehh un tuess deh greep-ohJURD-hwee",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can you write a prescription now",
+      "french": "Pouvez-vous me faire une ordonnance, s'il vous plaît ?",
+      "transliteration": "poo-vay voo meh fair un or-don-nans sil voo play",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "What pharmacy is open late",
+      "french": "Quelle pharmacie est ouverte tard ce soir ?",
+      "transliteration": "keh-leh far-mah-see ay ooh-vairt tar dah keh swar",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Do I need a mask here",
+      "french": "Est-ce que je dois porter un masque ici ?",
+      "transliteration": "ess-kyuh zhuh dwah por-teh un mahsKESS ee-see",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "I have a skin rash, please help",
+      "french": "J'ai une éruption cutanée, s'il vous plaît.",
+      "transliteration": "zhay uneh eh-roo-p sion kyoo-tah-nay sil voo play",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Can I get cough syrup today",
+      "french": "Je peux avoir un sirop contre la toux, aujourd'hui ?",
+      "transliteration": "zhuh peuh zoir un see-rop kont reh tuh, oh-JURD-hwee",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Is there a clinic near me",
+      "french": "Y a-t-il une clinique près d'ici ?",
+      "transliteration": "yah-til oon klin-eek preh deez-ee",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Save your best idea for later",
+      "french": "Garde ta meilleure idée pour plus tard.",
+      "transliteration": "GA-rde ta MEIL-leu-re i-DEE pour plus TARD.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Start before you feel ready",
+      "french": "Commence avant de te sentir prêt.",
+      "transliteration": "COM-mence a-VANT de te SEN-tir PRET.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Say it out loud, then write",
+      "french": "Dis-le à voix haute, puis écris.",
+      "transliteration": "DIS-le a VOIX HAU-te, puis E-KRÏS.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Change the question, change the answer",
+      "french": "Change la question, tu changeras la réponse.",
+      "transliteration": "CHAN-ge la QUES-tion, tu chan-geras la re-PON-se.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Watch people, borrow their energy",
+      "french": "Regarde les gens, inspire-toi de leur énergie.",
+      "transliteration": "re-GAR-de les gens, in spi-RE-toi de leur e-neR-JI.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Open a new tab, start fresh",
+      "french": "Ouvre un nouvel onglet, et repars de zéro.",
+      "transliteration": "OU-vre un nou-VEL ONG-let, et re-PARS de ZE-ro.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
+    },
+    {
+      "english": "Keep a running list of sparks",
+      "french": "Note au fil de l’eau les idées qui te frappent.",
+      "transliteration": "NO-te au FIL de l’eau les i-DEES qui te F RAP-pent.",
+      "category": "Inspiration",
+      "generated_at": "2026-12-18T10:57:28.541965"
     }
   ],
-  "last_updated": "2026-12-17T11:27:13.335420"
+  "last_updated": "2026-12-18T10:57:28.541965"
 }
