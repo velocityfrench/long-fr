@@ -36395,7 +36395,399 @@
       "transliteration": "zhuh lach lish-twah-rah, zhuh gardh suhuhl-mohn lay sahn-sa-syohn",
       "category": "Mindfulness",
       "generated_at": "2026-12-18T22:52:56.912061"
+    },
+    {
+      "english": "Hope is my next breath, not luck.",
+      "french": "L’espoir, c’est mon prochain souffle, pas la chance.",
+      "transliteration": "L’ESPOIR, c’est mon PROCHAIN souffle, pas la CHANCE.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I can rest and still hope.",
+      "french": "Je peux me reposer, et garder l’espoir.",
+      "transliteration": "JE peux me reposer, et gar.der l’ESPOIR.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Hope says, keep it simple today.",
+      "french": "L’espoir me dit, fais simple aujourd’hui.",
+      "transliteration": "L’ESPOIR me DIT, fais SIM-PLE au-jour-D’HUI.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I trust tomorrow will make room.",
+      "french": "Je fais confiance, demain saura faire de la place.",
+      "transliteration": "JE fais CONFIANCE, deMAIN saura FAIRE de la PLACE.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I reach out, hope meets me.",
+      "french": "Je tends la main, l’espoir me rejoint.",
+      "transliteration": "JE TENDS la MAIN, l’ESPOIR me re-JOINT.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Hope is showing up, even shaky.",
+      "french": "L’espoir, c’est revenir, même avec des doutes.",
+      "transliteration": "L’ESPOIR, c’est re-VENIR, MÊME avec des DOUTES.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I choose small joy over numbness.",
+      "french": "Je choisis une petite joie plutôt que l’engourdissement.",
+      "transliteration": "je choiSIS une peTIte JOIE pluTÔT que l’en-GOUR-dis-SE-ment.",
+      "category": "Hope",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I swim to feel weightless",
+      "french": "Je nage pour me sentir léger",
+      "transliteration": "Je NAGE pour me SENTIR LEGE",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I try pottery, then laugh at flaws",
+      "french": "Je fais de la poterie, et je ris des ratés",
+      "transliteration": "Je FAI de la POTE-RIE, et je RIS des RA-TE",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I brew tea and read quietly",
+      "french": "Je prépare un thé, puis je lis en silence",
+      "transliteration": "Je PRE-Pare un THE, puis je LIS en SI-LENCE",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I clean my closet, no pressure",
+      "french": "Je trie mon placard, tranquillement, sans pression",
+      "transliteration": "Je TRIE mon PLA-CARD, TRAn-quiLleMEnT, sans PRES-sion",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I play board games with friends",
+      "french": "Je joue à des jeux de société avec des amis",
+      "transliteration": "Je JOUe à des JEUX de SO-ciété avec des A-MIS",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I go for a night walk",
+      "french": "Je marche dehors le soir, pour m’aérer",
+      "transliteration": "Je MARche de-HORS le SOIR, pour ma-ER-er",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I practice calligraphy, slow and steady",
+      "french": "Je fais de la calligraphie, lentement, sans me presser",
+      "transliteration": "Je FAI de la cal-li-GRA-fie, LEN-te-ment, sans me PRES-ser",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Good to see you again today.",
+      "french": "Ravi de te revoir aujourd’hui.",
+      "transliteration": "RAVI de te REVOIR auJOURD’hui.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Hi, are you from around here?",
+      "french": "Salut, tu viens d’ici, à la base ?",
+      "transliteration": "saLUT, tu viens d’iCI, a la BAse ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "What’s your name, just so I’m sure?",
+      "french": "Comment tu t’appelles, juste pour être sûr ?",
+      "transliteration": "COMment tu t’apPELLES, juste pour etre SUR ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Do you prefer a handshake or a hug?",
+      "french": "Tu préfères qu’on se serre la main, ou plutôt une accolade ?",
+      "transliteration": "tu PREFeres qu’on se serre la MAIN, ou pluTOt une aCCOlaDE ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I’m new to this group, by the way.",
+      "french": "Je suis nouveau ici, au fait.",
+      "transliteration": "je SUIS nouVEau iCI, au FAIT.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Thanks for coming, it’s nice to meet.",
+      "french": "Merci d’être là, c’est vraiment sympa de te rencontrer.",
+      "transliteration": "merCI d’ETRE la, c’est vraiMENT SYmpa de te renCONtrer.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "How do people greet you here?",
+      "french": "Ici, comment on se salue, en général ?",
+      "transliteration": "iCI, comMENT on se SAUle, en geNERAL ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Where can I buy a sim card?",
+      "french": "Où puis-je acheter une carte SIM, s’il vous plaît ?",
+      "transliteration": "Ou pui-je achete une carte SIM, s il vous plait ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "My flight is delayed, what now?",
+      "french": "Mon vol est en retard, qu’est-ce qu’on fait maintenant ?",
+      "transliteration": "Mon vol est en reta r, qu est-ce qu on fait maintenant ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Is this the right terminal for Paris?",
+      "french": "C’est bien le bon terminal pour Paris ?",
+      "transliteration": "C est bien le bon terminal pour Paris ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "How early should I arrive for check-in?",
+      "french": "À quelle heure faut-il arriver pour l’enregistrement ?",
+      "transliteration": "A quelle heure faut-il arriver pour l enregistrement ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Do you have lockers for luggage?",
+      "french": "Vous avez des consignes pour laisser les bagages ?",
+      "transliteration": "Vous avez des consignes pour laisser les bagages ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Can I get a printed receipt?",
+      "french": "Je peux avoir un reçu imprimé, s’il vous plaît ?",
+      "transliteration": "Je peux avoir un recu imprime, s il vous plait ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Where is the baggage drop for business?",
+      "french": "Où est le dépôt des bagages pour les voyageurs d’affaires ?",
+      "transliteration": "Ou est le depot des bagages pour les voyageurs d affaires ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I breathe, then I choose my move.",
+      "french": "Je respire, puis je choisis mon mouvement.",
+      "transliteration": "Je reSPIRE, puis je choiSIS mon mouveMENT.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I ask for help without shame.",
+      "french": "Je demande de l’aide sans honte.",
+      "transliteration": "Je deMANDE de l’aiDE sans HONTE.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I keep my cool when it’s loud.",
+      "french": "Je garde mon calme quand ça fait du bruit.",
+      "transliteration": "Je garDE mon CALME quand ça fait du BRUIT.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I take the hardest option first.",
+      "french": "Je fais d’abord la tâche la plus difficile.",
+      "transliteration": "Je fais d’aBORD la TÂCHE la plus difFI CILE.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I speak clearly, even if I tremble.",
+      "french": "Je parle clairement, même si je tremble.",
+      "transliteration": "Je PARLE claiREMENT, mêME si je TREMBLE.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I turn a no into a yes later.",
+      "french": "Je transforme un non en oui plus tard.",
+      "transliteration": "Je transFORME un non en oui plus TARD.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I don’t quit, I adjust my path.",
+      "french": "Je ne lâche pas, je réajuste mon chemin.",
+      "transliteration": "Je ne lâCHE pas, je réaJUSTE mon CHEMIN.",
+      "category": "Strength",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Can I order takeaway, please?",
+      "french": "Je peux commander à emporter, s il vous plaît ?",
+      "transliteration": "Je peux COMMANDER a emporter, s il VOUS plait ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Is there a vegetarian option today?",
+      "french": "Vous avez une option végétarienne aujourd hui ?",
+      "transliteration": "Vous avez une OPtion VEGETarienne aujourdhui ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Do you offer gluten-free bread?",
+      "french": "Vous proposez du pain sans gluten ?",
+      "transliteration": "Vous PROposez du PAIN sans GLOuten ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I ll take the vegetarian pasta.",
+      "french": "Je vais prendre les pâtes végétariennes.",
+      "transliteration": "Je vais PRENDRE les PATES VEGETariennes.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Can I get sauce on the side?",
+      "french": "Vous pouvez me servir la sauce à part, s il vous plaît ?",
+      "transliteration": "Vous pouVEZ me SERvir la SAUCE a PART, s il VOUS plait ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "What comes with the burger?",
+      "french": "Qu est ce qu il y a avec le burger ?",
+      "transliteration": "Qu est ce qu il y a Avec le BURger ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Can I swap fries for salad?",
+      "french": "Je peux remplacer les frites par une salade ?",
+      "transliteration": "Je peux reMPLaCER les FRITES par une SAlaDE ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I flagged this for your review.",
+      "french": "J ai signalé ça pour ton avis.",
+      "transliteration": "J ai SIgnalé ça pour ton AVIS.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Let s document the process clearly.",
+      "french": "Documentons le processus clairement, étape par étape.",
+      "transliteration": "DOcumentons le PROcessus claiREment, éTApe par éTApe.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Who should I ask for access?",
+      "french": "À qui je dois demander l accès, s il te plaît ?",
+      "transliteration": "A QUI je DOis deMANder l ACcès, s il te PLAIT ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Please confirm you received my email.",
+      "french": "Peux-tu confirmer que tu as bien reçu mon e-mail ?",
+      "transliteration": "Peux-tu conFIRmer que tu as BIEN reçu mon e-MAIL ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I m bringing this up in standup.",
+      "french": "Je le mentionne pendant le stand-up.",
+      "transliteration": "Je le MENtionne penDANT le STAND-up.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Can we decide on the template?",
+      "french": "On choisit le modèle maintenant ?",
+      "transliteration": "On CHOisit le MODele mainTEnant ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Is this the latest version, by chance?",
+      "french": "C est bien la dernière version, par hasard ?",
+      "transliteration": "C est BIEN la derNIÈre verSiON, par HAzzard ?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Fear is data, not a stop sign.",
+      "french": "La peur, c’est une information, pas un stop.",
+      "transliteration": "La PEUR, c’est une INFO, pas un STOP.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Pause, then choose the honest answer.",
+      "french": "Fais une pause, puis choisis la réponse honnête.",
+      "transliteration": "Fais une PAUSE, puis CHOISIS la REPONSE HONNÊTE.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "I’ll go anyway, just slower.",
+      "french": "J’y vais quand même, juste plus doucement.",
+      "transliteration": "J’y VAIS QUAND MÊME, juste plus DOUCEment.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Be brave for ten minutes only.",
+      "french": "Sois courageux seulement dix minutes.",
+      "transliteration": "Sois COURAGEUX seulement DIX MINUTES.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Say no clearly, without apologizing.",
+      "french": "Dis non clairement, sans t’excuser tout le temps.",
+      "transliteration": "Dis NON CLAIREMENT, sans t’EXcuser tout le TEMPS.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "When it’s hard, I still show up.",
+      "french": "Quand c’est dur, je me présente quand même.",
+      "transliteration": "Quand c’est DUR, je me PRESENTE quand MÊME.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "Ask for help, then keep going.",
+      "french": "Demande de l’aide, puis continue.",
+      "transliteration": "DeMANDE de l’AIDE, puis CONTI NUE.",
+      "category": "Courage",
+      "generated_at": "2026-12-19T10:28:35.672801"
     }
   ],
-  "last_updated": "2026-12-18T22:52:56.912061"
+  "last_updated": "2026-12-19T10:28:35.672801"
 }
