@@ -36787,7 +36787,399 @@
       "transliteration": "DeMANDE de l’AIDE, puis CONTI NUE.",
       "category": "Courage",
       "generated_at": "2026-12-19T10:28:35.672801"
+    },
+    {
+      "english": "What time do people arrive?",
+      "french": "À quelle heure les gens arrivent ?",
+      "transliteration": "A QUELLE HEUR les gens ARRIVent",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Do I need to RSVP tonight?",
+      "french": "Je dois confirmer ma présence ce soir ?",
+      "transliteration": "je DOIS CONFIRmer ma PREsence ce SOIR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Is there a dress code?",
+      "french": "Il y a un code vestimentaire ?",
+      "transliteration": "il y a un CODE ves-timen-tAI-re",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Where’s the best place to park?",
+      "french": "Vous savez où on peut se garer ?",
+      "transliteration": "VOUS SAVez où on peut se GARer",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I’ll take your coat, no worries.",
+      "french": "Je peux prendre votre manteau, pas de souci.",
+      "transliteration": "je peux PRENDre voTRE MAN-teau, pas de SOU-ci",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Want me to light the candles?",
+      "french": "Tu veux que j’allume les bougies ?",
+      "transliteration": "TU veux que jAL-lume les bu-JIES",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Is dessert served after dinner?",
+      "french": "Le dessert, c’est après le dîner ?",
+      "transliteration": "le DES-sert, c’est a-PRES le DI-ner",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Do you know the way to city hall?",
+      "french": "Vous savez comment aller à la mairie ?",
+      "transliteration": "voo SAV-eh coman a-lay ah lah MAY-ee",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Where is the bus station entrance?",
+      "french": "Où se trouve l’entrée de la gare routière ?",
+      "transliteration": "oo suh TROOVE l’AHN-tray duh lah gah-r roh-tee-air",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Can you help me with directions, please?",
+      "french": "Pouvez-vous m’aider à trouver mon chemin, s’il vous plaît ?",
+      "transliteration": "poo-vay voo m-eh-day ah troo-vay mon shuh-men seel voo play",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Which direction is downtown from here?",
+      "french": "Dans quelle direction se trouve le centre-ville ?",
+      "transliteration": "dan kel direk-sy-ohn suh TROOVE luh sant-ruh veel",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "How do I get to the riverside?",
+      "french": "Comment rejoindre les quais de la rivière ?",
+      "transliteration": "kom-ment ruh-joindre lay kehs duh lah ree-vee-air",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "What’s the easiest way to that street?",
+      "french": "Quelle est la façon la plus simple d’y aller ?",
+      "transliteration": "kel eh lah fa-sawn lah plus SIM-ple dee y ah-lay",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Should I follow the signs for museum?",
+      "french": "Je dois suivre les panneaux pour le musée ?",
+      "transliteration": "juh doo-ee soo-ivv-ruh lay pan-noh poor luh may-zuh",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Please pardon me for the confusion.",
+      "french": "Je vous demande pardon pour la confusion.",
+      "transliteration": "zhuh vooz duh-mahnD pardon poor lah kon-fu-zyon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I misread the situation, sorry.",
+      "french": "J’ai mal compris la situation, pardon.",
+      "transliteration": "zhai mal kom-pri lah si-tu-ah-syon, pardon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Sorry, I didn’t follow your point.",
+      "french": "Pardon, je n’ai pas suivi votre point.",
+      "transliteration": "par-don, zhuh nay pah swee-vee vo-tre pwent",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I get it, I shouldn’t have snapped.",
+      "french": "J’ai compris, je ne devais pas m’emporter.",
+      "transliteration": "zhai kom-pree, zhuh nuh duh-vay pah maym-por-tay",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "You’re right, I’ll do better.",
+      "french": "Vous avez raison, je vais faire mieux, pardon.",
+      "transliteration": "voo-zah vay ruh-zhon, zhuh vay fayr mye-uh, pardon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I’m sorry, I made assumptions.",
+      "french": "Je m’excuse, j’ai fait des suppositions.",
+      "transliteration": "zhuh mex-kyooz, zhai fay day suh-psy-t'ya-syon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Sorry, I crossed a line there.",
+      "french": "Pardon, j’ai franchi une limite.",
+      "transliteration": "par-don, zhai frahn-shi yoon-ne lee-mee-te",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Can I change my room, please?",
+      "french": "Puis-je changer de chambre, s'il vous plaît ?",
+      "transliteration": "Pui-je shan-jay de SHAMBr, seel voo plait ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I have an early flight, help?",
+      "french": "J'ai un vol tôt, vous pouvez m'aider ?",
+      "transliteration": "Jai un vol tot, voo pou-vez meede-ay ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Is parking covered or outdoor?",
+      "french": "Le parking est-il couvert ou en extérieur ?",
+      "transliteration": "Le par-king est-il kouv-air ou en eksteri-ur ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Do you have laundry service?",
+      "french": "Proposez-vous un service de blanchisserie ?",
+      "transliteration": "Pro-po-sez voo un ser-vis de blan-sher-i ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Where is the vending machine?",
+      "french": "Où se trouve la machine à boissons ?",
+      "transliteration": "Ou se trou-ve la ma-sheen a bwa-son ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "What are the quiet hours?",
+      "french": "À quelle heure commencent les heures calmes ?",
+      "transliteration": "A keld hour kom-mens leeur ahr-kem ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Can I pay by card at check-in?",
+      "french": "Je peux payer par carte à l'arrivée ?",
+      "transliteration": "Je pui pay-er par kart a l-ar-i-vee ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Yes, that’s a solid plan.",
+      "french": "Oui, c’est un plan solide.",
+      "transliteration": "Oui, c’est un plan solide.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I agree, especially in your case.",
+      "french": "Je suis d’accord, surtout dans ton cas.",
+      "transliteration": "Je suis d’accord, SÛRtout dans ton cas.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "You’re not wrong, but I hesitate.",
+      "french": "Tu n’as pas tort, mais j’hésite.",
+      "transliteration": "Tu n’as pas TORT, mais J’HÉSITE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I’m not with you on this.",
+      "french": "Je ne suis pas d’accord avec toi là-dessus.",
+      "transliteration": "Je ne suis pas d’accord AVEC toi là-dessus.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I see the logic, but not the outcome.",
+      "french": "Je vois la logique, mais pas le résultat.",
+      "transliteration": "Je VOIS la LOgique, mais pas le RÉSULtat.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Let’s agree on the main goal.",
+      "french": "On peut être d’accord sur l’objectif principal.",
+      "transliteration": "On peut être d’accord sur l’OBjectif princiPal.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I don’t buy it, it feels off.",
+      "french": "Je n’achète pas ça, ça me semble bizarre.",
+      "transliteration": "Je n’ACHÈTE pas ça, ça me semble BIZarre.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "What should I finish this week?",
+      "french": "Qu'est-ce que je dois terminer cette semaine,",
+      "transliteration": "KeskE je duhZ tErMiNe sEt sEmain, ES",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Set a target, not a trap.",
+      "french": "Fixe un objectif, pas un piège,",
+      "transliteration": "FIKS un obZekTIF, pas un PIEgE,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I want one win by lunchtime.",
+      "french": "Je veux une victoire d'ici midi,",
+      "transliteration": "Juh vœ uN vIKtwaR disi MIdi,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Today, I choose focus over noise.",
+      "french": "Aujourd'hui, je choisis la clarté, pas le bruit,",
+      "transliteration": "OZurdUIs, je SHwAzi la KLARte, pa le BRUI,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "My purpose is to be consistent.",
+      "french": "Ma raison d'être, c'est d'être régulier,",
+      "transliteration": "Ma REzõ dEtR, say de tR e ReZyLyay,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "What will I do in ten minutes?",
+      "french": "Qu'est-ce que je peux faire en dix minutes,",
+      "transliteration": "KeskE je puh fEr aN dis MINyt,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I’m aiming for calm, not perfection.",
+      "french": "Je vise le calme, pas la perfection,",
+      "transliteration": "Juh VEEzuh le Kalm, pas la per fEk sjoN,",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I release what I cannot control",
+      "french": "Je relâche ce que je ne peux pas contrôler.",
+      "transliteration": "Je relâche ce que je ne peux pas CONTrôler.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Soft smile, calm mind, now",
+      "french": "Un sourire doux, un esprit calme, maintenant.",
+      "transliteration": "Un souRIRE DOUX, un ESprit CALME, MAINTenant.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I pause, and I listen inside",
+      "french": "Je fais une pause, et j’écoute en moi.",
+      "transliteration": "Je fais une PAUSE, et j’ÉCoute en MOI.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Let tension drift out of me",
+      "french": "Laissez la tension sortir de moi, doucement.",
+      "transliteration": "Laissez la TENSION sortir de moi, DOUcement.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I choose kindness over harsh thoughts",
+      "french": "Je choisis la gentillesse plutôt que les pensées dures.",
+      "transliteration": "Je CHOISIS la GENtillesse plutôt que les penSÉES duRES.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "My inner world can be safe",
+      "french": "Mon monde intérieur peut être sûr et calme.",
+      "transliteration": "Mon MONde inTÉrieur peut être SÛR et CALME.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I come back to this moment",
+      "french": "Je reviens à cet instant, simplement.",
+      "transliteration": "Je reviens à CET insTANT, SIMplement.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Thanks for showing up early.",
+      "french": "Merci d’être là, même tôt.",
+      "transliteration": "Merci d’ÊTRE là, MÊME tôt.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "You celebrate my wins, big time.",
+      "french": "Tu fêles mes victoires, à fond.",
+      "transliteration": "Tu FÊLES mes VICtoires, à FOND.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "I feel lighter after we talk.",
+      "french": "Je me sens plus léger après nous avoir parlé.",
+      "transliteration": "Je me SENS plus LÉger APrès nous avoir PARlé.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "You keep my secrets safe.",
+      "french": "Tu gardes mes secrets en sécurité.",
+      "transliteration": "Tu GARdes mes SÉcrets en sÉCUrité.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "We can disagree and stay close.",
+      "french": "On peut être pas d’accord, et rester proches.",
+      "transliteration": "On peut être pas d’ACcord, et rester PROCHES.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "You text back, no ghosting.",
+      "french": "Tu réponds aux messages, sans disparaître.",
+      "transliteration": "Tu réPONDS aux MESsages, sans disPAraître.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
+    },
+    {
+      "english": "Your support is practical, not just kind.",
+      "french": "Ton soutien est concret, pas seulement gentil.",
+      "transliteration": "Ton souTIen est CONcret, pas seulement GenTIL.",
+      "category": "Friendship",
+      "generated_at": "2026-12-20T10:35:29.137304"
     }
   ],
-  "last_updated": "2026-12-19T10:28:35.672801"
+  "last_updated": "2026-12-20T10:35:29.137304"
 }
