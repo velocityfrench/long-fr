@@ -37571,7 +37571,399 @@
       "transliteration": "Je pro-GRESse GRÂce à ma CONS-tance.",
       "category": "Perseverance",
       "generated_at": "2026-12-21T12:35:09.901503"
+    },
+    {
+      "english": "I feel grateful you checked in.",
+      "french": "Je suis vraiment reconnaissant que tu aies pris de mes nouvelles.",
+      "transliteration": "Je suis vraimANT reconNAISSANT que tu aies pris de mes Nouvelles.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’m nervous, but I’ll go anyway.",
+      "french": "Je suis nerveux, mais je vais y aller quand même.",
+      "transliteration": "Je suis NEVreux, mais je vais y alLER quand MÊME.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "That joke was oddly comforting.",
+      "french": "Cette blague m’a fait du bien, sans que je m’y attende.",
+      "transliteration": "Cette blague m’a fait du BIEN, sans que je m’y ATtende.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’m annoyed, yet trying to stay kind.",
+      "french": "Je suis agacé, mais j’essaie de rester gentil.",
+      "transliteration": "Je suis aGAcé, mais j’essaie de rester GENtil.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Right now, I feel uneasy inside.",
+      "french": "En ce moment, je me sens mal à l’aise.",
+      "transliteration": "En ce moMENT, je me sens mal à l’Aise.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’m relieved it wasn’t worse.",
+      "french": "Je suis soulagé, au moins, ça aurait pu être pire.",
+      "transliteration": "Je suis soulAGé, au moins, ça AUrait pu être PIRE.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I feel proud of my progress today.",
+      "french": "Je suis fier de mes progrès, aujourd’hui.",
+      "transliteration": "Je suis FIer de mes PROgrès, auJOURd’hui.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I choose you in every moment.",
+      "french": "Je te choisis, à chaque instant.",
+      "transliteration": "Je te choisis, A CHAQUE instant.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Your kindness steadies me, always.",
+      "french": "Ta gentillesse me rassure, toujours.",
+      "transliteration": "Ta genTILlesse me RASSure, TOUJOURS.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I feel your love in small things.",
+      "french": "Je sens ton amour dans les petites choses.",
+      "transliteration": "Je sens TON aMOUR dans les PETITES choses.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Let’s run to each other, tonight.",
+      "french": "Courons l’un vers l’autre, ce soir.",
+      "transliteration": "CouRONS l’UN vers l’autre, ce SOIR.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I want your yes, not just your near.",
+      "french": "Je veux ton oui, pas seulement ta présence.",
+      "transliteration": "Je VEUX ton OUI, pas SEULEment ta PRESence.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "You make my heart pick peace.",
+      "french": "Tu fais battre mon cœur en paix.",
+      "transliteration": "Tu fais BATtre mon COEUR en PAIX.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "When I’m tired, you still reach me.",
+      "french": "Quand je suis fatigué, tu me rejoins quand même.",
+      "transliteration": "Quand je suis faTIGUE, tu me REjoins QUAND MEME.",
+      "category": "Love",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’m grateful you made time for me.",
+      "french": "Je te remercie de m’avoir accordé du temps.",
+      "transliteration": "Je te re-MER-CIE de m’a-VOIR ac-COR-DÉ du temps.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Your help saved me hours today.",
+      "french": "Ta aide m’a fait gagner des heures aujourd’hui.",
+      "transliteration": "Ta AIDE m’a fait ga-GNer des heu-RES au-jour-D’HUI.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Thanks for hearing me out fully.",
+      "french": "Merci de m’avoir écouté jusqu’au bout.",
+      "transliteration": "Merci de m’a-VOIR É-COU-TÉ jus-qu’au bout.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I appreciate you handling that with tact.",
+      "french": "Merci d’avoir géré ça avec tact.",
+      "transliteration": "Merci d’a-VOIR gé-RÉ ça avec TACT.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "You always make things feel possible.",
+      "french": "Tu rends tout plus faisable.",
+      "transliteration": "Tu rends tout plus fai-SA-BLE.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Thank you for being patient with me.",
+      "french": "Merci d’avoir été patient avec moi.",
+      "transliteration": "Merci d’a-VOIR é-té pa-TIENT avec moi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I truly needed your perspective.",
+      "french": "J’avais vraiment besoin de ton point de vue.",
+      "transliteration": "J’ai-vais vrai-MENT be-SOIN de ton point de vue.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I can learn and stay confident.",
+      "french": "Je peux apprendre, et rester confiant.",
+      "transliteration": "Je peux APprendre, et rester CONfiant.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Trust me, I’m prepared enough.",
+      "french": "Fais-moi confiance, je suis assez prêt.",
+      "transliteration": "Fais-moi CONfiance, je suis assez PRÊT.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I speak slowly, and it counts.",
+      "french": "Je parle lentement, et ça compte.",
+      "transliteration": "Je PARle LENtement, et ça COMPTE.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I don’t need permission to try.",
+      "french": "Je n’ai pas besoin d’autorisation pour essayer.",
+      "transliteration": "Je n’ai pas beSOin d’auTORisation pour esSAYER.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I can start over, calmly.",
+      "french": "Je peux recommencer, calmement.",
+      "transliteration": "Je peux reCOMmenCER, CALmement.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "My questions open doors, not doubt.",
+      "french": "Mes questions ouvrent des portes, pas le doute.",
+      "transliteration": "Mes QUEStions ouVRent des PORtes, pas le DOUTe.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’m allowed to sound imperfect.",
+      "french": "J’ai le droit de sonner imparfait.",
+      "transliteration": "J’ai le DROIT de sonner imPARfait.",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Looks like clear skies ahead, huh?",
+      "french": "On dirait un ciel bien dégagé, hein ?",
+      "transliteration": "On dirait un ciel biEN DÉGagé, hein ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "What are the winds doing now?",
+      "french": "Tu sens le vent, là, ça bouge ?",
+      "transliteration": "Tu sens le vENT, là, ça bouge ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I can feel the sun warming up.",
+      "french": "Je sens enfin le soleil me réchauffer.",
+      "transliteration": "Je sens enFIN le soLEIL me réCHAUffer.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Do you think it will stay dry?",
+      "french": "Tu crois que ça va rester sec ?",
+      "transliteration": "Tu crois que ça va rester SEC ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "My skin feels chilly all of a sudden.",
+      "french": "J’ai d’un coup la peau qui se refroidit.",
+      "transliteration": "J’ai d’un coup la PEau qui se reFROIdit.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "It’s so windy, my umbrella hates it.",
+      "french": "C’est tellement venteux, mon parapluie en souffre.",
+      "transliteration": "C’est telLEment venTEUX, mon paRAPluie en souFFRE.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Is it supposed to rain later tonight?",
+      "french": "On dit qu’il va pleuvoir cette nuit ?",
+      "transliteration": "On dit qu’il va pleuvoir CETte nuit ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I let joy be simple, today.",
+      "french": "Je laisse la joie être simple, aujourd’hui.",
+      "transliteration": "Zhuh lɛs la zhwa etr sɥpl, oh-zhoor-dwee.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Joy hits when I stop rushing.",
+      "french": "La joie arrive quand je ralentis.",
+      "transliteration": "La zhwa a-riv kɑ̃ zhuh ra-lɑ̃-tee.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I text a friend, and smile.",
+      "french": "J’envoie un message à un ami, et je souris.",
+      "transliteration": "Zhɑ̃-vwa yun ma-zhuh-zh k ãn a-mee, e zhuh swah-ree.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I notice color, it makes me grin.",
+      "french": "Je remarque les couleurs, et ça me fait sourire.",
+      "transliteration": "Zhuh ruh-marhk le koo-loors, e sa muh fɛ swah-ree.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Joy grows in my body, not thoughts.",
+      "french": "La joie grandit dans mon corps, pas dans mes pensées.",
+      "transliteration": "La zhwa grã-dee dɑ̃ mon kor, pa dɑ̃ meh pẽ-say.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I stop doom-scrolling, joy returns.",
+      "french": "Je décroche du doomscrolling, la joie revient.",
+      "transliteration": "Zhuh de-krohsh dy dohm-skrò-ling, la zhwa ruh-vyent.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I choose a song that lifts me.",
+      "french": "Je choisis une chanson qui me relève.",
+      "transliteration": "Zhuh shwa-zee yn shan-son ki muh ruh-lev.",
+      "category": "Joy",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "We can take a beat right now.",
+      "french": "On peut faire une pause, juste là.",
+      "transliteration": "On peut faire une pause, JUSTE là.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Pause. Then decide what to say.",
+      "french": "Je fais une pause, puis je décide quoi dire.",
+      "transliteration": "Je fais une pause, puis je DÉCIDE quoi DIRe.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Let me think, no pressure.",
+      "french": "Je réfléchis, sans pression.",
+      "transliteration": "Je RÉFLÉCHIS, sans PRESSION.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Breathe out, your mind will catch up.",
+      "french": "Expire, ton cerveau va suivre.",
+      "transliteration": "EXPIRE, ton CERVEAU va SUiVRE.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "It’s okay to need more time.",
+      "french": "C’est normal d’avoir besoin de plus de temps.",
+      "transliteration": "C’est NORmal d’AVOIR besoin de plus de TEMPS.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "I’ll come back to this later.",
+      "french": "Je reviens à ça plus tard.",
+      "transliteration": "Je REviens à ça plus TARD.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Slow is allowed, really.",
+      "french": "Tu as le droit d’avancer doucement.",
+      "transliteration": "Tu as le DROIT d’AVANcer douceMENT.",
+      "category": "Patience",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Is this on sale today?",
+      "french": "Est-ce que c’est en promotion aujourd’hui ?",
+      "transliteration": "es-yeh k’seht en pro-mo-syon au-jour-dhui",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Can I get a bag for this?",
+      "french": "Je peux avoir un sac pour ça, s’il vous plaît ?",
+      "transliteration": "juh peuh avwar un sak pour sa, si lyou plé",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Do you offer price reductions in-store?",
+      "french": "Il y a des réductions en magasin ?",
+      "transliteration": "il ya day ray-duk-syons an ma-ga-zin",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "What’s the cost if I buy two?",
+      "french": "Ça coûte combien si je prends deux articles ?",
+      "transliteration": "sa kout com-byen si je pranz deu ahr-tik-l",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Is there a discount for members?",
+      "french": "Les membres ont-ils un rabais ?",
+      "transliteration": "lé mem-bres oont-il un ra-bé",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Do you have a cheaper alternative?",
+      "french": "Vous avez une option plus abordable ?",
+      "transliteration": "vou zav ezhn op-syon plüs a-bor-da-bll",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "Can I see the clearance section?",
+      "french": "Je peux voir la section des articles en solde ?",
+      "transliteration": "juh peuh voir la sek-syon day ahr-tik-l an sohld",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T12:25:37.573516"
     }
   ],
-  "last_updated": "2026-12-21T12:35:09.901503"
+  "last_updated": "2026-12-22T12:25:37.573516"
 }
