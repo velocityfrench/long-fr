@@ -37963,7 +37963,399 @@
       "transliteration": "juh peuh voir la sek-syon day ahr-tik-l an sohld",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-22T12:25:37.573516"
+    },
+    {
+      "english": "What time should we start meeting?",
+      "french": "À quelle heure on commence l échange ?",
+      "transliteration": "a QUELLE HEURe on comMENce l’eCHANge",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I suggest we pick a backup option.",
+      "french": "Je propose une option de secours, au cas où.",
+      "transliteration": "je PROpose une opTION de seCOURS, au cas OU",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Let s meet near the station.",
+      "french": "On se retrouve près de la gare, comme ça c est simple.",
+      "transliteration": "on se reTROUve prèZ de la gaRE, comME ça c’est SIMple",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Can we choose a quiet venue?",
+      "french": "Tu préfères un endroit calme, pour qu on discute ?",
+      "transliteration": "tu préFÈres un enDROIT CALme, pour qu’on DIScute",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I want a plan that fits traffic.",
+      "french": "On va caler le plan selon le trafic.",
+      "transliteration": "on va caLER le PLAN seLON le TRAfic",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Should we add a coffee stop?",
+      "french": "On ajoute un arrêt café, ou pas ?",
+      "transliteration": "on aJOUte un aRRÊt CAFÉ, ou pas",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Let s check cost before we commit.",
+      "french": "On vérifie le coût avant de s engager.",
+      "transliteration": "on véRIFie le COÛt aVANT de s’enGAGER",
+      "category": "Making Plans",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "That message? Yeah, it s a scam.",
+      "french": "Ce message ? Ouais, c est une arnaque.",
+      "transliteration": "se mesSAge ouais c est une arnaque",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I m not down for that plan.",
+      "french": "J suis pas partant pour ce plan.",
+      "transliteration": "j suis pas parTANT pour ce plan",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Hold up, explain that again.",
+      "french": "Attends, explique encore une fois.",
+      "transliteration": "aTends exPLique enCORE une fois",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "You re always late, no offense.",
+      "french": "T es toujours en retard, sans offense.",
+      "transliteration": "t es touJOURS en reTARD sans ofENSE",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I can t believe he said that.",
+      "french": "J peux pas croire qu il a dit ça.",
+      "transliteration": "j peux pas croire qu il a dit sa",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Let s call it a night.",
+      "french": "On va dire que c est fini pour ce soir.",
+      "transliteration": "on va dire que c est fiNI pour ce SOIR",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Stop overthinking, just go.",
+      "french": "Arrête de trop réfléchir, fonce.",
+      "transliteration": "aRREte de trop reFLEchir fonse",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Sketch the idea, then talk it through.",
+      "french": "Esquisse l’idée, puis explique-la à voix haute.",
+      "transliteration": "ES-kisse LEE-dee, POUIS ek-splique LA a voa hon-t.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "When stuck, change your place, not your goal.",
+      "french": "Quand tu bloques, change d’endroit, pas ton objectif.",
+      "transliteration": "KON tu BLOCKS, shanj dAN-droa, pas ton ob-zhék-teef.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Write a bad headline, then improve it.",
+      "french": "Rédige un mauvais titre, puis améliore-le.",
+      "transliteration": "ray-jee un ma-vay-teeR, POUIS a-MEL-eeore-luh.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Steal a technique from an artist you love.",
+      "french": "Pioche une technique chez un artiste que tu aimes.",
+      "transliteration": "PYO-shuh une tek-NEEK shay un AR-teest kuh tu aim.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Try constraints, but break one on purpose.",
+      "french": "Garde une contrainte, puis casse-la exprès.",
+      "transliteration": "GAHRD une kon-TRHENT, POUIS KASS- la ex-preh.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Ask, what would make this funnier?",
+      "french": "Demande-toi, qu’est-ce qui rendrait ça plus drôle ?",
+      "transliteration": "duh-MAND tu-a, kess- suh KEE ran-dray sa ply drool ?",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Make it lighter, even if it’s serious.",
+      "french": "Rends ça plus léger, même si c’est sérieux.",
+      "transliteration": "RANSS sa ply LEH-zhehr, mem si say ser-yuh.",
+      "category": "Creativity",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "My prescription is out of refills",
+      "french": "Ma prescription est sans renouvellement",
+      "transliteration": "Ma presCription est san RENouvlemen",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Can you refill it today, please?",
+      "french": "Vous pouvez la renouveler aujourd’hui, s’il vous plaît ?",
+      "transliteration": "Vous pouVez la reNouveler auJourdhui, sil vous plait ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I forgot my medicine yesterday",
+      "french": "J’ai oublié mon médicament hier",
+      "transliteration": "Jai ouBLIé mon meDiKaMENT hier",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "What side effects should I watch?",
+      "french": "Quels effets secondaires dois-je surveiller ?",
+      "transliteration": "Quels eFETS seConDaiRES dois-je surVeiLler ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Is this safe with my other pills?",
+      "french": "Est-ce compatible avec mes autres médicaments ?",
+      "transliteration": "Est-ce comPAtiBle aVec mes auTres meDiKaMents ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I need it for tonight",
+      "french": "J’en ai besoin pour ce soir",
+      "transliteration": "Jen ai BESoin pour se SOir",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Do you have a pharmacist consultation?",
+      "french": "Est-ce que vous proposez une consultation avec un pharmacien ?",
+      "transliteration": "Est-ce que vous proPOsez une kon sul ta sion aVec un farmaSien ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Is this ATM out of service?",
+      "french": "Cet distributeur est en panne, ou pas ?",
+      "transliteration": "Cet disTRIbuTEUR est en panne, ou pas ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I got charged twice for this.",
+      "french": "J ai été débité deux fois pour ce paiement.",
+      "transliteration": "J ai été déBIté deux Fois pour ce paieMENT.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Why is my transfer taking so long?",
+      "french": "Pourquoi mon virement prend autant de temps ?",
+      "transliteration": "POURquoi mon vireMENT prend auTANT de temps ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "How do I add a beneficiary?",
+      "french": "Comment ajouter un bénéficiaire au virement ?",
+      "transliteration": "ComMENT aJOUter un béNÉficiAire au vireMENT ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Do you do instant transfers?",
+      "french": "Vous proposez des virements instantanés ?",
+      "transliteration": "Vous proPOSez des vireMENTS inSTANTANÉs ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Can I request a refund today?",
+      "french": "Je peux demander un remboursement aujourd hui ?",
+      "transliteration": "Je peux deMANder un remBOURsement auJOURD hui ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "What is the fee for cash withdrawals?",
+      "french": "Quels sont les frais pour retirer de l argent au distributeur ?",
+      "transliteration": "Quels sont les frais pour reTIRER de l arGENT au disTRIbuTEUR ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Your idea helps us so much.",
+      "french": "Ton idée nous aide énormément.",
+      "transliteration": "Ton idée nous aide ENORMément.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I appreciate your effort today.",
+      "french": "J’apprécie tes efforts aujourd’hui.",
+      "transliteration": "JaPPÉcie TES efFORTS AUjourdhui.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "That was a great call, really.",
+      "french": "C’était un excellent choix, vraiment.",
+      "transliteration": "C’était un EXcel-lent CHOIX, VRAiment.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Do you want my honest take?",
+      "french": "Tu veux mon avis honnête ?",
+      "transliteration": "Tu veux mon aVIS honNÈTE ?",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I’m proud of how you handled that.",
+      "french": "Je suis fier de la façon dont tu as géré ça.",
+      "transliteration": "Je suis fiER de la façon DONT tu as GERÉ ça.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Let’s tidy up together, no stress.",
+      "french": "On range ensemble, sans pression.",
+      "transliteration": "On RANGE ensemBLE, sans PRESsion.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I’ll resend it if you missed it.",
+      "french": "Je te le renvoie si tu l’as manqué.",
+      "transliteration": "Je te le renVOIE si tu las MANqué.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I’m home, do you need anything?",
+      "french": "Je suis à la maison, tu as besoin de quelque chose ?",
+      "transliteration": "Je suis à la MAiZon, tu as besoin de quelQU chose ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "The fridge is empty again, seriously.",
+      "french": "Le frigo est encore vide, franchement.",
+      "transliteration": "Le friGO est enCOre viDE, franCHEment.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Could you put the kids’ coats on?",
+      "french": "Tu peux mettre les manteaux des enfants, s’il te plaît ?",
+      "transliteration": "Tu peux METtre les manTEAUX des enFANTS, s’il te plait ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Let’s tidy up before guests arrive.",
+      "french": "On range un peu avant l’arrivée des invités.",
+      "transliteration": "On RANGE un peu aVANT l’aRriVée des inVITés.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I’ll call Grandma after dinner.",
+      "french": "Je vais appeler Mamie après le dîner.",
+      "transliteration": "Je vais aPpelER MA mie aPRÈS le diNer.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Where’s the dog leash right now?",
+      "french": "Tu sais où est la laisse du chien, là, tout de suite ?",
+      "transliteration": "Tu sais où est la LAisSe du CHien, là, tout de SUite ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Please wipe your feet at the door.",
+      "french": "Essuie tes pieds à la porte, s’il te plaît.",
+      "transliteration": "EsSUie tes pieDS à la PORte, s’il te plait.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Call an ambulance, I’m bleeding a lot",
+      "french": "Appelez une ambulance, je saigne beaucoup",
+      "transliteration": "APpelez une AMbulance, je saigne BEAUcoup",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I swallowed a battery, it hurts",
+      "french": "J’ai avalé une pile, j’ai très mal",
+      "transliteration": "J’ai avALé une piLE, j’ai TRÈS mal",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "My chest hurts, I can’t breathe well",
+      "french": "J’ai mal à la poitrine, je respire mal",
+      "transliteration": "J’ai mal à la POitrine, je resPIRE mal",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "My heart is racing, I feel weak",
+      "french": "Mon cœur s’emballe, je me sens faible",
+      "transliteration": "Mon CŒur s’emBALLE, je me sens FAIBLE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I’m choking, please help me breathe",
+      "french": "Je m’étouffe, aidez-moi à respirer",
+      "transliteration": "Je m’éTOUFFE, aiDEZ-moi à resPIRER",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "I cut deep, can you stop the bleeding",
+      "french": "C’est une coupure profonde, vous pouvez arrêter le saignement",
+      "transliteration": "C’est une couPURE proFONde, vous pouVEZ arRÊter le saignement",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "My back pain is sudden and intense",
+      "french": "J’ai une douleur au dos très soudaine et très forte",
+      "transliteration": "J’ai une douLEUR au DOS TRÈS souDAINE et TRÈS forte",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-23T12:00:35.182993"
     }
   ],
-  "last_updated": "2026-12-22T12:25:37.573516"
+  "last_updated": "2026-12-23T12:00:35.182993"
 }
