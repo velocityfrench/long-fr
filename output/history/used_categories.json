@@ -1395,7 +1395,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-23"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Success",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-24"
     }
   ],
-  "last_updated": "2026-12-23T12:00:35.211774"
+  "last_updated": "2026-12-24T12:07:11.124016"
 }

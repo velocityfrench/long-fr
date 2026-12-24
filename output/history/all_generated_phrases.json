@@ -38355,7 +38355,399 @@
       "transliteration": "J’ai une douLEUR au DOS TRÈS souDAINE et TRÈS forte",
       "category": "Emergency & Health",
       "generated_at": "2026-12-23T12:00:35.182993"
+    },
+    {
+      "english": "Can you show me proper jumping form?",
+      "french": "Peux-tu me montrer la bonne technique pour sauter ?",
+      "transliteration": "Peu-tu muh mon-tray la bon tech-neek poor soh-tay ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "My shoes squeak, it's distracting.",
+      "french": "Mes chaussures grincent, c est gênant.",
+      "transliteration": "May shoo-zhoor green-sint, say gen-ant.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Where is the gym locker room?",
+      "french": "Où se trouve le vestiaire de la salle de sport ?",
+      "transliteration": "Oo suh trouhvh lay vay-stee-air duh la sal duh sport ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I want to cool down gradually.",
+      "french": "Je veux ralentir et faire un retour au calme progressif.",
+      "transliteration": "Juh vool ruhn-tah-leer ay fair un ruh-tour oh kalm proh-gray-seef.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "How do I hydrate during class?",
+      "french": "Comment tu t hydrates pendant le cours ?",
+      "transliteration": "Kohm-too t ee-drahht pahn-dahn luh koor ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Can I use straps for pull-ups?",
+      "french": "Je peux utiliser des sangles pour les tractions ?",
+      "transliteration": "Juh puh-ais oo-tee-lee-zay day sahn-gluh poor lay trak-syohn ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "My treadmill speed feels too fast.",
+      "french": "La vitesse du tapis roulant me semble trop rapide.",
+      "transliteration": "La vee-ess duh tee-pee roh-lahn meh san-ble troh ra-pid.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I give myself steady, kind structure.",
+      "french": "Je m’offre une structure régulière et bienveillante.",
+      "transliteration": "Je MEFFORE une STructure reGUlIERE et bienVEIlLANTE.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I choose rest, then return stronger.",
+      "french": "Je choisis de me reposer, puis je reviens plus fort.",
+      "transliteration": "Je choiSIS de me rePOser, puis je REviens plus FORT.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "My limits guide my next task.",
+      "french": "Mes limites guident ma prochaine tâche.",
+      "transliteration": "Mes LImites guident ma proCHAINE TÂCHE.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I alternate deep work and gentle breaks.",
+      "french": "J’alterne le travail profond et des pauses douces.",
+      "transliteration": "JALterne le traVAIL proFOND et des PAUSES douCES.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Today, I aim for sustainable effort.",
+      "french": "Aujourd’hui, je vise un effort durable.",
+      "transliteration": "Aujourd’HUI, je VISE un efFORT duRABLE.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I let small wins keep me steady.",
+      "french": "Je laisse les petites victoires me garder stable.",
+      "transliteration": "Je laISse les PEtiTES VICtoiRES me GARder STAble.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "One breath to reset my direction.",
+      "french": "Un souffle pour remettre ma direction à sa place.",
+      "transliteration": "Un SOUFFle pour reMEttre ma dirECtion a sa PLACE.",
+      "category": "Balance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I plan my day while the kettle heats.",
+      "french": "Je prépare ma journée pendant que la bouilloire chauffe.",
+      "transliteration": "je prÉpare ma JOURnÉe penDANT que la BOUilLOIRE chAUffe",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I refill my water, then take a slow sip.",
+      "french": "Je remplis ma bouteille, puis je bois une gorgée lente.",
+      "transliteration": "je remPLIS ma bouTEille, puis je BOIS une gORgÉe lenTE",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I make my bed, but first I breathe.",
+      "french": "Je fais mon lit, mais d’abord je respire.",
+      "transliteration": "je fais mon lit, MAIS d’aBORd je RESpire",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I wash dishes for ten minutes, no more.",
+      "french": "Je fais la vaisselle dix minutes, puis j’arrête.",
+      "transliteration": "je fais la vaISselLE dix MINutes, puis j’arRÊte",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Before leaving, I grab my keys and wallet.",
+      "french": "Avant de partir, je prends mes clés et mon portefeuille.",
+      "transliteration": "aVANT de PARtir, je PRENDS mes CLÉS et mon porteFEuille",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "On my break, I eat outside if possible.",
+      "french": "Pendant ma pause, je mange dehors si je peux.",
+      "transliteration": "penDANT ma pauSE, je MANGE deHORS si je peux",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I put my shoes by the door neatly.",
+      "french": "Je range mes chaussures près de la porte.",
+      "transliteration": "je RAnge mes shOES près de la PORte",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Feel your exhale, let go.",
+      "french": "Sentez votre expiration, lâchez prise.",
+      "transliteration": "SEN-tez vo-tre eks-PI-ra-sion, la-shé PRIIZ",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Bring your attention back, softly.",
+      "french": "Ramenez votre attention, tout doucement.",
+      "transliteration": "ra-ME-nez vo-tre a-TEHN-sion, tout douu-seuh-MAHN",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Notice three things you can hear.",
+      "french": "Remarquez trois sons que vous entendez.",
+      "transliteration": "meh-mahr-Kehz troi swangs que voo zan-TEN-dez",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Unclench your belly, breathe slowly.",
+      "french": "Desserrez le ventre, respirez lentement.",
+      "transliteration": "des-euh-RE-zé le van-truh, res-PI-rez lan-teuh-MAHN",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "What feeling is here right now?",
+      "french": "Quelle émotion est là, maintenant ?",
+      "transliteration": "KEL e-moh-syon eh tah, mahn-te-nant",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Widen your senses, just a bit.",
+      "french": "Élargissez vos sens, juste un peu.",
+      "transliteration": "euh-LAR-zis-sez vo sann, jus-te uh peuh",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Let your hands be heavy.",
+      "french": "Laissez vos mains lourdes.",
+      "transliteration": "la-sé vo men lourdes",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I ask for help, then act",
+      "french": "Je demande de l’aide, puis j’agis.",
+      "transliteration": "Je deMAnde de l’Aide, puis j’aGIS.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I finish the task I planned",
+      "french": "Je termine la tâche que j’avais prévue.",
+      "transliteration": "Je terMINE la TÂche que j’aVais préVU.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "My next step is always clearer",
+      "french": "Ma prochaine étape devient toujours plus claire.",
+      "transliteration": "Ma proCHAINE éTAPE deVient TOUJours plus CLAIre.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I turn setbacks into useful data",
+      "french": "Je transforme les revers en infos utiles.",
+      "transliteration": "Je transFORMe les reVERS en inFOS uTILes.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I say no, and I protect results",
+      "french": "Je dis non, et je protège mes résultats.",
+      "transliteration": "Je dis non, et je proTÈGE mes réSUltats.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I keep promises to myself",
+      "french": "Je tiens mes promesses à moi-même.",
+      "transliteration": "Je tIENS mes proMESses à moi-MÊME.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I celebrate progress, not perfection",
+      "french": "Je célèbre l’avancée, pas la perfection.",
+      "transliteration": "Je céLÈbre l’aVANcée, pas la perFECtion.",
+      "category": "Success",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Tell me what feels good to you",
+      "french": "Dis-moi ce qui te fait du bien, toi.",
+      "transliteration": "Di-MOI ce qui te fait du BIEN, toi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I love when we laugh together",
+      "french": "J’adore quand on rit ensemble.",
+      "transliteration": "JaDORE quand on rit enSEMBLE.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Do you want to call tonight?",
+      "french": "Tu veux qu’on s’appelle ce soir ?",
+      "transliteration": "Tu VLeux qu’on s-apPELle ce SOIR ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Let’s meet somewhere with good vibes",
+      "french": "On se voit dans un endroit sympa, avec de l’ambiance.",
+      "transliteration": "On se VOIT dans un enDROIT SYm pa, aVEC de lAMbiance.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I notice you relax when I’m near",
+      "french": "Je sens que tu te détends quand je suis près de toi.",
+      "transliteration": "Je sens que tu te deTENds quand je suis PRÈS de toi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Want to try something new together?",
+      "french": "Tu as envie qu’on teste un truc nouveau, ensemble ?",
+      "transliteration": "Tu as enVIE qu’on tesTE un TRUC nouVEAU, enSEMble ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I like your honesty, even when it’s messy",
+      "french": "J’aime ton honnêteté, même quand c’est compliqué.",
+      "transliteration": "JaIME ton HONnetEte, MEme quand c’est comPLIqué.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Write badly, then write again.",
+      "french": "Écris mal, puis réécris.",
+      "transliteration": "ECRIS mal, puis reeCRIS",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Make tea, start creating slowly.",
+      "french": "Fais un thé, puis crée doucement.",
+      "transliteration": "Fais un the, puis cree douCEMENT",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Collect sounds, turn them into ideas.",
+      "french": "Recueille des sons, transforme-les en idées.",
+      "transliteration": "Recueille des sonS, transforMe-les an iDEES",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Ask for feedback, not perfection.",
+      "french": "Demande du retour, pas la perfection.",
+      "transliteration": "DeMANde du reTOUR, pas la perFECTion",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Clean one surface, clear your brain.",
+      "french": "Rends une surface plus propre, et ton esprit respire.",
+      "transliteration": "REnds une surFACE plus proPRE, e ton ESprit resPIRE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Change one sentence, change your day.",
+      "french": "Change une phrase, et ta journée change.",
+      "transliteration": "CHAnge une PHRAse, et ta jourNEE change",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "Walk and narrate your thoughts aloud.",
+      "french": "Marche et raconte tes pensées à voix haute.",
+      "transliteration": "MARche et raCONte tes penSEES a VOIX haute",
+      "category": "Inspiration",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I practice while commuting, not waiting.",
+      "french": "Je m'entraîne pendant le trajet, pas en attendant.",
+      "transliteration": "Je mENTRAÎNE pendant le TRAJET, pas en ATtendant.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I use small wins as proof.",
+      "french": "Je transforme les petites victoires en preuves.",
+      "transliteration": "Je transFORME les peTItes vicTOires en PROUVES.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I ask one follow-up question today.",
+      "french": "Je pose une seule question de relance aujourd'hui.",
+      "transliteration": "Je pose une SEULE quesTION de reLANCE auJOURd'hui.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I speak before I overthink.",
+      "french": "Je parle avant de trop réfléchir.",
+      "transliteration": "Je PARLE aVANT de trop RÉfléchir.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I keep a short voice note plan.",
+      "french": "Je fais une mini note vocale, puis j'améliore.",
+      "transliteration": "Je fais une miNI note voCALE, puis j'amÉliore.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I make one correction, then move on.",
+      "french": "Je corrige une seule chose, puis j'avance.",
+      "transliteration": "Je corRIGE une SEULE chose, puis j'AVance.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
+    },
+    {
+      "english": "I learn by repeating what I want.",
+      "french": "Je répète les phrases que j'ai envie d'utiliser.",
+      "transliteration": "Je RÉpète les PHRases que j'ai enVIE d'utiLISer.",
+      "category": "Growth",
+      "generated_at": "2026-12-24T12:07:11.090123"
     }
   ],
-  "last_updated": "2026-12-23T12:00:35.182993"
+  "last_updated": "2026-12-24T12:07:11.090123"
 }
