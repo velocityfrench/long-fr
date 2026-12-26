@@ -39139,7 +39139,399 @@
       "transliteration": "J’ECOUTE des LIVRES auDIO en CUIsinant.",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-25T11:56:58.848294"
+    },
+    {
+      "english": "Can you share the meeting link?",
+      "french": "Peux-tu partager le lien pour la réunion, s’il te plaît ?",
+      "transliteration": "pèux-tu partager le lien pouR la réunion, si l te plait",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I need this done before standup.",
+      "french": "J’ai besoin que ce soit fait avant le stand-up.",
+      "transliteration": "jai besoin que ce soit fait avant le stand-up",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Who should I loop in?",
+      "french": "Qui devrais-je mettre dans la boucle ?",
+      "transliteration": "qui devrais-je mettre dans la boucLE",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Is the client expecting a call?",
+      "french": "Le client attend-il un coup de fil ?",
+      "transliteration": "le client attend-il un coup de fil",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I’ll reserve a room for us.",
+      "french": "Je réserve une salle pour nous, tout de suite.",
+      "transliteration": "je reZERVE une salLE pouR nous, tout de suite",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can we get this reviewed today?",
+      "french": "On peut faire une relecture aujourd’hui, s’il te plaît ?",
+      "transliteration": "on peut faiRe une relecTure auJOURdhui, si l te plait",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I want it in writing, please.",
+      "french": "Je le veux par écrit, s’il te plaît.",
+      "transliteration": "je le veux paR eCRIT, si l te plait",
+      "category": "Work & Office",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Where is the baggage claim belt?",
+      "french": "Où est la zone de récupération des bagages ?",
+      "transliteration": "Ou EST la zone de recUpERATION des bagages ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I lost my luggage, help please.",
+      "french": "J ai perdu ma valise, vous pouvez m aider ?",
+      "transliteration": "J ai PERDU ma VA lise, vouS pouVez m aiDER ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Do I need a shuttle to terminal two?",
+      "french": "Faut il prendre une navette pour le terminal deux ?",
+      "transliteration": "Faut il prendre une navETTE pour le TERminal DEUx ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can I store my luggage here?",
+      "french": "Je peux laisser mon bagage ici, s il vous plaît ?",
+      "transliteration": "Je peux laISser mon BAGage iCI, s il vouS plait ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Where can I find the check-in desk?",
+      "french": "Où se trouve le comptoir d enregistrement ?",
+      "transliteration": "Ou se trouVE le COMptoir d enREGISTrement ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "My flight is canceled, what next?",
+      "french": "Mon vol est annulé, que dois je faire ?",
+      "transliteration": "Mon vol est aNNU LÉ, que dois je FAIRE ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Is there a charger near this gate?",
+      "french": "Il y a des prises près de cette porte ?",
+      "transliteration": "Il y a des prises pres de CETte PORte ?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Make today count, no overthinking",
+      "french": "Fais que ta journée compte, sans trop réfléchir.",
+      "transliteration": "Fais que ta JOURNÉE compTE, sans trop réFLÉchir.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I’m choosing one thing to finish",
+      "french": "Je choisis une seule chose à terminer.",
+      "transliteration": "Je CHOisis une seule CHOSE à TERmiNER.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "My aim is simple, my effort steady",
+      "french": "Mon objectif est simple, mon effort reste régulier.",
+      "transliteration": "Mon obJEcTIF est simPLE, mon efFORT reste réGUlier.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Start messy, but start now",
+      "french": "Commence, même imparfait, mais commence maintenant.",
+      "transliteration": "COMmence, mêME imPARfait, mais comMENce maINtenant.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Turn this moment into progress",
+      "french": "Transforme ce moment en progrès, dès maintenant.",
+      "transliteration": "TransFORme ce MOment en proGRÈS, dès maINTenant.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "What’s the next useful step",
+      "french": "C’est quoi la prochaine étape utile ?",
+      "transliteration": "C’est QUOI la proCHAIne éTAPE uTIle ?",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I work for outcomes, not applause",
+      "french": "Je travaille pour des résultats, pas pour des applaudissements.",
+      "transliteration": "Je TRAvaILle pour des réSULtats, pas pour des apPLAUdisseMENTS.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Do you have late checkout?",
+      "french": "Est-ce que vous proposez un départ tardif ?",
+      "transliteration": "ES-ce que VOUS proPOsez un dePART TARdif ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can I pay in cash, please?",
+      "french": "Je peux payer en espèces, s il vous plaît ?",
+      "transliteration": "Je peux PAYER en ESpeces, s il VOUS plait ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Is there a minibar in the room?",
+      "french": "Y a-t-il un mini-bar dans la chambre ?",
+      "transliteration": "Y a-T-IL un miNI-bar DANs la chambre ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "How do I reach the elevator?",
+      "french": "Comment on va à l ascenseur ?",
+      "transliteration": "COMment on va a l AScenSEUR ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Do you offer luggage pickup?",
+      "french": "Vous pouvez m aider à porter mes bagages ?",
+      "transliteration": "VOUS pouVEZ m aiDER a PORter mes baGAAges ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Is there a desk to work?",
+      "french": "Y a-t-il un bureau pour travailler ?",
+      "transliteration": "Y a-T-IL un BUREau pour traVAILler ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can I get a receipt for parking?",
+      "french": "Je peux avoir un reçu pour le stationnement ?",
+      "transliteration": "Je peux aVOIR un reÇU pour le staTIONneMENT ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Should I wear something festive?",
+      "french": "Je peux porter quelque chose de plus festif ?",
+      "transliteration": "Je peux por-TER quelque CHOSE de plus FES-tif ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Where do we check in for the party?",
+      "french": "On fait le check-in où pour la fête ?",
+      "transliteration": "On fait le check-IN où pour la FÊTE ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Do we take shoes off inside?",
+      "french": "On enlève les chaussures à l’intérieur ?",
+      "transliteration": "On en-LÈVE les CHAUSSURES à l’IN-té-RIEUR ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can we start with appetizers first?",
+      "french": "On commence par les apéritifs d’abord ?",
+      "transliteration": "On com-MENCE par les a-pé-RI-tifs d’abord ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Can you show me the bar setup?",
+      "french": "Tu peux me montrer où est le bar ?",
+      "transliteration": "Tu peux me MON-trer où est le BAR ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Are kids welcome, or is it adults-only?",
+      "french": "Les enfants sont bienvenus, ou c’est réservé aux adultes ?",
+      "transliteration": "Les en-FANTS sont BIen-ve-NUS, ou c’est ré-ser-VÉ aux a-DUL-tes ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "What time does the DJ play?",
+      "french": "Le DJ joue à quelle heure ?",
+      "transliteration": "Le DJ joue à QUEL-le HEURE ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Please forgive me, I lost control.",
+      "french": "Pardonne-moi, j’ai perdu le contrôle.",
+      "transliteration": "Par-don-ne-MOI, j’ai per-du le CONTROLE.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I’m sorry, I should have been kinder.",
+      "french": "Désolé, j’aurais dû être plus gentil.",
+      "transliteration": "De-SA-LO, j’au-RAIS dû ê-tre plus GEN-tiL.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I take responsibility for what I said.",
+      "french": "Je prends la responsabilité pour ce que j’ai dit.",
+      "transliteration": "Je preNDS la res-pon-sa-BI-LI-TE pour ce que j’ai DIT.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "You’re right, I was unfair.",
+      "french": "Tu as raison, j’ai été injuste.",
+      "transliteration": "Tu as RAi-son, j’ai eTE in-JUste.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I shouldn’t have snapped, I’m sorry.",
+      "french": "Je n’aurais pas dû m’emporter, pardon.",
+      "transliteration": "Je NAU-rai pas dû m’em-por-ter, PAR-don.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Let’s move on, forgive me please.",
+      "french": "On avance, pardonne-moi, s’il te plaît.",
+      "transliteration": "On aVANce, par-don-ne-MOI, s’il te plait.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I get it, I caused that misunderstanding.",
+      "french": "Je comprends, j’ai causé ce malentendu.",
+      "transliteration": "Je com-PRENDs, j’ai cau-sé ce ma-lan-TEN-du.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I ask my body to rest.",
+      "french": "J’invite mon corps au repos.",
+      "transliteration": "ZH’in-vit mon korps au ruh-poz",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I stop arguing with my feelings.",
+      "french": "Je cesse de débattre avec mes émotions.",
+      "transliteration": "ZHuh suhss deh deh-BAT-truh avek muh-zeh-moh-syohN",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Right now, I soften my grip.",
+      "french": "Tout de suite, je desserre ma prise.",
+      "transliteration": "tooht duh SWEET, zhuh deh-SEHRR ma prize",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I choose calm, even in small moments.",
+      "french": "Je choisis la paix, même dans les petits instants.",
+      "transliteration": "zhuh SHWAH-zi la peh, meh-m dahN leh puh-tee in-STAN",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "My thoughts can be loud, I won’t follow.",
+      "french": "Même si mes pensées sont bruyantes, je ne les suis pas.",
+      "transliteration": "meh-m si meh puh-say sont bryoo-AHNTS, zhuh nuh luhs soo-ee pah",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I let my shoulders drop, gently.",
+      "french": "Je laisse tomber mes épaules, doucement.",
+      "transliteration": "zhuh luhs tahm-BER meh zeh-pohl, DOO-suhmAN",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I give myself permission to be human.",
+      "french": "Je m’accorde le droit d’être humain.",
+      "transliteration": "zhuh mah-KOR-duh luh drwah deh-EHTr uh-mee-N",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "We celebrate small wins together",
+      "french": "On fête même les petites victoires ensemble,",
+      "transliteration": "On FÊte mêME les PEtiTES vicTOIres enSEMble,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "You check in, no need to ask",
+      "french": "Tu prends des nouvelles, sans que je demande,",
+      "transliteration": "Tu PREnds des nouVELles, sans que je deMANde,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "You remind me I’m not alone",
+      "french": "Tu me rappelles que je ne suis pas seul,",
+      "transliteration": "Tu me rapPELles que je ne suis pas SEUL,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "When I mess up, you stay kind",
+      "french": "Quand je me trompe, tu restes bienveillant,",
+      "transliteration": "Quand je me tromPE, tu resTES bienVeiLLANT,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "You tell me what I need to hear",
+      "french": "Tu me dis ce dont j’ai besoin d’entendre,",
+      "transliteration": "Tu me dis ce dont j’AI beSOin d’enTENdre,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "You keep my feet on the ground",
+      "french": "Tu me ramènes sur terre quand je m’envole,",
+      "transliteration": "Tu me raMÈnes sur TERre quand je m’enVOLe,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "Your friendship feels like home",
+      "french": "Ton amitié, c’est comme une maison,",
+      "transliteration": "Ton aMITié, c’EST comME uNE MAiSON,",
+      "category": "Friendship",
+      "generated_at": "2026-12-26T11:26:54.683478"
     }
   ],
-  "last_updated": "2026-12-25T11:56:58.848294"
+  "last_updated": "2026-12-26T11:26:54.683478"
 }
