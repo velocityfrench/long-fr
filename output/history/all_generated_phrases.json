@@ -39531,7 +39531,399 @@
       "transliteration": "Ton aMITié, c’EST comME uNE MAiSON,",
       "category": "Friendship",
       "generated_at": "2026-12-26T11:26:54.683478"
+    },
+    {
+      "english": "I’m lost, can you help?",
+      "french": "Je suis perdu, vous pouvez m’aider ?",
+      "transliteration": "Je suis perDÛ, vous pouVez mAIder ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "How far is it on foot?",
+      "french": "C’est loin à pied d’ici ?",
+      "transliteration": "C’est LOIN à PIED dIci ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Which route avoids heavy traffic?",
+      "french": "Quel itinéraire évite les embouteillages ?",
+      "transliteration": "Quel itiNÉraire éVIte les emBOUteillages ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Do I pass by the supermarket?",
+      "french": "Je passe devant le supermarché ?",
+      "transliteration": "Je passe deVANT le suPERmarché ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Can I cross the street here?",
+      "french": "Je peux traverser ici, s’il vous plaît ?",
+      "transliteration": "Je peux traVERSER iCI, s’il vouS PLÂÎT ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "What’s the name of this road?",
+      "french": "Comment s’appelle cette rue ?",
+      "transliteration": "ComMENT s’appelle CETte rue ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Which side is the entrance on?",
+      "french": "L’entrée est de quel côté ?",
+      "transliteration": "L’enTRÉE est de quel CÔTÉ ?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I agree, but it depends on timing.",
+      "french": "Je suis d'accord, mais ça dépend du timing.",
+      "transliteration": "Je suis d'accord, mais ça DEPEND du TIMING.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "You make sense, still I disagree.",
+      "french": "Vous avez raison sur le fond, mais je ne suis pas d'accord.",
+      "transliteration": "Vous avez raison sur le FOND, mais je ne suis pas d'accord.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I can agree, but not with the plan.",
+      "french": "Je peux être d'accord, mais pas avec le plan.",
+      "transliteration": "Je peux être d'accord, mais pas avec le PLAN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "That sounds risky, I would avoid it.",
+      "french": "Ça me paraît risqué, je préférerais l'éviter.",
+      "transliteration": "Ça me paraît RI-SQUE, je préféRERais l'éviTER.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "We agree on this point, mostly.",
+      "french": "On est d'accord sur ce point, surtout.",
+      "transliteration": "On est d'accord sur ce POINT, SUR-TOUT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I hear you, and I’m still unsure.",
+      "french": "Je comprends, mais je reste encore dans le doute.",
+      "transliteration": "Je comPRENDS, mais je reste encore dans le DOUTE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "That’s compelling, but it won’t work here.",
+      "french": "C'est convaincant, mais ça ne marchera pas ici.",
+      "transliteration": "C'est CON-VAIN-cant, mais ça ne marCHERA pas ici.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I let good be enough today.",
+      "french": "Je laisse le bien me suffire aujourd’hui.",
+      "transliteration": "Je lais­se le bien me SUFFire auJOURd’hui.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I choose courage, even in small ways.",
+      "french": "Je choisis le courage, même en petit.",
+      "transliteration": "Je choiSIS le COuRAge, MEME en PEtit.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I pause, then I pick the next right step.",
+      "french": "Je fais une pause, puis je choisis la prochaine bonne étape.",
+      "transliteration": "Je fais une PAUse, puis je choiSIS la proCHAine BONne éTAPE.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I replace spirals with one clear action.",
+      "french": "Je remplace les spirales par une action claire.",
+      "transliteration": "Je remPLACE les spiRAles par une ACtion claire.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "My pace fits my life right now.",
+      "french": "Mon rythme me va, pour l’instant.",
+      "transliteration": "Mon RYthme me VA, pour l’insTANT.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I count breaths, not mistakes.",
+      "french": "Je compte mes respirations, pas mes erreurs.",
+      "transliteration": "Je compte mes respiRAtions, pas mes erREurs.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I can start over with kindness.",
+      "french": "Je peux recommencer avec bienveillance.",
+      "transliteration": "Je peux reCOMmenCER aVec bienVeiLLANce.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "What time does the bakery restock?",
+      "french": "À quelle heure la boulangerie remplit les étagères ?",
+      "transliteration": "A quelLE heure la boulanGERie reMplit les eTAGEres ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Can I get oat milk in my coffee?",
+      "french": "Je peux avoir du lait d’avoine dans mon café ?",
+      "transliteration": "Je peux aVOIR du lait dAVoine dans mon caFÉ ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Is your cappuccino strong and thick?",
+      "french": "Votre cappuccino est-il bien corsé ?",
+      "transliteration": "VotRE capPUTchino est-IL bien corZÉ ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Do you have a cheese croissant?",
+      "french": "Vous avez un croissant au fromage ?",
+      "transliteration": "Vous avez un croISsant au forMAGE ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Can I try a small tart sampler?",
+      "french": "Je peux goûter un assortiment de petites tartes ?",
+      "transliteration": "Je peux GOÛter un asSORtiment de peTItes tarTS ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Is there a gluten-free coffee cake?",
+      "french": "Avez-vous un gâteau au café sans gluten ?",
+      "transliteration": "Avez-vous un gaTEau au cafÉ sans gluTEN ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "What’s the best bread for sandwiches?",
+      "french": "Quel pain marche le mieux pour les sandwichs ?",
+      "transliteration": "Quel pain MARche le mieux pour les SANdwichs ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I show up for five minutes.",
+      "french": "Je me présente pour cinq minutes.",
+      "transliteration": "juh muh pre-ZANT feur sank min-YOOT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I don’t negotiate with my quit plan.",
+      "french": "Je ne discute pas avec mon plan d’abandon.",
+      "transliteration": "juh nuh dis-kyoot pah ah-vek mon plan dah-bon-DON",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I do the next right step.",
+      "french": "Je fais le prochain pas, juste.",
+      "transliteration": "juh feh luh pro-SHEN pah, jusht",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I leave a trail, not a sprint.",
+      "french": "Je laisse une trace, pas un sprint.",
+      "transliteration": "juh lehss uhN tras, pah un sprinT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "When it’s messy, I keep moving.",
+      "french": "Quand c’est flou, je continue d’avancer.",
+      "transliteration": "kan seh flou, juh con tinY dah-van-SAY",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "I train my attention, daily.",
+      "french": "Je m’entraîne à garder mon attention, chaque jour.",
+      "transliteration": "juh man-train ah gahr-day mon ahn-tan-syohn, chak yoor",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Even slow counts, I don’t stop.",
+      "french": "Même lentement, ça compte, je ne m’arrête pas.",
+      "transliteration": "meh:m lent-uh-mah, sah kompt, juh nuh mar-ET pah",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Which bus takes me to the center?",
+      "french": "Quel bus va au centre, s'il vous plaît ?",
+      "transliteration": "Quel BUS va au CENTRE, s'il VOUS plait ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Is there a direct tram to Gare?",
+      "french": "Y a-t-il un tram direct jusqu'à la gare ?",
+      "transliteration": "Ya-t-il un TRAM DIREKT juskU'à la garE ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "How do I read these route signs?",
+      "french": "Comment lire ces panneaux de ligne ?",
+      "transliteration": "ComMENT liRE ces PANneaux de ligne ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Does this line pass by the stadium?",
+      "french": "Ce trajet passe-t-il devant le stade ?",
+      "transliteration": "Ce trajET pas-se-t-il deVANT le stAD ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "What time is the last train?",
+      "french": "À quelle heure part le dernier train ?",
+      "transliteration": "A QUELLE heuRE parT le DERnier train ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Where can I get a day pass?",
+      "french": "Où puis-je acheter un pass journée ?",
+      "transliteration": "Ou pUis-je aCHEtter un pass JOURnée ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Can I scan my phone instead of a card?",
+      "french": "Je peux utiliser mon téléphone pour valider ?",
+      "transliteration": "Je peux Uti-lisER mon TELEphone pour vaLIdER ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Motivation, let’s go right now.",
+      "french": "Motivation, on y va tout de suite.",
+      "transliteration": "motivaSHON, on i va tout DE SUIte",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Do it imperfectly, then celebrate.",
+      "french": "Fais-le imparfaitement, puis célèbre.",
+      "transliteration": "fez-le im parai te MEN, pui seLEbre",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Write, speak, repeat, without drama.",
+      "french": "Écris, parle, recommence, sans drame.",
+      "transliteration": "eKRIS, parL, reKOmMENS, SAN drahm",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Say thanks to your future self.",
+      "french": "Dis merci à ton futur toi.",
+      "transliteration": "dis merSI a ton fuTUR twa",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Break the day into French moments.",
+      "french": "Découpe ta journée en petits moments français.",
+      "transliteration": "deKOUPE ta JOURNEE an pi ti MOMAN FRAHN say",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Make progress by starting before fear.",
+      "french": "Avance en commençant avant la peur.",
+      "transliteration": "aVANS sAN komMA nSAN aVAN la PŒR",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Choose one habit, do it daily.",
+      "french": "Choisis une habitude, fais-la chaque jour.",
+      "transliteration": "shwa si un ah BI tuud, fei la SHAK chaque jour",
+      "category": "Motivation",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Make space for honest feelings",
+      "french": "Fais de la place à tes émotions vraies, sans les juger.",
+      "transliteration": "Fais de la place à tes ÉMOTIONS vraies, sans les JUGER.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Choose one brave conversation today",
+      "french": "Choisis une discussion courageuse aujourd’hui, même courte.",
+      "transliteration": "CHOISIS une discussion COURA-geuse aujourD’HUI, même COURTE.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Return to your breath, gently",
+      "french": "Reviens à ta respiration, doucement, quand tu t’éparpilles.",
+      "transliteration": "Reviens à ta resPiRAtion, douCEMENT, quand tu t’éparPILLES.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Tidy one corner, feel lighter",
+      "french": "Range un coin, juste un, et tu verras la différence.",
+      "transliteration": "RanGe un COIN, juste UN, et tu verRAs la DIFFÉrence.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Drink water, then decide",
+      "french": "Bois un verre d’eau, puis décide calmement.",
+      "transliteration": "Bois un VEre d’eau, puis déCIde calMEment.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Practice repair, not blame",
+      "french": "Quand tu dérapes, excuse-toi vite, puis répare.",
+      "transliteration": "Quand tu déRAPES, exCUSE-toi VITE, puis REpare.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Schedule joy, not just tasks",
+      "french": "Planifie un petit moment de joie, comme un rendez-vous.",
+      "transliteration": "PlaNIFie un peTI moment de joie, comME un renDEz-vous.",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-27T11:35:48.727067"
     }
   ],
-  "last_updated": "2026-12-26T11:26:54.683478"
+  "last_updated": "2026-12-27T11:35:48.727067"
 }
