@@ -39923,7 +39923,399 @@
       "transliteration": "PlaNIFie un peTI moment de joie, comME un renDEz-vous.",
       "category": "Self Improvement",
       "generated_at": "2026-12-27T11:35:48.727067"
+    },
+    {
+      "english": "Choose progress over perfection, today.",
+      "french": "Choisis le progrès plutôt que la perfection, aujourd’hui.",
+      "transliteration": "chOOISIS le PROgrès plûtôt que la perFEKcion, aujourD’HUI",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Be honest about what you want.",
+      "french": "Sois honnête sur ce que tu veux.",
+      "transliteration": "sois onÊTE sur ce que tu veux",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Make space for real rest.",
+      "french": "Fais de la place pour un vrai repos.",
+      "transliteration": "fais de la plASE pou R un vraï repos",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Trust your first calm instinct.",
+      "french": "Fie-toi à ta première intuition calme.",
+      "transliteration": "fiE-toi a ta preMIERE in-tu-iTSION kalm",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Let problems become lessons, not labels.",
+      "french": "Transforme les problèmes en leçons, pas en étiquettes.",
+      "transliteration": "tran-SFORM les probLÈMES en lEçons, pas an eTIKET",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Ask for help before it breaks you.",
+      "french": "Demande de l’aide avant que tout casse.",
+      "transliteration": "deMANDE de l’aiD avant que tout kase",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Protect your peace from needless drama.",
+      "french": "Protége ta paix contre le drama inutile.",
+      "transliteration": "pro-TEHGE ta pais kontre le DRa-ma in-u-ti-le",
+      "category": "Wisdom",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "This is urgent, please call back",
+      "french": "C’est urgent, rappelez-moi s’il vous plaît.",
+      "transliteration": "Se URGENT, reappelez-MOI s’il vous PLAIT.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Can I call you in 10?",
+      "french": "Je peux vous rappeler dans dix minutes ?",
+      "transliteration": "Je peux vous raPPELer dans dix miNUTES ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I’m outside, where are you?",
+      "french": "Je suis dehors, vous êtes où ?",
+      "transliteration": "Je suis deHORS, vous êtes OÙ ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Could you resend that message?",
+      "french": "Pouvez-vous renvoyer ce message ?",
+      "transliteration": "Pouvez-vous reNVOYer ce MESsage ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "What’s the voicemail greeting?",
+      "french": "Quel est le message du répondeur ?",
+      "transliteration": "Quel est le MESsage du rePONdeur ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Please confirm you received this",
+      "french": "Pouvez-vous confirmer que vous l’avez reçu ?",
+      "transliteration": "Pouvez-vous conFIRMer que vous l’avez reÇU ?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I’ll put you on speaker",
+      "french": "Je vous mets en haut-parleur.",
+      "transliteration": "Je vous mets en hAUT-parleur.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Is there a sale on today?",
+      "french": "Y a-t-il des promotions aujourd’hui ?",
+      "transliteration": "Ya-t-il de PROMO-sion auZOURd’hui",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Do you offer student returns policy?",
+      "french": "Vous avez une politique de retour, pour les étudiants ?",
+      "transliteration": "VuZ avez une poliTIK de reTOUR, pour lez etuDIAN",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "How much for the smallest size?",
+      "french": "Ça coûte combien pour la petite taille ?",
+      "transliteration": "Sa KOUTe comBIEN pour la peTIte tai-lla",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Is it cheaper if I buy in bulk?",
+      "french": "C’est moins cher si je prends plusieurs articles ?",
+      "transliteration": "Se mOin cher si je preNDS pluZIEURS aRTIKL",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Can I see the price tag details?",
+      "french": "Je peux voir l’étiquette de prix en magasin ?",
+      "transliteration": "Je peux VOIR l’eTIket de priX en maGAzin",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Is there a discount for buying online?",
+      "french": "Vous faites une remise si j’achète en ligne ?",
+      "transliteration": "VuZ feZ une reMISE si j’aCHEte en LIgne",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "What’s the final price at checkout?",
+      "french": "C’est le prix final à la caisse ?",
+      "transliteration": "Se le priX fiNAL a la caisse",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I want us, not just moments.",
+      "french": "Je veux nous, pas seulement des instants.",
+      "transliteration": "Je veux NOUS, pas seuleMent des INS-tants.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Your love makes my world gentler.",
+      "french": "Ton amour rend mon monde plus doux.",
+      "transliteration": "Ton aMOuR rend mon monde plus doux.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I fall for your everyday effort.",
+      "french": "Je tombe aussi pour tes efforts du quotidien.",
+      "transliteration": "Je TOMbe ausSi pour TES eFForts du quoTI-diEN.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Stay, and let’s talk all night.",
+      "french": "Reste, et on parle toute la nuit.",
+      "transliteration": "ResTE, et on parLE touTE la NUIT.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "When you’re near, my worries loosen.",
+      "french": "Quand tu es près de moi, mes soucis se relâchent.",
+      "transliteration": "Quand tu es pres de MOI, mes SOUcis se reLÂchent.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I trust your heart with mine.",
+      "french": "Je confie mon cœur au tien, sans peur.",
+      "transliteration": "Je conFIE mon cœur au TIen, sans PEur.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Your kiss says I’m safe here.",
+      "french": "Ton baiser me dit que je suis en sécurité.",
+      "transliteration": "Ton baiZer me dit que je suis en seCURiTÉ.",
+      "category": "Love",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Thank you for keeping it simple.",
+      "french": "Merci de rendre tout plus simple.",
+      "transliteration": "Mehr-SEE duh REN-dre TOOT pleu SIM-pluh",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Your kindness reached me today.",
+      "french": "Ta gentillesse m’a rejoint aujourd’hui.",
+      "transliteration": "tah zhahn-tee-YEHSS m-ah re-joint oh-zhoor-DOO-ee",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Thanks for listening without judgment.",
+      "french": "Merci de m’avoir écouté sans jugement.",
+      "transliteration": "mehr-see duh mah-veh ay-KOO-tay sans zhyu-zhuh-mahn",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I’m grateful you made time quickly.",
+      "french": "Je te suis reconnaissant d’avoir répondu vite.",
+      "transliteration": "zhuh tuh swee reh-koh-nay-sahn tee-uh-veh ray-pon-dy vît",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Thank you for noticing my effort.",
+      "french": "Merci d’avoir remarqué mon effort.",
+      "transliteration": "mehr-see d’ah-vwar ruh-mar-KAY mohn eh-FOR",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "You helped me choose the right path.",
+      "french": "Tu m’as aidé à choisir la bonne direction.",
+      "transliteration": "tyu mah-eh-deh ah shwah-ZEER lah bonn dee-rehk-syohn",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Thanks for your honest clarity.",
+      "french": "Merci pour ta clarté honnête.",
+      "transliteration": "mehr-see pour tah klar-tay on-NET",
+      "category": "Gratitude",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Joy finds me in clean sheets.",
+      "french": "Je trouve de la joie dans des draps tout propres.",
+      "transliteration": "Je TROUve de la JOie dans des draps tout PROpres.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Joy is a warm sip of tea.",
+      "french": "La joie, c’est une gorgée de thé qui réchauffe.",
+      "transliteration": "La JOie, c’est une GORgee de THE qui reCHAuffe.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I take a slow walk, just for joy.",
+      "french": "Je marche doucement, juste pour la joie.",
+      "transliteration": "Je MARche douCHeMEnt, jusTe pour la JOie.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "My joy starts when I unclench.",
+      "french": "Ma joie commence quand je relâche la mâchoire.",
+      "transliteration": "Ma JOie comMEnce quand je reLÂche la MACHoire.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I let sunlight in, no excuses.",
+      "french": "J’ouvre les rideaux, je laisse entrer le soleil.",
+      "transliteration": "JOUvre les RIdeaux, je laISse enTRER le SOleil.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Joy is my focus on one thing.",
+      "french": "La joie, c’est de me concentrer sur une seule chose.",
+      "transliteration": "La JOie, c’est de me conCenTRER sur une SEule chose.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I turn chores into little wins.",
+      "french": "Je transforme les tâches en petites victoires joyeuses.",
+      "transliteration": "Je TRANSforME les TÂches en peTITes VIctorES JOyeuses.",
+      "category": "Joy",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I can take a quiet moment",
+      "french": "Je peux prendre un petit moment tranquille",
+      "transliteration": "je PUX PRendre un petit MOment tranQUIlle",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I don’t need answers instantly",
+      "french": "Je n’ai pas besoin de réponse tout de suite",
+      "transliteration": "je NAi pas BEZoin de REPonse tout de SUITE",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Stay patient, the next step will appear",
+      "french": "Reste patient, l’étape suivante viendra",
+      "transliteration": "reste PATient, lE TAPe suiVANTE vienDRA",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Let it be imperfect for now",
+      "french": "Laisse ça imparfait pour l’instant",
+      "transliteration": "laISSE SA imPARfait pour linsTANT",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I’ll wait, then try the wording",
+      "french": "J’attendrai, puis je reformulerai doucement",
+      "transliteration": "jATtendrai, puis je reFORmulerai douCEMENT",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "Slow down, even your thoughts",
+      "french": "Ralentis, même dans ta tête",
+      "transliteration": "raLENtis, MEME dans ta teTE",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I can miss a beat, it’s fine",
+      "french": "Je peux me tromper de rythme, ça va",
+      "transliteration": "je peux me TROUper de RYthme, sa va",
+      "category": "Patience",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I can ask for help, respectfully.",
+      "french": "Je peux demander de l’aide, avec respect.",
+      "transliteration": "je PEUX demander de l’AIDE, avec RESpect.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I’ll be clear, even when rushed.",
+      "french": "Je vais être clair, même si je suis pressé.",
+      "transliteration": "je vais être CLAIR, même si je suis PRESsé.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I set boundaries, then breathe.",
+      "french": "Je pose mes limites, puis je respire.",
+      "transliteration": "je POSE mes LImites, puis je resPIRE.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "My effort counts, not the outcome.",
+      "french": "Mon effort compte, pas le résultat.",
+      "transliteration": "mon EFfort COMPTE, pas le réSULtat.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I can slow down and stay kind.",
+      "french": "Je peux ralentir et rester bienveillant.",
+      "transliteration": "je peux raLENtir et resTER bienVEl lant.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I don’t need to win, just learn.",
+      "french": "Je n’ai pas besoin de gagner, juste apprendre.",
+      "transliteration": "je N’ai pas besoin de GAgner, juste APprendre.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I can restart without explaining too much.",
+      "french": "Je peux recommencer sans trop m’expliquer.",
+      "transliteration": "je peux reCOMmencer sans trop m’exPLIquer.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T13:53:36.540962"
     }
   ],
-  "last_updated": "2026-12-27T11:35:48.727067"
+  "last_updated": "2026-12-28T13:53:36.540962"
 }
