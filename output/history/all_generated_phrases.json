@@ -40315,7 +40315,399 @@
       "transliteration": "je peux reCOMmencer sans trop m’exPLIquer.",
       "category": "Confidence",
       "generated_at": "2026-12-28T13:53:36.540962"
+    },
+    {
+      "english": "I feel calm, finally, after all that",
+      "french": "Je me sens calme enfin, après tout ça",
+      "transliteration": "Je me sens CALME enfin, APRES tout ça",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’m moved by your kindness, honestly",
+      "french": "Je suis touché par ta gentillesse, vraiment",
+      "transliteration": "Je suis TOUCHÉ par ta GENtillesse, VRAIMENT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "That song makes me feel nostalgic",
+      "french": "Cette chanson me rend nostalgique",
+      "transliteration": "CETte chanson me REND NOSTALgique",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’m a bit shaken by what I heard",
+      "french": "Je suis un peu bouleversé par ce que j’ai entendu",
+      "transliteration": "Je suis un PEU bouleVERSÉ par ce que j’ai enTENdu",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I feel awkward when the room goes quiet",
+      "french": "Je me sens mal à l’aise quand la salle se tait",
+      "transliteration": "Je me sens mal a LAIse quand la SALle se tait",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’m grateful, and I want to say so",
+      "french": "Je suis reconnaissant, et je veux te le dire",
+      "transliteration": "Je suis REconnaissant, et je veux te le DIRE",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I feel secure, like I can breathe",
+      "french": "Je me sens en sécurité, comme je peux respirer",
+      "transliteration": "Je me sens en SEcurite, com me je peux RESpi rer",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Feels like winter in minutes.",
+      "french": "Ça sent l’hiver, d’un coup.",
+      "transliteration": "Sa sent l’hiver, dun COUP.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "The wind is sharper than before.",
+      "french": "Le vent est plus mordant qu’avant.",
+      "transliteration": "Le vent est pluS MORdant quAVANT.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Is the humidity making it heavy?",
+      "french": "L’humidité rend l’air lourd, non ?",
+      "transliteration": "LhuMIdité rend lair LOURD, non ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Clouds moving fast, like a hurry.",
+      "french": "Les nuages filent, on dirait.",
+      "transliteration": "Les nuages FILent, on dIRait.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Sun through clouds looks so soft.",
+      "french": "Le soleil perce les nuages, c’est doux.",
+      "transliteration": "Le soleIL perCe les nuAGES, c’est DOUX.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Should I carry sunglasses today?",
+      "french": "Tu crois qu’il faut des lunettes de soleil ?",
+      "transliteration": "Tu crois qu’il faut des LUnettes de SOLEIL ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "The sky is clearing at last.",
+      "french": "Le ciel s’éclaircit enfin.",
+      "transliteration": "Le CIEL séCLaircit enFIN.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "What is my account interest rate?",
+      "french": "Quel est le taux d’intérêt de mon compte, s’il vous plaît ?",
+      "transliteration": "Quel e st LEUH tso dIN-tehrest de mon kompt eh, s’il vous PLAIT ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Can you confirm my balance now?",
+      "french": "Pouvez-vous me confirmer mon solde, maintenant ?",
+      "transliteration": "Pouv ez-vous me konfir-me mon SOL-de, nuhn-te-nant ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "How do I close my account?",
+      "french": "Comment puis-je fermer mon compte bancaire, s’il vous plaît ?",
+      "transliteration": "Kom-ment peuh-je feh-meur mon komp t bahn-kehr, s’il vous PLAIT ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I want to change my account address.",
+      "french": "Je voudrais modifier mon adresse sur le compte, s’il vous plaît.",
+      "transliteration": "zhuh vuh-dreh moh-dif-yehr mon a-DREHS sur luh komp te, s’il vous PLAIT.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Do you accept contactless card limits?",
+      "french": "Quels sont les plafonds pour le paiement sans contact, exactement ?",
+      "transliteration": "KEL sson leh plah-fon pour luh pai-yeh-mahn sahn kon-takt, ekzak-tuh-mahn ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Why was my card payment reversed?",
+      "french": "Pourquoi mon paiement par carte a été annulé ?",
+      "transliteration": "pourk’wah mon pai-yeh-mahn par kart eh a eh-teh ah-nu-lay ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Can I update my phone number?",
+      "french": "Je peux mettre à jour mon numéro de téléphone, s’il vous plaît ?",
+      "transliteration": "zhuh peuh met-tr eh ah jour mon nu-MEH-ro de teh-lay-fone, s’il vous PLAIT ?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’m allergic to penicillin, please check.",
+      "french": "Je suis allergique à la pénicilline, s’il vous plaît vérifiez.",
+      "transliteration": "Je suis allerGIE-k à la péni-SIL-lin, sil vous PLAIT vérifiez.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Do you have a medicated cream?",
+      "french": "Vous avez une crème médicamenteuse ?",
+      "transliteration": "Vous avez une crème méDi-ka-men-teuse ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Can I ask about interactions?",
+      "french": "Je peux demander les interactions entre médicaments ?",
+      "transliteration": "Je peux deMAN-der les in-ter-aK-SIONS en-tre méDi-ka-ments ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "How long will it take to work?",
+      "french": "En combien de temps, ça va agir ?",
+      "transliteration": "En comBIen de temps, ça va aGIR ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Is this covered by insurance?",
+      "french": "C’est remboursé, s’il vous plaît ?",
+      "transliteration": "C’est reMBOUR-sé, sil vous PLAIT ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I need help using a nasal spray.",
+      "french": "Pouvez-vous me montrer comment utiliser le spray nasal ?",
+      "transliteration": "Pou-vez-vous me monTReR com-bien utiLi-zer le spray naSAL ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Is there sugar in this syrup?",
+      "french": "Il y a du sucre dans ce sirop ?",
+      "transliteration": "Il y a du SUcre dans ce SIrop ?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I think I’m having a heart attack",
+      "french": "Je pense que je fais un infarctus.",
+      "transliteration": "Je pense que je fais un INFARCTUS.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Pressure on my chest, it’s scary",
+      "french": "J’ai une oppression dans la poitrine, c’est très inquiétant.",
+      "transliteration": "J’ai une OPPRESSION dans la POITRINE, c’est très INQUIÉTANT.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’m wheezing and I can’t catch breath",
+      "french": "Je siffle, je n’arrive pas à reprendre mon souffle.",
+      "transliteration": "Je SIFFLE, je n’arrive pas à reprendre mon SOUFFLE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "My lips tingle and my face feels swollen",
+      "french": "Mes lèvres picotent et mon visage gonfle.",
+      "transliteration": "Mes Lèvres PICOtent et mon VIsage GONFLE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I took insulin, but I feel shaky",
+      "french": "J’ai pris de l’insuline, mais je tremble et je me sens bizarre.",
+      "transliteration": "J’ai PRIS de l’INSULINE, mais je TREMBLE et je me sens BIZARRE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Is this hypoglycemia? I need help",
+      "french": "C’est peut-être une hypoglycémie, j’ai besoin d’aide.",
+      "transliteration": "C’est peut-être une HYPOglycémie, j’ai besoin d’AIDE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I have burning pain when I pee",
+      "french": "J’ai une brûlure quand j’urine.",
+      "transliteration": "J’ai une BRÛLure quand j’URINE.",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Take one tiny risk right now.",
+      "french": "Fais un tout petit risque, tout de suite.",
+      "transliteration": "Fais un touT petit riSque, touT de suite.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Explain it to a friend, fast.",
+      "french": "Explique-moi ça comme à un ami, vite.",
+      "transliteration": "E xpli que-moi ça com me à un a mi, vi te.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Answer, then question your answer gently.",
+      "french": "Réponds, puis remets ta réponse en question, doucement.",
+      "transliteration": "Ré ponds, puis re mets ta ré ponse en ques tion, dou ce ment.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Steal time from scrolling, use it.",
+      "french": "Vole du temps au défilement, et écris.",
+      "transliteration": "Vole du tem ps au dé fi le ment, et é cris.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Try a voice memo, messy but honest.",
+      "french": "Enregistre un mémo vocal, brouillon mais honnête.",
+      "transliteration": "En re gis tre un mé mo vo cal, brou il lon mais hon nê te.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Turn feedback into fuel, not fear.",
+      "french": "Transforme les retours en carburant, pas en peur.",
+      "transliteration": "Trans forme les re tours en car bu rant, pas en peur.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Draw the idea before you name it.",
+      "french": "Dessine l’idée avant de lui donner un nom.",
+      "transliteration": "Des sine l’ i dée a vant de lui don ner un nom.",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Your effort really shows, merci",
+      "french": "Ton effort se voit vraiment, merci.",
+      "transliteration": "Ton EFFort se VOIT vraiMENT, MERCI.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’ve got you, step by step",
+      "french": "Je te soutiens, un pas à la fois.",
+      "transliteration": "Je te souTIENS, un pas à la FOIS.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "You’re safe here, no pressure",
+      "french": "Ici, tu es en sécurité, sans pression.",
+      "transliteration": "Ici, tu es en séCUrité, sans PRESsion.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Let me handle that awkward part",
+      "french": "Laisse-moi gérer cette partie délicate.",
+      "transliteration": "Laisse-moi géRER cette PARtie déLIcate.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "That sounds hard, I’m with you",
+      "french": "Ça a l’air difficile, je suis avec toi.",
+      "transliteration": "Ça a l’air difFIcile, je suis avec TOI.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I’ll wait, even if it takes",
+      "french": "Je peux attendre, même si ça prend du temps.",
+      "transliteration": "Je peux atTENdre, mêME si ça PREND du TEMPS.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "No judgment, just support",
+      "french": "Sans jugement, juste du soutien.",
+      "transliteration": "Sans juGEment, jus te du souTIEN.",
+      "category": "Kindness",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I m totally into this, honestly",
+      "french": "Je suis totalement chaud pour ça, franchement.",
+      "transliteration": "je SUIS totalement CHAUD pour ça, franchement",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Don t mind me, I m just browsing",
+      "french": "T’inquiète, je fais juste un tour.",
+      "transliteration": "tin-QUIETE, je fais JUSte un tour",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "That was savage, no joke",
+      "french": "Franchement, c’était violent, sans déconner.",
+      "transliteration": "fran-che-ment, se-tait VIOLENT, sans de-con-ner",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "You re gonna regret that, for real",
+      "french": "T’inquiète, tu vas le regretter.",
+      "transliteration": "tin-QUIETE, tu vas le re-gret-ter",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Quick question, what happened?",
+      "french": "Petite question, ça s’est passé comment ?",
+      "transliteration": "pe-tite ques-tion, ça s’est pas-sé com-ment",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "I m done, I need a break",
+      "french": "J’en peux plus, j’ai besoin de souffler.",
+      "transliteration": "jen peux PLUS, jai be-soin de SOUF-fler",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "You talk too much, seriously",
+      "french": "Tu parles trop, sérieusement.",
+      "transliteration": "tu PARles trop, se-rieu-se-ment",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-29T13:18:25.680021"
     }
   ],
-  "last_updated": "2026-12-28T13:53:36.540962"
+  "last_updated": "2026-12-29T13:18:25.680021"
 }
