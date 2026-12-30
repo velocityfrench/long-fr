@@ -40707,7 +40707,399 @@
       "transliteration": "tu PARles trop, se-rieu-se-ment",
       "category": "Common Native Slang",
       "generated_at": "2026-12-29T13:18:25.680021"
+    },
+    {
+      "english": "Let s map out the steps",
+      "french": "On va cartographier les étapes, étape par étape.",
+      "transliteration": "On VA carTROphaIER les ETApes, éTApe par éTApe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "What are we aiming for exactly?",
+      "french": "On vise quoi exactement comme objectif ?",
+      "transliteration": "On vise QUOI eXACteMENT comme obJEcTIF ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Should we build it around your schedule?",
+      "french": "On adapte tout autour de ton emploi du temps ?",
+      "transliteration": "On aDAPte TOUT auTOUR de ton emPLOI du TEMPS ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I can shift my day for this",
+      "french": "Je peux décaler ma journée pour ça.",
+      "transliteration": "Je peux déCAler ma JOUrnée pour ça.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Let s decide priorities first",
+      "french": "On fixe d abord les priorités, puis on détaille.",
+      "transliteration": "On FIXe d ABord les prioRI tés, puis on déTAille.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Do you want a flexible plan?",
+      "french": "Tu préfères un plan flexible, ou très cadré ?",
+      "transliteration": "Tu préFÈres un plan FLEXible, ou TRÈS caDRÉ ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Can we break this into mini-milestones?",
+      "french": "On découpe ça en petites étapes, faciles à suivre.",
+      "transliteration": "On déCOUpe ça en peTItes éTApes, faCILES à SUivre.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Can you check the smoke alarm?",
+      "french": "Tu peux vérifier le détecteur de fumée, s il te plaît.",
+      "transliteration": "Tu peux vériFIER le déTECteur de FU-mée, s il te PLAÎt.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I m making dinner, help me.",
+      "french": "Je prépare le dîner, aide-moi un peu, s il te plaît.",
+      "transliteration": "Je préPAre le DIner, aiDE-moi un PEU, s il te PLAÎt.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "We need to restock paper towels.",
+      "french": "On doit racheter des essuie-tout, il en manque.",
+      "transliteration": "On doit raCHEter des es-suie-TOUT, il en MANque.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Your mom is coming over today.",
+      "french": "Ta mère passe à la maison aujourd hui.",
+      "transliteration": "Ta mèRE passe à la maiSON au-jourdhui.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Can you put the laundry away now?",
+      "french": "Tu peux ranger le linge maintenant, s il te plaît.",
+      "transliteration": "Tu peux ranGER le linge mainTENant, s il te PLAÎt.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I m venting the house for a bit.",
+      "french": "J aère la maison un moment.",
+      "transliteration": "J aiRe la maiSON un MOment.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Did you lock the front door?",
+      "french": "Tu as bien verrouillé la porte d entrée ?",
+      "transliteration": "Tu as bien verROUIL-lé la POR-te d enTRÉe ?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I’m not sore, is that normal?",
+      "french": "Je ne suis pas du tout courbaturé, c’est normal ?",
+      "transliteration": "Je ne sui PAS du tout courba-TUR-é, c’est NOR-mal ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "How long should I rest between sets?",
+      "french": "Tu me dis combien de temps je dois récupérer entre les séries ?",
+      "transliteration": "Tu me DIS comBIEN de TEMPS je dois ré-CU-pé-rer en-TRE les SE-ries ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "My form feels off, please slow down.",
+      "french": "J’ai l’impression que ma posture n’est pas bonne, tu peux ralentir ?",
+      "transliteration": "J’ai l’im-PRES-sion que ma pos-TURE n’est pas BON-ne, tu peux raLEN-tir ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Can you check my squat depth?",
+      "french": "Tu peux vérifier la profondeur de mon squat ?",
+      "transliteration": "Tu peux vé-ri-fier la PRO-fon-deur de mon squat ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I’m tired, can I swap exercises?",
+      "french": "Je suis fatigué, on peut remplacer cet exercice ?",
+      "transliteration": "Je suis FA-ti-gué, on peut reMPLA-cer cet exER-cice ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "What’s a good warm-up for legs?",
+      "french": "C’est quoi un bon échauffement pour les jambes ?",
+      "transliteration": "C’est QUOI un bon échauf-FE-ment pour les JAM-bes ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I feel pressure in my knee.",
+      "french": "J’ai une pression dans le genou, je dois m’arrêter ?",
+      "transliteration": "J’ai une PREs-sion dans le ge-NOU, je dois m’ar-RÊ-ter ?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "What’s your love language, really?",
+      "french": "C’est quoi ton langage de l’amour, vraiment ?",
+      "transliteration": "c est koi ton langazh de l amour, vraimen ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I love your eyes when you smile.",
+      "french": "J’adore tes yeux quand tu souris.",
+      "transliteration": "j adORe tes yeux quand tu souris",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "You feel easy to talk to.",
+      "french": "Tu me mets à l’aise quand on parle.",
+      "transliteration": "tu me mets a l aise quand on parle",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I’m free after work, maybe?",
+      "french": "Je suis libre après le travail, peut-être ?",
+      "transliteration": "je suis libre aprÈs le travAil, peut-Être ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Let’s leave room for surprise tonight.",
+      "french": "On garde une place pour l’imprévu, ce soir.",
+      "transliteration": "on garde une place pour l imprÉvu, ce soIr",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I want a slow kiss, no rush.",
+      "french": "Je veux un baiser lent, sans se presser.",
+      "transliteration": "je veux un bAiser lent, sans se presser",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Show me your favorite spot downtown.",
+      "french": "Montre-moi ton endroit préféré en centre-ville.",
+      "transliteration": "montre-moi ton enDrOit prÉfÉrÉ an santre-ville",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Send yourself one curious question",
+      "french": "Envoie-toi une question curieuse, maintenant",
+      "transliteration": "Envoie-TOI une QUES-tion cu-RIEuse, mainTE-nant",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Create with a five-minute timer",
+      "french": "Mets un minuteur cinq minutes, puis écris",
+      "transliteration": "METS un mi-nuTEUR cinq MI-nuTes, puis ÉCRIS",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Do a messy voice memo first",
+      "french": "Fais un mémo vocal imparfait, d’abord",
+      "transliteration": "FAIS un MÉ-mo vo-cal im-PAR-fait, DAbord",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Let discomfort point you to meaning",
+      "french": "L’inconfort te guide vers le sens, parfois",
+      "transliteration": "Lin-conFORT te GUIDE ver le sens, PARfois",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Switch to one tiny creative action",
+      "french": "Passe à une seule petite action créative",
+      "transliteration": "PASse à une SEule peTIte acTION créaTIVE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Ask, what if I tried anyway?",
+      "french": "Et si j’essayais quand même, aujourd’hui",
+      "transliteration": "Et si j’ESsAYais quand MÊME, au-jourDHUI",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Steal silence, then start writing",
+      "french": "Prends le silence, puis commence à écrire",
+      "transliteration": "Prends le SI-lence, puis comMENCE à ÉCRIRE",
+      "category": "Inspiration",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I ask for clarification, without shame.",
+      "french": "Je demande des éclaircissements, sans honte.",
+      "transliteration": "zhuh duh-MAHND duh-zeh-kleer-sseem-AHN, sahn hohn-te",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Today I say it, then revise calmly.",
+      "french": "Aujourd’hui, je le dis, puis je corrige calmement.",
+      "transliteration": "oh-zhur-DWEE, zhuh luh dee, pwee zhuh kuh-REEJ ka-lmah-MAHN",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I turn silence into space to think.",
+      "french": "Je transforme le silence en espace pour réfléchir.",
+      "transliteration": "zhuh trahn-SFORRM luh suh-LEEHS ahn eh-SPAHSS poo ruh-fleh-KEER",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I learn one new word per story.",
+      "french": "J’apprends un nouveau mot par histoire.",
+      "transliteration": "zhah-PREHND un noo-voh MOH par is-TWAHR",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I practice question words in real talks.",
+      "french": "Je m’entraîne aux mots interrogatifs en conversation.",
+      "transliteration": "zhuh mahn-tray-N ah-zuh moh tuhn-tay-ROG-a-tifs ahn kohn-vair-sa-SYON",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I speak with friends, not perfection pressure.",
+      "french": "Je parle avec des amis, pas avec la pression de la perfection.",
+      "transliteration": "zhuh parl ah-vek dez ah-mee, pah ah-vek lah preh-syohn duh lah pair-fek-syohn",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I thank myself for each attempt.",
+      "french": "Je me remercie pour chaque essai.",
+      "transliteration": "zhuh muh ruh-MAIR-see poohr SHAK ess-eh",
+      "category": "Growth",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Unbuckle your jaw, right now.",
+      "french": "Relâche ta mâchoire, tout de suite.",
+      "transliteration": "RelaCHE ta maCHOire, tout de SUite.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Feel your feet, steady and grounded.",
+      "french": "Sens tes pieds, stables et ancrés.",
+      "transliteration": "Sens tes PIeds, STables et ancrés.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Look for light spots in the room.",
+      "french": "Cherche les taches de lumière dans la pièce.",
+      "transliteration": "Cherche les taches de LUmière dans la pièCE.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Soften your grip on that thought.",
+      "french": "Détends ta prise sur cette pensée.",
+      "transliteration": "DeTENDS ta priSE sur cette penSÉe.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Notice how your body is weighted.",
+      "french": "Observe le poids de ton corps.",
+      "transliteration": "obSERve le poID de ton corps.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Count five slow breaths, no rush.",
+      "french": "Compte cinq respirations lentes, sans te presser.",
+      "transliteration": "Compte CINQ respiRA tions lenTES, sans te presSer.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "Let your shoulders drop, then roll back.",
+      "french": "Laisse tes épaules descendre, puis roule vers l’arrière.",
+      "transliteration": "Laisse tes ÉPAules des-cendre, puis roule vers l’arriÈre.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I make space on my table.",
+      "french": "Je dégage un peu ma table, juste pour respirer.",
+      "transliteration": "Zhuh DEH-gazh un poo ma TAH-bluh, zhyust for reh-spi-reh.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I hang my coat right away.",
+      "french": "Je suspends mon manteau tout de suite.",
+      "transliteration": "Zhuh suh-pshonh mon mahn-toh tooht duh SWEET.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I put keys in the same spot.",
+      "french": "Je mets mes clés toujours au même endroit.",
+      "transliteration": "Zhuh mett may kley TOO-zhur oh meh-muh ahn-dwah.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I take one minute to breathe.",
+      "french": "Je prends une minute pour respirer, sans réfléchir.",
+      "transliteration": "Zhuh prahnz een myn-NEWT pour reh-spi-reh, sahns re-FLEHK-shir.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I start a load of laundry.",
+      "french": "Je lance une lessive quand je peux.",
+      "transliteration": "Zhuh lahns ohn luh-SEEV kayn zhuh puh.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I wipe the sink with a wipe.",
+      "french": "Je nettoie l’évier avec une lingette.",
+      "transliteration": "Zhuh neh-toh-yeh leh-VYAY-ehr av-ehk oon ling-ETT.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
+    },
+    {
+      "english": "I check my calendar for today.",
+      "french": "Je regarde mon calendrier pour m’organiser.",
+      "transliteration": "Zhuh ruh-GAR-deh mon kahl-uhn-dree-eh pour moh-gan-ee-zay.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-30T12:32:53.951317"
     }
   ],
-  "last_updated": "2026-12-29T13:18:25.680021"
+  "last_updated": "2026-12-30T12:32:53.951317"
 }
