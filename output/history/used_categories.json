@@ -1651,7 +1651,39 @@
     {
       "category": "Ordering Food & Dining",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Happiness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Friendship",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T12:53:21.463551"
+  "last_updated": "2027-01-01T13:24:49.715803"
 }

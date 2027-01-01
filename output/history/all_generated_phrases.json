@@ -41491,7 +41491,399 @@
       "transliteration": "Se KOUA le plat de pwaSON du jour, le plyz fre ?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-31T12:53:21.439846"
+    },
+    {
+      "english": "I ride my bike to unwind.",
+      "french": "Je fais du vélo pour me détendre,",
+      "transliteration": "je fais du velo pouR me detendre, BYE",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I keep a small plant corner.",
+      "french": "Je garde un petit coin de plantes,",
+      "transliteration": "je garde un petit coin de plantes, PEH-teed koR de plant",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I tidy the kitchen, just one task.",
+      "french": "Je range la cuisine, juste une petite tâche,",
+      "transliteration": "je RANGE la kwEE-zine, just une PEE-tit TAK",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I write down three good moments.",
+      "french": "J’écris trois bons moments sur le moment,",
+      "transliteration": "z’eCRIS troA BOHN moMAHN suR luh moMAHN",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I do stretching while a song plays.",
+      "french": "Je fais des étirements pendant qu’une chanson tourne,",
+      "transliteration": "je feez deh EH-tiR-mahn paN-dan kuN shaN-son tourne",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I try street food with a friend.",
+      "french": "On teste la street-food ensemble, tranquillement,",
+      "transliteration": "on TES-te la streut-FOOD an-sanBHL, tran-kwil-LEMENT",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I join a free outdoor class.",
+      "french": "Je participe à un cours gratuit en plein air,",
+      "transliteration": "je par-ti-siP aN koUR GRA-twee an plehn EHRe",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I smile first, even privately.",
+      "french": "Je souris d'abord, même en silence.",
+      "transliteration": "je SOO-eeS dohn, MEHM ahn SEE-lans",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I let joy come without earning it.",
+      "french": "Je laisse la joie venir sans effort.",
+      "transliteration": "je lɛs la zhua vayr seinZ ah-fər",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I open a window, exhale.",
+      "french": "J’ouvre la fenêtre, je souffle.",
+      "transliteration": "zh-oo-vruh la fən-EHTR, zhuh SOUFFl",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I do one thing that feels good.",
+      "french": "Je fais une seule chose qui me fait du bien.",
+      "transliteration": "zhuh fehz oon sool choz k ee muh fay dew BYEN",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "My body knows rest feels right.",
+      "french": "Mon corps sait que le repos fait du bien.",
+      "transliteration": "mɔ̃ kɔr sah keen ruh puh-POH fay dew BYEN",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I choose the next small step kindly.",
+      "french": "Je choisis la prochaine petite étape, doucement.",
+      "transliteration": "zhuh shwa-zee la proh-SHENHT pah-teeT eh-TAP, doo-suh-mohn",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I stop, look up, breathe in.",
+      "french": "Je m’arrête, je lève les yeux, j’inspire.",
+      "transliteration": "zhuh mah-REHT, zhuh lɛv leh zyeuh, jin-SPEER",
+      "category": "Happiness",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Any good snacks I can grab?",
+      "french": "Il y a des petites collations à prendre, ici ?",
+      "transliteration": "il ya des petites kollasjons a prendre, i-ci ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Can we request a song?",
+      "french": "On peut demander une chanson au DJ, s’il te plaît ?",
+      "transliteration": "on peut deman-de une chanson au DJ, sil te plait ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Let’s toast to the happy couple!",
+      "french": "On se fait un toast pour le joyeux couple, d’accord ?",
+      "transliteration": "on se fait un toast pour le joyeux couple, d-akord ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Is there a quiet place to talk?",
+      "french": "Il y a un coin plus calme pour discuter ?",
+      "transliteration": "il ya un koin plus kalme pour dis-kou-té ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I’ll refill my drink, thanks!",
+      "french": "Je me resserre un verre, merci !",
+      "transliteration": "je me rese-re un verre, mer-si !",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "What time does the party wrap up?",
+      "french": "À quelle heure la fête se termine, à peu près ?",
+      "transliteration": "a quel eur la fete se ter-mi-ne, a peu pres ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Do we take dessert to go?",
+      "french": "On peut prendre du dessert à emporter, ou pas ?",
+      "transliteration": "on peut pren-dre du des-se-rt a em-por-ter, ou pas ?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Do you have accessible rooms for mobility?",
+      "french": "Avez-vous des chambres adaptées pour mobilité réduite ?",
+      "transliteration": "A-ve-vous des shambre adap-tees pour mo-bi-li-te redu-it ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Is there a shuttle to the station?",
+      "french": "Est-ce que vous proposez une navette jusqu'à la gare ?",
+      "transliteration": "Est-ce que voo pro-po-zeun na-vet ju-sku a la gar ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Can I park a motorcycle here?",
+      "french": "Je peux garer ma moto ici, s'il vous plaît ?",
+      "transliteration": "Je peuks ga-rer ma mo-to i-si, s'il voo plait ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Do you allow early luggage drop-off?",
+      "french": "Je peux déposer mes bagages avant l'enregistrement ?",
+      "transliteration": "Je peuks de-po-zay me bag-azh avan l'en-regis-truh-mahn ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Where can I charge my electric car?",
+      "french": "Où puis-je recharger ma voiture électrique ?",
+      "transliteration": "Ou peuzh-je reh-char-zhay ma voo-ah-tur eh-lek-trik ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Can I get extra towels, please?",
+      "french": "Je peux avoir des serviettes supplémentaires, s'il vous plaît ?",
+      "transliteration": "Je peuz a-vwar des ser-vi-et tes sup-pleh-mon-ter, s'il voo plait ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Do you offer room service?",
+      "french": "Proposez-vous le service en chambre ?",
+      "transliteration": "Pro-po-zay-voo le ser-vis on shambre ?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Where’s the baggage scale for weighing?",
+      "french": "Où se trouve la balance pour peser les bagages, s il vous plaît ?",
+      "transliteration": "Où se trouve la balance pouR peser les bagages, s il vous plait ?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I need to change my seat.",
+      "french": "Je voudrais changer de place, s il vous plaît.",
+      "transliteration": "Je voudrais chanGer de place, s il vous plait",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Is there a restroom nearby?",
+      "french": "Il y a des toilettes près d ici ?",
+      "transliteration": "Il y a des toILEttes près d ici ?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I want to buy duty free items.",
+      "french": "Je veux acheter des produits hors taxes, s il vous plaît.",
+      "transliteration": "Je veux aCHeter des proDUits hors taxes, s il vous plait",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "My suitcase has a wheel broken.",
+      "french": "Ma valise a une roue cassée, s il vous plaît.",
+      "transliteration": "Ma vaLIse a une roue casSÉe, s il vous plait",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Can I rebook my flight today?",
+      "french": "Est ce que je peux reprogrammer mon vol aujourd hui ?",
+      "transliteration": "Est-ce que je peux rePROGrammer mon vol auJOURd hui ?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Where are the self-service check in kiosks?",
+      "french": "Où sont les bornes d enregistrement en libre service ?",
+      "transliteration": "Où sont les bornes d enRegISTrement en libre serVICE ?",
+      "category": "Travel & Airport",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Make it measurable, not just meaningful.",
+      "french": "Rends-le mesurable, pas seulement significatif.",
+      "transliteration": "Rends-le mesurable, pas SEULEMENT sig-ni-fi-CATIF.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I will focus on the next decision.",
+      "french": "Je choisis la prochaine décision à prendre.",
+      "transliteration": "Je CHOisis la pro-CHAINE dé-cI-SION à prenDRE.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Turn this into a clear deadline.",
+      "french": "Transforme-le en une date limite claire.",
+      "transliteration": "Trans-FOR-me-le en uNE DAte LI-MITE claire.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Choose progress I can feel today.",
+      "french": "Choisis un progrès que je peux ressentir aujourd’hui.",
+      "transliteration": "CHois-is un pro-GRÈS que je peux res-SEN-tir au-jour-D’HUI.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Say yes to one helpful action.",
+      "french": "Dis oui à une action utile tout de suite.",
+      "transliteration": "Dis OUI à u-ne acTION uTILE tout de SUITE.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Reduce friction, then start moving.",
+      "french": "Réduis les frictions, puis lance-toi.",
+      "transliteration": "Ré-DUIS les FRic-tions, puis lan-ce-TOI.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "Protect my energy, not my ego.",
+      "french": "Protège mon énergie, pas mon ego.",
+      "transliteration": "Pro-tÈGE mon éNER-gie, pas mon É-go.",
+      "category": "Purpose",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I feel my feet, right now.",
+      "french": "Je sens mes pieds, tout de suite.",
+      "transliteration": "Je sens mes PIEDS, tout de SUITE.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I slow down my heartbeat, gently.",
+      "french": "Je ralentis mon rythme, tout doucement.",
+      "transliteration": "Je raLENTis mon RYTHme, tout douCEMENT.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "My mind can wait, I breathe.",
+      "french": "Mon esprit peut attendre, je respire.",
+      "transliteration": "Mon ESprit peut atTENdre, je resPIRE.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I relax my jaw, right away.",
+      "french": "Je relâche ma mâchoire, tout de suite.",
+      "transliteration": "Je reLÂche ma MAChoire, tout de SUITE.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I soften my voice inside.",
+      "french": "Je fais une place à une voix douce en moi.",
+      "transliteration": "Je fais une PLACE à une VOIX douce en MOI.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I release the day, piece by piece.",
+      "french": "Je laisse la journée partir, petit à petit.",
+      "transliteration": "Je LAisse la JOUrnée PARtir, peTit à PEtiT.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "I choose one calm truth today.",
+      "french": "Je choisis une vérité calme, aujourd’hui.",
+      "transliteration": "Je choiSIS une VÉRIté calme, auJOURd’hui.",
+      "category": "Inner Peace",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You text memes, then you listen",
+      "french": "Tu m’envoies des mèmes, puis tu m’écoutes.",
+      "transliteration": "Tu m’enVOIES des mÈMES, puis tu m’ÉCOUTES.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You call, and you stay present",
+      "french": "Tu appelles, et tu restes vraiment là.",
+      "transliteration": "Tu APPELLES, et tu RESTES vraiment là.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You celebrate me, even quietly",
+      "french": "Tu me félicites, même en douceur.",
+      "transliteration": "Tu me FÉLICITES, même en DOUCEUR.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You give me space, not distance",
+      "french": "Tu me laisses de l’espace, sans disparaître.",
+      "transliteration": "Tu me laisses de l’ESPACE, sans DISPARAÎTRE.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You remember my boundaries too",
+      "french": "Tu respectes aussi mes limites, et ça compte.",
+      "transliteration": "Tu RESPECTES aussi mes LIMItes, et ça COMPTE.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "We plan together, not perfectly",
+      "french": "On se fait des plans, sans chercher la perfection.",
+      "transliteration": "On se FAIT des PLANS, sans chercher la PERFECTION.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You help me move on, gently",
+      "french": "Tu m’aides à avancer, doucement.",
+      "transliteration": "Tu m’AIDES à AVANCER, DOUCEment.",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T13:24:49.680477"
     }
   ],
-  "last_updated": "2026-12-31T12:53:21.439846"
+  "last_updated": "2027-01-01T13:24:49.680477"
 }
