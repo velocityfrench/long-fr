@@ -41883,7 +41883,399 @@
       "transliteration": "Tu m’AIDES à AVANCER, DOUCEment.",
       "category": "Friendship",
       "generated_at": "2027-01-01T13:24:49.680477"
+    },
+    {
+      "english": "You’re right, I was too harsh.",
+      "french": "Tu as raison, j’ai été trop dur.",
+      "transliteration": "Tu as RAISON, j’ai été TROp dur.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I regret how I handled that.",
+      "french": "Je regrette la façon dont j’ai géré ça.",
+      "transliteration": "Je reGREtte la faÇON dont j’ai geRÉ ça.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I’m sorry, I didn’t think first.",
+      "french": "Pardon, je n’ai pas réfléchi d’abord.",
+      "transliteration": "ParDON, je n’ai pas réFLÉCHI d’aBORd.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I take blame for that mistake.",
+      "french": "Je prends la responsabilité de cette erreur.",
+      "transliteration": "Je PRENDS la resPONsabilité de CETte erREUR.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Please forgive me for my tone.",
+      "french": "Pardonne-moi pour mon ton.",
+      "transliteration": "ParDONne-moi pour mon TON.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Let me repair the damage I did.",
+      "french": "Laisse-moi réparer ce que j’ai abîmé.",
+      "transliteration": "Laisse-MOI répaRER ce que j’ai aBÎmé.",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can we talk calmly and move on?",
+      "french": "On peut en parler calmement, et repartir de zéro ?",
+      "transliteration": "On peut en parLER calMEmENT, et rePARtir de ZÉro ?",
+      "category": "Forgiveness",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I need your signature today",
+      "french": "J ai besoin de votre signature aujourd hui, s il vous plaît.",
+      "transliteration": "J ai besoin de votre SIGNATURE aujourd HUI, sil VOUS PLAIT.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can you prioritize this for me",
+      "french": "Peux tu prioriser ceci pour moi, maintenant ?",
+      "transliteration": "PEUX tu PRIORISER ceci pour MOI, MAINtenant ?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "What s the next meeting agenda",
+      "french": "Quel est le prochain ordre du jour ?",
+      "transliteration": "Quel est le proCHAIN ORDRE du JOUR ?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I ll book the conference room",
+      "french": "Je réserve la salle de réunion, dès que possible.",
+      "transliteration": "Je reSERVE la SALLE de réuNION, DÈS que POSsible.",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Please send it to the team",
+      "french": "Peux tu l envoyer à toute l équipe, s il te plaît ?",
+      "transliteration": "Peux tu l enVOYER à TOUte l ÉQUIPE, sil te PLAIT ?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Do we need any approvals",
+      "french": "Est ce qu on a besoin d une validation ?",
+      "transliteration": "Est ce qu on a BESOIN d une valiDAtion ?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can we discuss this briefly",
+      "french": "On peut en parler rapidement, juste cinq minutes ?",
+      "transliteration": "On peut en parLER raPIdeMent, juste cinq miNUTES ?",
+      "category": "Work & Office",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Do you have fresh baguettes this morning?",
+      "french": "Vous avez des baguettes fraîches ce matin ?",
+      "transliteration": "Vu avez des baguettes FRAICHES ce MATIN ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can I get a turkey sandwich on sourdough?",
+      "french": "Je peux avoir un sandwich à la dinde sur pain au levain, s’il vous plaît ?",
+      "transliteration": "Je peux AVoir un sandwich a la DINde sur pain au LEVain, s’il VOus plait ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "What’s the fresh batch of muffins?",
+      "french": "Les muffins viennent d’être cuits, lesquels sont du jour ?",
+      "transliteration": "Le MINfins viennent d’être CUITS, lesquels sont du JOUR ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I’ll try the pastry with berries.",
+      "french": "Je voudrais goûter la pâtisserie aux fruits rouges, s’il vous plaît.",
+      "transliteration": "Je vouDRAis GOÛter la paTISSer ie aux FRUITS rouges, s’il VOus plait.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can I buy a whole pie to take home?",
+      "french": "Je peux acheter une tourte entière pour emporter ?",
+      "transliteration": "Je peux aCHeter une TOURte ENtière pour emPORter ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "What kind of bread is best for toast?",
+      "french": "Quel pain conseillez-vous pour faire des tartines ?",
+      "transliteration": "Quel pain conSeILlez VOus pour faire des tarTINes ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Do you have decaf tea too?",
+      "french": "Vous proposez aussi du thé décaféiné ?",
+      "transliteration": "Vu proPOsez ausSI du the deCAFéINé ?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Hi, I need directions, please.",
+      "french": "Bonjour, j’ai besoin d’itinéraire, s’il vous plaît.",
+      "transliteration": "bohn-jour, j’ai buhzoin d’ee-tee-ner-air, sil voo play",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Which street leads to the square?",
+      "french": "Quelle rue mène à la place ?",
+      "transliteration": "kel roo mahn ah la plas",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Is there a bus that stops near here?",
+      "french": "Est-ce qu’il y a un bus qui s’arrête ici ?",
+      "transliteration": "es-keel ee a un buhs kee sair-ett eee-shee",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Am I walking in the right direction?",
+      "french": "Je vais dans la bonne direction ?",
+      "transliteration": "zhuh vay dahn la bohn direhk-syohn",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "How do I reach the next neighborhood?",
+      "french": "Comment rejoindre le quartier d’à côté ?",
+      "transliteration": "kom-mohn ruh-jon-druh luh kar-tyayr dah koe-teh",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Where is the main entrance, exactly?",
+      "french": "Où se trouve l’entrée principale, exactement ?",
+      "transliteration": "oo suh troov l’an-tree prehn-shee-pahl, eg-zakt-mohn",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can I go by tram instead?",
+      "french": "Je peux y aller en tram, plutôt ?",
+      "transliteration": "zhuh peuh ksee ah-lay ahn trahm, praht-er",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I’m with you, but not fully.",
+      "french": "Je suis d'accord avec vous, mais pas entièrement.",
+      "transliteration": "Je suis d'accord aVEC vous, mais pas ENTIERement.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "That idea is smart, though.",
+      "french": "Cette idée est intelligente, quand même.",
+      "transliteration": "Cette IDEE est intELLigente, quand MÊME.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I respect it, but I disagree.",
+      "french": "Je respecte ton idée, mais je ne suis pas d'accord.",
+      "transliteration": "Je RESpecte ton IDEE, mais je ne suis pas d'accord.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Maybe, but I see a downside.",
+      "french": "Peut-être, mais je vois un inconvénient.",
+      "transliteration": "Peut-Être, mais je vois un INconVÉnient.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I get it, but it won’t fly.",
+      "french": "Je comprends, mais ça ne marchera pas.",
+      "transliteration": "Je comPRENDS, mais ça ne marCHera pas.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Good point, I’d tweak the plan.",
+      "french": "Bon point, je modifierais le plan.",
+      "transliteration": "Bon POINT, je modiFIERais le plan.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "We agree on the goal, not tactics.",
+      "french": "On est d'accord sur l'objectif, pas sur les tactiques.",
+      "transliteration": "On est d'accord sur l'Objectif, pas sur les tacTiques.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Which bus stop is closest to me?",
+      "french": "Quel arrêt de bus est le plus proche d’ici ?",
+      "transliteration": "Kel AR-et de bus eh leh plu PROSH de-EE",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Does this ticket include the metro?",
+      "french": "Ce billet comprend-il le métro aussi ?",
+      "transliteration": "Se BIL-eh comprend-il leh MET-ro os-si",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Where can I buy tickets nearby?",
+      "french": "Où puis-je acheter des billets tout près ?",
+      "transliteration": "O PUY-je ah-CHET-ay deh BIL-eh tu prè",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "How do I pay when I board?",
+      "french": "Comment je paie en montant ?",
+      "transliteration": "Com-moh zhuh PAY eh mon-tant",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Is a conductor checking tickets today?",
+      "french": "Il y a un contrôleur qui vérifie les billets ?",
+      "transliteration": "eel ya un con-TROL-ur kee vay-ree-fee leh BIL-eh",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Is there space for my bike here?",
+      "french": "Il y a un endroit pour mettre mon vélo ?",
+      "transliteration": "eel ya un on-DWAIR pouR met-truh mon vay-loh",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Can I get off at the next stop?",
+      "french": "Je peux descendre à l’arrêt suivant ?",
+      "transliteration": "zhuh puh-dessan-druh ah la-ret syi-vont",
+      "category": "Public Transportation",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I celebrate small wins, honestly.",
+      "french": "Je célèbre mes petites victoires, vraiment.",
+      "transliteration": "zhuh say-lè-bruh meh peh-teet veek-TWAIR, vrah-mahn",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "My boundaries keep me safe inside.",
+      "french": "Mes limites me protègent à l’intérieur.",
+      "transliteration": "meh lee-meehts muh proh-tèzh a leen-tee-ryeur",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I let progress be slower, and still real.",
+      "french": "Je laisse mes progrès être plus lents, mais vrais.",
+      "transliteration": "zhuh layss my pruh-grehz aytr pluh LAHN, meh vair",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I choose one good action right now.",
+      "french": "Je choisis un seul bon geste, tout de suite.",
+      "transliteration": "zhuh SHWAH-zissons suhn seuhl bohn zhest, too doo SWEET",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I turn stress into focused energy.",
+      "french": "Je transforme le stress en énergie utile.",
+      "transliteration": "zhuh trahns-form leu stress ahn ayn-yr-zhie U-teel",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I choose hope, even when it’s quiet.",
+      "french": "Je choisis l’espoir, même quand c’est calme.",
+      "transliteration": "zhuh SHWAH-zies luh-eh-spwahr, mɛm kerhn say kahm",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "I notice what goes right today.",
+      "french": "Je remarque ce qui va bien aujourd’hui.",
+      "transliteration": "zhuh ruh-marhk suh kee vah byeh oh-zhoor-dwee",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Write one sentence, no pressure.",
+      "french": "Écris une phrase, sans pression.",
+      "transliteration": "Ecris une PHRASE, sans PRESSION.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Tighten focus, unclench your jaw.",
+      "french": "Resserre l’attention, détends ta mâchoire.",
+      "transliteration": "Resserre l’ATtention, detends ta maCHOIRE.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Choose one boundary and hold it.",
+      "french": "Choisis une limite, et tiens-la.",
+      "transliteration": "CHOisis une LImite, et tiens-LA.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Ask for help, then thank them.",
+      "french": "Demande de l’aide, puis remercie.",
+      "transliteration": "DeMANde de l’AIDE, puis reMERcie.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Turn guilt into a repair action.",
+      "french": "Transforme la culpabilité en réparation.",
+      "transliteration": "TransFORme la culPABILite en rePARation.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Say no kindly, without overexplaining.",
+      "french": "Dis non gentiment, sans trop expliquer.",
+      "transliteration": "Dis non GENtiment, sans trop eXPLiquer.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
+    },
+    {
+      "english": "Do a five-minute reset, now.",
+      "french": "Fais un reset de cinq minutes, maintenant.",
+      "transliteration": "Fais un reset de CINQ miNUTES, MAINtenant.",
+      "category": "Self Improvement",
+      "generated_at": "2027-01-02T11:57:29.366885"
     }
   ],
-  "last_updated": "2027-01-01T13:24:49.680477"
+  "last_updated": "2027-01-02T11:57:29.366885"
 }
